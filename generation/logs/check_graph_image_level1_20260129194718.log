@@ -1,0 +1,11 @@
+True
+2.6.0+cu124
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:02<00:27,  2.14s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:03<00:23,  1.95s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:05<00:20,  1.85s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:07<00:17,  1.78s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:09<00:15,  1.73s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:10<00:13,  1.69s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:12<00:11,  1.65s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:13<00:09,  1.63s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:15<00:08,  1.61s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:16<00:06,  1.61s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:18<00:04,  1.66s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:20<00:03,  1.65s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:21<00:01,  1.63s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:23<00:00,  1.49s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:23<00:00,  1.65s/it]
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 0/1000 [00:30<?, ?it/s]
+format correct
+format correct
+Traceback (most recent call last):
+  File "/mnt/hwfile/linhan/code/ReasoningData/generation/gen_graph/check_graph_image.py", line 132, in <module>
+    os.rename(another_image_path, another_image_path_new)
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/3153_1.jpg' -> '/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/3153_1_amb.jpg'
+srun: error: HOST-10-140-66-172: task 0: Exited with exit code 1

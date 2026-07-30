@@ -1,0 +1,10 @@
+True
+2.6.0+cu124
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:02<00:27,  2.15s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:03<00:23,  1.97s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:05<00:20,  1.86s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:07<00:17,  1.78s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:09<00:15,  1.74s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:10<00:13,  1.70s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:12<00:11,  1.66s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:13<00:09,  1.63s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:15<00:08,  1.62s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:16<00:06,  1.61s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:18<00:04,  1.66s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:20<00:03,  1.65s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:21<00:01,  1.63s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:23<00:00,  1.49s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:23<00:00,  1.65s/it]
+srun: got SIGCONT
+slurmstepd: error: *** JOB 5820964 ON HOST-10-140-66-172 CANCELLED AT 2026-01-29T19:57:45 ***
+srun: Job step aborted: Waiting up to 2 seconds for job step to finish.
+srun: Easily find out why your job was killed by following the link below:
+	https://docs.phoenix.sensetime.com/FAQ/SlurmFAQ/Find-out-why-my-job-was-killed/
+srun: forcing job termination
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 1/1000 [00:25<7:11:34, 25.92s/it]  0%|          | 2/1000 [01:18<11:34:35, 41.76s/it]  0%|          | 3/1000 [03:43<24:36:22, 88.85s/it]  0%|          | 4/1000 [04:10<17:49:44, 64.44s/it]  0%|          | 5/1000 [04:45<14:54:09, 53.92s/it]  1%|          | 6/1000 [05:14<12:30:23, 45.30s/it]slurmstepd: error: *** STEP 5820964.0 ON HOST-10-140-66-172 CANCELLED AT 2026-01-29T19:57:45 ***

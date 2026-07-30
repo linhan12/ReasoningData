@@ -1,0 +1,3071 @@
+rank:0, local_rank0, world_size:8
+before loading
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  6.21it/s]The config attributes {'pooled_projection_dim': 768} were passed to QwenImageTransformer2DModel, but are not expected and will be ignored. Please verify your config.json configuration file.
+rank:5, local_rank5, world_size:8
+before loading
+rank:1, local_rank1, world_size:8
+before loading
+rank:2, local_rank2, world_size:8
+before loading
+rank:4, local_rank4, world_size:8
+before loading
+rank:3, local_rank3, world_size:8
+before loading
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]The config attributes {'pooled_projection_dim': 768} were passed to QwenImageTransformer2DModel, but are not expected and will be ignored. Please verify your config.json configuration file.
+rank:7, local_rank7, world_size:8
+before loading
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]The config attributes {'pooled_projection_dim': 768} were passed to QwenImageTransformer2DModel, but are not expected and will be ignored. Please verify your config.json configuration file.
+rank:6, local_rank6, world_size:8
+before loading
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]The config attributes {'pooled_projection_dim': 768} were passed to QwenImageTransformer2DModel, but are not expected and will be ignored. Please verify your config.json configuration file.
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+
+
+
+
+Loading checkpoint shards:   0%|          | 0/9 [00:00<?, ?it/s][A
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  4.01it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/9 [00:00<?, ?it/s][A
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  6.73it/s]The config attributes {'pooled_projection_dim': 768} were passed to QwenImageTransformer2DModel, but are not expected and will be ignored. Please verify your config.json configuration file.
+Loading checkpoint shards:   0%|          | 0/9 [00:00<?, ?it/s][A
+Loading checkpoint shards:   0%|          | 0/9 [00:00<?, ?it/s][A
+Loading checkpoint shards:  22%|██▏       | 2/9 [00:00<00:00, 16.14it/s][A
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  6.88it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:  22%|██▏       | 2/9 [00:00<00:00, 16.38it/s][A
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][A
+Loading checkpoint shards:  22%|██▏       | 2/9 [00:00<00:00, 11.70it/s][A
+
+
+Loading checkpoint shards:  22%|██▏       | 2/9 [00:00<00:00, 14.06it/s][A
+Loading checkpoint shards:  44%|████▍     | 4/9 [00:00<00:00, 16.67it/s][A
+Loading checkpoint shards:  44%|████▍     | 4/9 [00:00<00:00, 18.00it/s][A
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.15it/s][A
+Loading checkpoint shards:  44%|████▍     | 4/9 [00:00<00:00, 14.91it/s][A
+Loading checkpoint shards:  44%|████▍     | 4/9 [00:00<00:00, 14.91it/s][A
+Loading checkpoint shards:  67%|██████▋   | 6/9 [00:00<00:00, 16.00it/s][A
+Loading checkpoint shards:   0%|          | 0/9 [00:00<?, ?it/s][A
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][A
+Loading checkpoint shards:  89%|████████▉ | 8/9 [00:00<00:00, 15.67it/s][ALoading checkpoint shards: 100%|██████████| 9/9 [00:00<00:00, 17.00it/s]
+Loading checkpoint shards:  67%|██████▋   | 6/9 [00:00<00:00, 17.69it/s][A
+Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  2.69it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:  89%|████████▉ | 8/9 [00:00<00:00, 17.62it/s][ALoading checkpoint shards: 100%|██████████| 9/9 [00:00<00:00, 18.87it/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][A
+Loading checkpoint shards:  67%|██████▋   | 6/9 [00:00<00:00, 14.33it/s][A
+Loading checkpoint shards:  89%|████████▉ | 8/9 [00:00<00:00, 15.88it/s][ALoading checkpoint shards: 100%|██████████| 9/9 [00:00<00:00, 16.31it/s]
+Loading checkpoint shards:  67%|██████▋   | 6/9 [00:00<00:00, 15.20it/s][A
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.52it/s][A
+Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  5.29it/s][A
+Loading checkpoint shards:  22%|██▏       | 2/9 [00:00<00:00, 13.65it/s][A
+Loading checkpoint shards:  89%|████████▉ | 8/9 [00:00<00:00, 15.36it/s][ALoading checkpoint shards: 100%|██████████| 9/9 [00:00<00:00, 16.31it/s]
+Loading pipeline components...:  40%|████      | 2/5 [00:00<00:01,  2.74it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  5.98it/s][ALoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.90it/s]
+Loading pipeline components...:  40%|████      | 2/5 [00:00<00:01,  2.74it/s]The config attributes {'pooled_projection_dim': 768} were passed to QwenImageTransformer2DModel, but are not expected and will be ignored. Please verify your config.json configuration file.
+Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.13it/s][A
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.15it/s][A
+Loading checkpoint shards:  44%|████▍     | 4/9 [00:00<00:00, 14.48it/s][A
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  7.17it/s][ALoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  8.20it/s]
+Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  3.08it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  3.48it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading pipeline components...:  40%|████      | 2/5 [00:00<00:01,  2.22it/s]The config attributes {'pooled_projection_dim': 768} were passed to QwenImageTransformer2DModel, but are not expected and will be ignored. Please verify your config.json configuration file.
+
+Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  5.34it/s][A
+Loading checkpoint shards:  67%|██████▋   | 6/9 [00:00<00:00, 14.80it/s][A
+Loading pipeline components...:  20%|██        | 1/5 [00:00<00:02,  1.44it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:00<00:00,  4.84it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:  89%|████████▉ | 8/9 [00:00<00:00, 14.96it/s][ALoading checkpoint shards: 100%|██████████| 9/9 [00:00<00:00, 15.89it/s]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.03it/s][ALoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.95it/s]
+Loading pipeline components...:  60%|██████    | 3/5 [00:01<00:00,  2.62it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  2.72it/s]The config attributes {'pooled_projection_dim': 768} were passed to QwenImageTransformer2DModel, but are not expected and will be ignored. Please verify your config.json configuration file.
+
+
+
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][A
+Loading checkpoint shards:   0%|          | 0/9 [00:00<?, ?it/s][A
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][A
+Loading checkpoint shards:   0%|          | 0/9 [00:00<?, ?it/s][A
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  3.98it/s][A
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+Loading checkpoint shards:  22%|██▏       | 2/9 [00:00<00:01,  5.70it/s][A
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  3.98it/s][A
+Loading checkpoint shards:  22%|██▏       | 2/9 [00:00<00:01,  6.54it/s][A
+Loading checkpoint shards:   0%|          | 0/9 [00:00<?, ?it/s][A
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.53it/s][A
+Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  5.14it/s][A
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][A
+Loading checkpoint shards:  44%|████▍     | 4/9 [00:00<00:00,  9.06it/s][A
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  5.82it/s][ALoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.71it/s]
+Loading pipeline components...:  80%|████████  | 4/5 [00:01<00:00,  1.75it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.64it/s]
+Loading checkpoint shards:  44%|████▍     | 4/9 [00:00<00:00, 10.13it/s][A
+Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  5.40it/s][A
+Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.11it/s][A
+Loading checkpoint shards:  22%|██▏       | 2/9 [00:00<00:01,  6.21it/s][A
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  5.93it/s][ALoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  7.03it/s]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.79it/s][ALoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  8.05it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.56it/s][A
+Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  3.02it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  3.09it/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][A
+Loading checkpoint shards:  67%|██████▋   | 6/9 [00:00<00:00, 11.30it/s][A
+Loading checkpoint shards:  89%|████████▉ | 8/9 [00:00<00:00, 12.51it/s][ALoading checkpoint shards: 100%|██████████| 9/9 [00:00<00:00, 11.79it/s]
+Loading checkpoint shards:  67%|██████▋   | 6/9 [00:00<00:00, 12.30it/s][A
+Loading checkpoint shards:  89%|████████▉ | 8/9 [00:00<00:00, 14.04it/s][ALoading checkpoint shards: 100%|██████████| 9/9 [00:00<00:00, 13.17it/s]
+Loading pipeline components...:  80%|████████  | 4/5 [00:01<00:00,  2.30it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.95it/s]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.04it/s][A
+Loading checkpoint shards:  44%|████▍     | 4/9 [00:00<00:00,  9.33it/s][A
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  7.18it/s][ALoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  8.19it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.74it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.86it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  3.58it/s][A
+Loading checkpoint shards:  67%|██████▋   | 6/9 [00:00<00:00, 11.44it/s][A
+Loading pipeline components...:  60%|██████    | 3/5 [00:01<00:01,  1.73it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  3.01it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.69it/s]
+Loading checkpoint shards:  89%|████████▉ | 8/9 [00:00<00:00, 12.75it/s][ALoading checkpoint shards: 100%|██████████| 9/9 [00:00<00:00, 12.12it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.47it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.71it/s]
+Loading pipeline components...:  80%|████████  | 4/5 [00:01<00:00,  2.40it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.74it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.66it/s]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  4.81it/s][A
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  5.52it/s][ALoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.31it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.26it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.51it/s]
+load done
+============task: Counting, scene: geometric_multiply============
+rank2_max_existed_index:0
+load done
+============task: Counting, scene: geometric_multiply============
+rank0_max_existed_index:0
+load done
+============task: Counting, scene: geometric_multiply============
+rank6_max_existed_index:0
+load done
+============task: Counting, scene: geometric_multiply============
+rank5_max_existed_index:0
+load done
+============task: Counting, scene: geometric_multiply============
+rank1_max_existed_index:0
+rank:6
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:brown
+fixed_category:cone
+fixed color in generate node!!!!
+random choose x=3 from [1,41]
+i = 4 for next node, in this iter generate 3 nodes, total 3 nodes, rest_count = 39
+fixed color in generate node!!!!
+i = 5 for next node, in this iter generate 1 nodes, total 4 nodes, rest_count = 38
+fixed color in generate node!!!!
+i = 6 for next node, in this iter generate 1 nodes, total 5 nodes, rest_count = 37
+fixed color in generate node!!!!
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 36
+fixed color in generate node!!!!
+random choose x=7 from [1,35]
+i = 12 for next node, in this iter generate 5 nodes, total 11 nodes, rest_count = 31
+fixed color in generate node!!!!
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 30
+fixed color in generate node!!!!
+random choose x=2 from [1,29]
+i = 15 for next node, in this iter generate 2 nodes, total 14 nodes, rest_count = 28
+fixed color in generate node!!!!
+random choose x=1 from [1,27]
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 27
+fixed color in generate node!!!!
+i = 17 for next node, in this iter generate 1 nodes, total 16 nodes, rest_count = 26
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 25
+fixed color in generate node!!!!
+random choose x=1 from [1,24]
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 24
+fixed color in generate node!!!!
+i = 20 for next node, in this iter generate 1 nodes, total 19 nodes, rest_count = 23
+fixed color in generate node!!!!
+random choose x=5 from [1,22]
+i = 25 for next node, in this iter generate 5 nodes, total 24 nodes, rest_count = 18
+fixed color in generate node!!!!
+random choose x=3 from [1,17]
+i = 28 for next node, in this iter generate 3 nodes, total 27 nodes, rest_count = 15
+fixed color in generate node!!!!
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 13
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 32 for next node, in this iter generate 1 nodes, total 31 nodes, rest_count = 11
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 34 for next node, in this iter generate 1 nodes, total 33 nodes, rest_count = 9
+fixed color in generate node!!!!
+random choose x=4 from [1,8]
+i = 38 for next node, in this iter generate 4 nodes, total 37 nodes, rest_count = 5
+fixed color in generate node!!!!
+random choose x=1 from [1,4]
+i = 39 for next node, in this iter generate 1 nodes, total 38 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 40 for next node, in this iter generate 1 nodes, total 39 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 41 for next node, in this iter generate 1 nodes, total 40 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 42 for next node, in this iter generate 1 nodes, total 41 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 43 for next node, in this iter generate 1 nodes, total 42 nodes, rest_count = 0
+random choose x=254 from [1,861]
+edges_upperbound: 254
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:red
+fixed_category:cone
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 55
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 54
+fixed color in generate node!!!!
+random choose x=26 from [1,53]
+i = 8 for next node, in this iter generate 5 nodes, total 7 nodes, rest_count = 49
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 48
+fixed color in generate node!!!!
+random choose x=10 from [1,47]
+i = 14 for next node, in this iter generate 5 nodes, total 13 nodes, rest_count = 43
+fixed color in generate node!!!!
+random choose x=14 from [1,42]
+i = 19 for next node, in this iter generate 5 nodes, total 18 nodes, rest_count = 38
+fixed color in generate node!!!!
+random choose x=7 from [1,37]
+i = 24 for next node, in this iter generate 5 nodes, total 23 nodes, rest_count = 33
+fixed color in generate node!!!!
+i = 25 for next node, in this iter generate 1 nodes, total 24 nodes, rest_count = 32
+fixed color in generate node!!!!
+random choose x=17 from [1,31]
+i = 30 for next node, in this iter generate 5 nodes, total 29 nodes, rest_count = 27
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 26
+fixed color in generate node!!!!
+random choose x=5 from [1,25]
+i = 36 for next node, in this iter generate 5 nodes, total 35 nodes, rest_count = 21
+fixed color in generate node!!!!
+random choose x=3 from [1,20]
+i = 39 for next node, in this iter generate 3 nodes, total 38 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 40 for next node, in this iter generate 1 nodes, total 39 nodes, rest_count = 17
+fixed color in generate node!!!!
+random choose x=12 from [1,16]
+i = 45 for next node, in this iter generate 5 nodes, total 44 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 46 for next node, in this iter generate 1 nodes, total 45 nodes, rest_count = 11
+fixed color in generate node!!!!
+i = 47 for next node, in this iter generate 1 nodes, total 46 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 48 for next node, in this iter generate 1 nodes, total 47 nodes, rest_count = 9
+fixed color in generate node!!!!
+i = 49 for next node, in this iter generate 1 nodes, total 48 nodes, rest_count = 8
+fixed color in generate node!!!!
+random choose x=2 from [1,7]
+i = 51 for next node, in this iter generate 2 nodes, total 50 nodes, rest_count = 6
+fixed color in generate node!!!!
+i = 52 for next node, in this iter generate 1 nodes, total 51 nodes, rest_count = 5
+fixed color in generate node!!!!
+random choose x=3 from [1,4]
+i = 55 for next node, in this iter generate 3 nodes, total 54 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 56 for next node, in this iter generate 1 nodes, total 55 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 57 for next node, in this iter generate 1 nodes, total 56 nodes, rest_count = 0
+random choose x=970 from [1,1540]
+edges_upperbound: 970
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:grey
+fixed_category:pyramid
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 47
+fixed color in generate node!!!!
+random choose x=16 from [1,46]
+i = 7 for next node, in this iter generate 5 nodes, total 6 nodes, rest_count = 42
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 41
+fixed color in generate node!!!!
+random choose x=7 from [1,40]
+i = 13 for next node, in this iter generate 5 nodes, total 12 nodes, rest_count = 36
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 35
+fixed color in generate node!!!!
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 34
+fixed color in generate node!!!!
+random choose x=12 from [1,33]
+i = 20 for next node, in this iter generate 5 nodes, total 19 nodes, rest_count = 29
+fixed color in generate node!!!!
+random choose x=12 from [1,28]
+i = 25 for next node, in this iter generate 5 nodes, total 24 nodes, rest_count = 24
+fixed color in generate node!!!!
+i = 26 for next node, in this iter generate 1 nodes, total 25 nodes, rest_count = 23
+fixed color in generate node!!!!
+random choose x=3 from [1,22]
+i = 29 for next node, in this iter generate 3 nodes, total 28 nodes, rest_count = 20
+fixed color in generate node!!!!
+random choose x=14 from [1,19]
+rank:0
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:grey
+fixed_category:torus
+fixed color in generate node!!!!
+random choose x=10 from [1,20]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 16
+fixed color in generate node!!!!
+random choose x=4 from [1,15]
+i = 10 for next node, in this iter generate 4 nodes, total 9 nodes, rest_count = 12
+fixed color in generate node!!!!
+random choose x=5 from [1,11]
+i = 15 for next node, in this iter generate 5 nodes, total 14 nodes, rest_count = 7
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=2 from [1,5]
+i = 18 for next node, in this iter generate 2 nodes, total 17 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 20 for next node, in this iter generate 1 nodes, total 19 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 21 for next node, in this iter generate 1 nodes, total 20 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 0
+random choose x=96 from [1,210]
+edges_upperbound: 96
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:black
+fixed_category:cone
+fixed color in generate node!!!!
+random choose x=26 from [1,71]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 67
+fixed color in generate node!!!!
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 66
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 65
+fixed color in generate node!!!!
+random choose x=3 from [1,64]
+i = 11 for next node, in this iter generate 3 nodes, total 10 nodes, rest_count = 62
+fixed color in generate node!!!!
+random choose x=32 from [1,61]
+i = 16 for next node, in this iter generate 5 nodes, total 15 nodes, rest_count = 57
+fixed color in generate node!!!!
+i = 17 for next node, in this iter generate 1 nodes, total 16 nodes, rest_count = 56
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 55
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 54
+fixed color in generate node!!!!
+random choose x=4 from [1,53]
+i = 23 for next node, in this iter generate 4 nodes, total 22 nodes, rest_count = 50
+fixed color in generate node!!!!
+i = 24 for next node, in this iter generate 1 nodes, total 23 nodes, rest_count = 49
+fixed color in generate node!!!!
+i = 25 for next node, in this iter generate 1 nodes, total 24 nodes, rest_count = 48
+fixed color in generate node!!!!
+i = 26 for next node, in this iter generate 1 nodes, total 25 nodes, rest_count = 47
+fixed color in generate node!!!!
+random choose x=26 from [1,46]
+i = 31 for next node, in this iter generate 5 nodes, total 30 nodes, rest_count = 42
+fixed color in generate node!!!!
+random choose x=31 from [1,41]
+i = 36 for next node, in this iter generate 5 nodes, total 35 nodes, rest_count = 37
+fixed color in generate node!!!!
+random choose x=11 from [1,36]
+i = 41 for next node, in this iter generate 5 nodes, total 40 nodes, rest_count = 32
+fixed color in generate node!!!!
+i = 42 for next node, in this iter generate 1 nodes, total 41 nodes, rest_count = 31
+fixed color in generate node!!!!
+i = 43 for next node, in this iter generate 1 nodes, total 42 nodes, rest_count = 30
+fixed color in generate node!!!!
+random choose x=4 from [1,29]
+i = 47 for next node, in this iter generate 4 nodes, total 46 nodes, rest_count = 26
+fixed color in generate node!!!!
+random choose x=16 from [1,25]
+i = 52 for next node, in this iter generate 5 nodes, total 51 nodes, rest_count = 21
+fixed color in generate node!!!!
+random choose x=1 from [1,20]
+i = 53 for next node, in this iter generate 1 nodes, total 52 nodes, rest_count = 20
+fixed color in generate node!!!!
+random choose x=15 from [1,19]
+i = 58 for next node, in this iter generate 5 nodes, total 57 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=2 from [1,14]
+i = 60 for next node, in this iter generate 2 nodes, total 59 nodes, rest_count = 13
+fixed color in generate node!!!!
+i = 61 for next node, in this iter generate 1 nodes, total 60 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 62 for next node, in this iter generate 1 nodes, total 61 nodes, rest_count = 11
+fixed color in generate node!!!!
+i = 63 for next node, in this iter generate 1 nodes, total 62 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 64 for next node, in this iter generate 1 nodes, total 63 nodes, rest_count = 9
+fixed color in generate node!!!!
+i = 65 for next node, in this iter generate 1 nodes, total 64 nodes, rest_count = 8
+fixed color in generate node!!!!
+i = 66 for next node, in this iter generate 1 nodes, total 65 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=3 from [1,6]
+i = 69 for next node, in this iter generate 3 nodes, total 68 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 70 for next node, in this iter generate 1 nodes, total 69 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 71 for next node, in this iter generate 1 nodes, total 70 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 72 for next node, in this iter generate 1 nodes, total 71 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 73 for next node, in this iter generate 1 nodes, total 72 nodes, rest_count = 0
+random choose x=732 from [1,2556]
+edges_upperbound: 732
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:blue
+fixed_category:pyramid
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 31
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 30
+fixed color in generate node!!!!
+i = 4 for next node, in this iter generate 1 nodes, total 3 nodes, rest_count = 29
+fixed color in generate node!!!!
+i = 5 for next node, in this iter generate 1 nodes, total 4 nodes, rest_count = 28
+fixed color in generate node!!!!
+i = 6 for next node, in this iter generate 1 nodes, total 5 nodes, rest_count = 27
+fixed color in generate node!!!!
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 26
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 25
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 24
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 23
+fixed color in generate node!!!!
+random choose x=7 from [1,22]
+i = 15 for next node, in this iter generate 5 nodes, total 14 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 17
+fixed color in generate node!!!!
+random choose x=6 from [1,16]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 12
+fixed color in generate node!!!!
+random choose x=7 from [1,11]
+i = 26 for next node, in this iter generate 5 nodes, total 25 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=2 from [1,6]
+i = 28 for next node, in this iter generate 2 nodes, total 27 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 32 for next node, in this iter generate 1 nodes, total 31 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 0
+random choose x=252 from [1,496]
+edges_upperbound: 252
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:black
+fixed_category:sphere
+fixed color in generate node!!!!
+random choose x=4 from [1,35]
+i = 5 for next node, in this iter generate 4 nodes, total 4 nodes, rest_count = 32
+fixed color in generate node!!!!
+random choose x=2 from [1,31]
+i = 7 for next node, in this iter generate 2 nodes, total 6 nodes, rest_count = 30
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 29
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 28
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 27
+fixed color in generate node!!!!
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 26
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 25
+fixed color in generate node!!!!
+random choose x=6 from [1,24]
+i = 17 for next node, in this iter generate 5 nodes, total 16 nodes, rest_count = 20
+fixed color in generate node!!!!
+random choose x=8 from [1,19]
+i = 22 for next node, in this iter generate 5 nodes, total 21 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=3 from [1,14]
+i = 25 for next node, in this iter generate 3 nodes, total 24 nodes, rest_count = 12
+fixed color in generate node!!!!
+random choose x=1 from [1,11]
+i = 26 for next node, in this iter generate 1 nodes, total 25 nodes, rest_count = 11
+fixed color in generate node!!!!
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 10
+fixed color in generate node!!!!
+random choose x=5 from [1,9]
+i = 32 for next node, in this iter generate 5 nodes, total 31 nodes, rest_count = 5
+fixed color in generate node!!!!
+random choose x=3 from [1,4]
+i = 35 for next node, in this iter generate 3 nodes, total 34 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 36 for next node, in this iter generate 1 nodes, total 35 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 37 for next node, in this iter generate 1 nodes, total 36 nodes, rest_count = 0
+random choose x=46 from [1,630]
+edges_upperbound: 46
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:black
+fixed_category:pyramid
+fixed color in generate node!!!!
+random choose x=7 from [1,35]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 31
+fixed color in generate node!!!!
+random choose x=3 from [1,30]
+i = 9 for next node, in this iter generate 3 nodes, total 8 nodes, rest_count = 28
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 27
+fixed color in generate node!!!!
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 26
+fixed color in generate node!!!!
+random choose x=1 from [1,25]
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 25
+fixed color in generate node!!!!
+random choose x=5 from [1,24]
+i = 17 for next node, in this iter generate 5 nodes, total 16 nodes, rest_count = 20
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 19
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 20 for next node, in this iter generate 1 nodes, total 19 nodes, rest_count = 17
+fixed color in generate node!!!!
+i = 21 for next node, in this iter generate 1 nodes, total 20 nodes, rest_count = 16
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 15
+fixed color in generate node!!!!
+i = 23 for next node, in this iter generate 1 nodes, total 22 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 24 for next node, in this iter generate 1 nodes, total 23 nodes, rest_count = 13
+fixed color in generate node!!!!
+random choose x=2 from [1,12]
+i = 26 for next node, in this iter generate 2 nodes, total 25 nodes, rest_count = 11
+fixed color in generate node!!!!
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 28 for next node, in this iter generate 1 nodes, total 27 nodes, rest_count = 9
+fixed color in generate node!!!!
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 8
+fixed color in generate node!!!!
+random choose x=1 from [1,7]
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=3 from [1,6]
+i = 33 for next node, in this iter generate 3 nodes, total 32 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=2 from [1,3]
+i = 35 for next node, in this iter generate 2 nodes, total 34 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 36 for next node, in this iter generate 1 nodes, total 35 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 37 for next node, in this iter generate 1 nodes, total 36 nodes, rest_count = 0
+random choose x=203 from [1,630]
+edges_upperbound: 203
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:green
+fixed_category:cone
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 69
+fixed color in generate node!!!!
+random choose x=33 from [1,68]
+i = 7 for next node, in this iter generate 5 nodes, total 6 nodes, rest_count = 64
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 63
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 62
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 61
+fixed color in generate node!!!!
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 60
+fixed color in generate node!!!!
+random choose x=9 from [1,59]
+i = 16 for next node, in this iter generate 5 nodes, total 15 nodes, rest_count = 55
+fixed color in generate node!!!!
+random choose x=8 from [1,54]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 50
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 49
+fixed color in generate node!!!!
+i = 23 for next node, in this iter generate 1 nodes, total 22 nodes, rest_count = 48
+fixed color in generate node!!!!
+i = 24 for next node, in this iter generate 1 nodes, total 23 nodes, rest_count = 47
+fixed color in generate node!!!!
+random choose x=34 from [1,46]
+i = 29 for next node, in this iter generate 5 nodes, total 28 nodes, rest_count = 42
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 41
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 40
+fixed color in generate node!!!!
+random choose x=8 from [1,39]
+i = 36 for next node, in this iter generate 5 nodes, total 35 nodes, rest_count = 35
+fixed color in generate node!!!!
+i = 37 for next node, in this iter generate 1 nodes, total 36 nodes, rest_count = 34
+fixed color in generate node!!!!
+random choose x=16 from [1,33]
+i = 42 for next node, in this iter generate 5 nodes, total 41 nodes, rest_count = 29
+fixed color in generate node!!!!
+random choose x=7 from [1,28]
+i = 47 for next node, in this iter generate 5 nodes, total 46 nodes, rest_count = 24
+fixed color in generate node!!!!
+i = 48 for next node, in this iter generate 1 nodes, total 47 nodes, rest_count = 23
+fixed color in generate node!!!!
+random choose x=3 from [1,22]
+i = 51 for next node, in this iter generate 3 nodes, total 50 nodes, rest_count = 20
+fixed color in generate node!!!!
+load done
+============task: Counting, scene: geometric_multiply============
+rank4_max_existed_index:0
+rank:5
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:red
+fixed_category:sphere
+fixed color in generate node!!!!
+random choose x=1 from [1,34]
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 34
+fixed color in generate node!!!!
+random choose x=7 from [1,33]
+i = 7 for next node, in this iter generate 5 nodes, total 6 nodes, rest_count = 29
+fixed color in generate node!!!!
+random choose x=7 from [1,28]
+i = 12 for next node, in this iter generate 5 nodes, total 11 nodes, rest_count = 24
+fixed color in generate node!!!!
+random choose x=17 from [1,23]
+i = 17 for next node, in this iter generate 5 nodes, total 16 nodes, rest_count = 19
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 18
+fixed color in generate node!!!!
+random choose x=3 from [1,17]
+i = 21 for next node, in this iter generate 3 nodes, total 20 nodes, rest_count = 15
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 14
+fixed color in generate node!!!!
+random choose x=5 from [1,13]
+i = 27 for next node, in this iter generate 5 nodes, total 26 nodes, rest_count = 9
+fixed color in generate node!!!!
+random choose x=7 from [1,8]
+i = 32 for next node, in this iter generate 5 nodes, total 31 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=1 from [1,3]
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 34 for next node, in this iter generate 1 nodes, total 33 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 35 for next node, in this iter generate 1 nodes, total 34 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 36 for next node, in this iter generate 1 nodes, total 35 nodes, rest_count = 0
+random choose x=13 from [1,595]
+edges_upperbound: 13
+generate graph: 35 nodes, 13 edges,
+  0%|          | 0/125 [00:00<?, ?it/s]
+rank:1
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:brown
+fixed_category:cone
+fixed color in generate node!!!!
+random choose x=11 from [1,29]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 25
+fixed color in generate node!!!!
+random choose x=2 from [1,24]
+i = 8 for next node, in this iter generate 2 nodes, total 7 nodes, rest_count = 23
+fixed color in generate node!!!!
+random choose x=5 from [1,22]
+i = 13 for next node, in this iter generate 5 nodes, total 12 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 17
+fixed color in generate node!!!!
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 16
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=6 from [1,14]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 10
+fixed color in generate node!!!!
+random choose x=3 from [1,9]
+i = 24 for next node, in this iter generate 3 nodes, total 23 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=1 from [1,6]
+i = 25 for next node, in this iter generate 1 nodes, total 24 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=1 from [1,5]
+i = 26 for next node, in this iter generate 1 nodes, total 25 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=2 from [1,3]
+i = 29 for next node, in this iter generate 2 nodes, total 28 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 0
+random choose x=203 from [1,435]
+edges_upperbound: 203
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:brown
+fixed_category:torus
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 8
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 7
+fixed color in generate node!!!!
+i = 4 for next node, in this iter generate 1 nodes, total 3 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=2 from [1,5]
+i = 6 for next node, in this iter generate 2 nodes, total 5 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 0
+random choose x=23 from [1,36]
+edges_upperbound: 23
+generate graph: 9 nodes, 11 edges,
+  0%|          | 0/125 [00:00<?, ?it/s]
+random choose x=13 from [1,19]
+i = 56 for next node, in this iter generate 5 nodes, total 55 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=12 from [1,14]
+i = 61 for next node, in this iter generate 5 nodes, total 60 nodes, rest_count = 10
+fixed color in generate node!!!!
+random choose x=8 from [1,9]
+i = 66 for next node, in this iter generate 5 nodes, total 65 nodes, rest_count = 5
+fixed color in generate node!!!!
+random choose x=1 from [1,4]
+i = 67 for next node, in this iter generate 1 nodes, total 66 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 68 for next node, in this iter generate 1 nodes, total 67 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 69 for next node, in this iter generate 1 nodes, total 68 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 70 for next node, in this iter generate 1 nodes, total 69 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 71 for next node, in this iter generate 1 nodes, total 70 nodes, rest_count = 0
+random choose x=687 from [1,2415]
+edges_upperbound: 687
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:red
+fixed_category:cone
+fixed color in generate node!!!!
+random choose x=16 from [1,29]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 25
+fixed color in generate node!!!!
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 24
+fixed color in generate node!!!!
+random choose x=17 from [1,23]
+i = 12 for next node, in this iter generate 5 nodes, total 11 nodes, rest_count = 19
+fixed color in generate node!!!!
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 17
+fixed color in generate node!!!!
+random choose x=1 from [1,16]
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 16
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 15
+fixed color in generate node!!!!
+i = 17 for next node, in this iter generate 1 nodes, total 16 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 13
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 20 for next node, in this iter generate 1 nodes, total 19 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=3 from [1,10]
+i = 23 for next node, in this iter generate 3 nodes, total 22 nodes, rest_count = 8
+fixed color in generate node!!!!
+random choose x=3 from [1,7]
+i = 26 for next node, in this iter generate 3 nodes, total 25 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=2 from [1,3]
+i = 29 for next node, in this iter generate 2 nodes, total 28 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 0
+random choose x=155 from [1,435]
+edges_upperbound: 155
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:pink
+fixed_category:cube
+fixed color in generate node!!!!
+random choose x=6 from [1,23]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 19
+fixed color in generate node!!!!
+random choose x=6 from [1,18]
+i = 11 for next node, in this iter generate 5 nodes, total 10 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 13
+fixed color in generate node!!!!
+random choose x=2 from [1,12]
+i = 14 for next node, in this iter generate 2 nodes, total 13 nodes, rest_count = 11
+fixed color in generate node!!!!
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 9
+fixed color in generate node!!!!
+random choose x=5 from [1,8]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 23 for next node, in this iter generate 1 nodes, total 22 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 24 for next node, in this iter generate 1 nodes, total 23 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 25 for next node, in this iter generate 1 nodes, total 24 nodes, rest_count = 0
+random choose x=2 from [1,276]
+edges_upperbound: 2
+generate graph: 24 nodes, 2 edges,
+  0%|          | 0/125 [00:00<?, ?it/s]
+rank:2
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:yellow
+fixed_category:cone
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 41
+fixed color in generate node!!!!
+random choose x=3 from [1,40]
+i = 5 for next node, in this iter generate 3 nodes, total 4 nodes, rest_count = 38
+fixed color in generate node!!!!
+random choose x=28 from [1,37]
+i = 10 for next node, in this iter generate 5 nodes, total 9 nodes, rest_count = 33
+fixed color in generate node!!!!
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 32
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 31
+fixed color in generate node!!!!
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 30
+fixed color in generate node!!!!
+random choose x=1 from [1,29]
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 29
+fixed color in generate node!!!!
+random choose x=17 from [1,28]
+i = 19 for next node, in this iter generate 5 nodes, total 18 nodes, rest_count = 24
+fixed color in generate node!!!!
+random choose x=9 from [1,23]
+i = 24 for next node, in this iter generate 5 nodes, total 23 nodes, rest_count = 19
+fixed color in generate node!!!!
+random choose x=5 from [1,18]
+i = 29 for next node, in this iter generate 5 nodes, total 28 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 13
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 12
+fixed color in generate node!!!!
+random choose x=2 from [1,11]
+i = 33 for next node, in this iter generate 2 nodes, total 32 nodes, rest_count = 10
+fixed color in generate node!!!!
+random choose x=7 from [1,9]
+i = 38 for next node, in this iter generate 5 nodes, total 37 nodes, rest_count = 5
+fixed color in generate node!!!!
+random choose x=3 from [1,4]
+i = 41 for next node, in this iter generate 3 nodes, total 40 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 42 for next node, in this iter generate 1 nodes, total 41 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 43 for next node, in this iter generate 1 nodes, total 42 nodes, rest_count = 0
+random choose x=222 from [1,861]
+edges_upperbound: 222
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:brown
+fixed_category:sphere
+fixed color in generate node!!!!
+random choose x=3 from [1,27]
+i = 4 for next node, in this iter generate 3 nodes, total 3 nodes, rest_count = 25
+fixed color in generate node!!!!
+random choose x=8 from [1,24]
+i = 9 for next node, in this iter generate 5 nodes, total 8 nodes, rest_count = 20
+fixed color in generate node!!!!
+random choose x=5 from [1,19]
+i = 14 for next node, in this iter generate 5 nodes, total 13 nodes, rest_count = 15
+fixed color in generate node!!!!
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 14
+fixed color in generate node!!!!
+random choose x=3 from [1,13]
+i = 18 for next node, in this iter generate 3 nodes, total 17 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=7 from [1,10]
+i = 23 for next node, in this iter generate 5 nodes, total 22 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=1 from [1,5]
+i = 24 for next node, in this iter generate 1 nodes, total 23 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 25 for next node, in this iter generate 1 nodes, total 24 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 26 for next node, in this iter generate 1 nodes, total 25 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 28 for next node, in this iter generate 1 nodes, total 27 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 0
+random choose x=112 from [1,378]
+edges_upperbound: 112
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:yellow
+fixed_category:cone
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 29
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 28
+fixed color in generate node!!!!
+i = 4 for next node, in this iter generate 1 nodes, total 3 nodes, rest_count = 27
+fixed color in generate node!!!!
+random choose x=8 from [1,26]
+i = 9 for next node, in this iter generate 5 nodes, total 8 nodes, rest_count = 22
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 21
+fixed color in generate node!!!!
+random choose x=8 from [1,20]
+i = 15 for next node, in this iter generate 5 nodes, total 14 nodes, rest_count = 16
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=10 from [1,14]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 10
+fixed color in generate node!!!!
+random choose x=3 from [1,9]
+i = 24 for next node, in this iter generate 3 nodes, total 23 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=4 from [1,6]
+i = 28 for next node, in this iter generate 4 nodes, total 27 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 0
+random choose x=23 from [1,435]
+edges_upperbound: 23
+generate graph: 30 nodes, 23 edges,
+  0%|          | 0/125 [00:00<?, ?it/s]
+i = 34 for next node, in this iter generate 5 nodes, total 33 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=4 from [1,14]
+i = 38 for next node, in this iter generate 4 nodes, total 37 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=4 from [1,10]
+i = 42 for next node, in this iter generate 4 nodes, total 41 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=5 from [1,6]
+i = 47 for next node, in this iter generate 5 nodes, total 46 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 48 for next node, in this iter generate 1 nodes, total 47 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 49 for next node, in this iter generate 1 nodes, total 48 nodes, rest_count = 0
+random choose x=550 from [1,1128]
+edges_upperbound: 550
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:pink
+fixed_category:cube
+fixed color in generate node!!!!
+random choose x=13 from [1,19]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=7 from [1,14]
+i = 11 for next node, in this iter generate 5 nodes, total 10 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 9
+fixed color in generate node!!!!
+random choose x=3 from [1,8]
+i = 15 for next node, in this iter generate 3 nodes, total 14 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=3 from [1,5]
+i = 18 for next node, in this iter generate 3 nodes, total 17 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 20 for next node, in this iter generate 1 nodes, total 19 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 21 for next node, in this iter generate 1 nodes, total 20 nodes, rest_count = 0
+random choose x=88 from [1,190]
+edges_upperbound: 88
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:green
+fixed_category:pyramid
+fixed color in generate node!!!!
+random choose x=2 from [1,14]
+i = 3 for next node, in this iter generate 2 nodes, total 2 nodes, rest_count = 13
+fixed color in generate node!!!!
+random choose x=3 from [1,12]
+i = 6 for next node, in this iter generate 3 nodes, total 5 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 9
+fixed color in generate node!!!!
+random choose x=7 from [1,8]
+i = 12 for next node, in this iter generate 5 nodes, total 11 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=1 from [1,3]
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 0
+random choose x=18 from [1,105]
+edges_upperbound: 18
+generate graph: 15 nodes, 18 edges,
+  0%|          | 0/125 [00:00<?, ?it/s]
+load done
+============task: Counting, scene: geometric_multiply============
+rank7_max_existed_index:0
+load done
+============task: Counting, scene: geometric_multiply============
+rank3_max_existed_index:0
+rank:3
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:black
+fixed_category:cone
+fixed color in generate node!!!!
+random choose x=1 from [1,34]
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 34
+fixed color in generate node!!!!
+random choose x=15 from [1,33]
+i = 7 for next node, in this iter generate 5 nodes, total 6 nodes, rest_count = 29
+fixed color in generate node!!!!
+random choose x=9 from [1,28]
+i = 12 for next node, in this iter generate 5 nodes, total 11 nodes, rest_count = 24
+fixed color in generate node!!!!
+random choose x=6 from [1,23]
+i = 17 for next node, in this iter generate 5 nodes, total 16 nodes, rest_count = 19
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 17
+fixed color in generate node!!!!
+random choose x=8 from [1,16]
+i = 24 for next node, in this iter generate 5 nodes, total 23 nodes, rest_count = 12
+fixed color in generate node!!!!
+random choose x=7 from [1,11]
+i = 29 for next node, in this iter generate 5 nodes, total 28 nodes, rest_count = 7
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 6
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 5
+fixed color in generate node!!!!
+random choose x=1 from [1,4]
+i = 32 for next node, in this iter generate 1 nodes, total 31 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=2 from [1,2]
+i = 35 for next node, in this iter generate 2 nodes, total 34 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 36 for next node, in this iter generate 1 nodes, total 35 nodes, rest_count = 0
+random choose x=130 from [1,595]
+edges_upperbound: 130
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:grey
+fixed_category:cylinder
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 23
+fixed color in generate node!!!!
+random choose x=7 from [1,22]
+i = 7 for next node, in this iter generate 5 nodes, total 6 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 17
+fixed color in generate node!!!!
+random choose x=4 from [1,16]
+i = 12 for next node, in this iter generate 4 nodes, total 11 nodes, rest_count = 13
+fixed color in generate node!!!!
+random choose x=3 from [1,12]
+i = 15 for next node, in this iter generate 3 nodes, total 14 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 9
+fixed color in generate node!!!!
+random choose x=5 from [1,8]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 23 for next node, in this iter generate 1 nodes, total 22 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 24 for next node, in this iter generate 1 nodes, total 23 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 25 for next node, in this iter generate 1 nodes, total 24 nodes, rest_count = 0
+random choose x=99 from [1,276]
+edges_upperbound: 99
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:pink
+fixed_category:torus
+fixed color in generate node!!!!
+random choose x=3 from [1,31]
+i = 4 for next node, in this iter generate 3 nodes, total 3 nodes, rest_count = 29
+fixed color in generate node!!!!
+random choose x=8 from [1,28]
+i = 9 for next node, in this iter generate 5 nodes, total 8 nodes, rest_count = 24
+fixed color in generate node!!!!
+random choose x=3 from [1,23]
+i = 12 for next node, in this iter generate 3 nodes, total 11 nodes, rest_count = 21
+fixed color in generate node!!!!
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 20
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 19
+fixed color in generate node!!!!
+random choose x=1 from [1,18]
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 17
+fixed color in generate node!!!!
+i = 17 for next node, in this iter generate 1 nodes, total 16 nodes, rest_count = 16
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 15
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 20 for next node, in this iter generate 1 nodes, total 19 nodes, rest_count = 13
+fixed color in generate node!!!!
+i = 21 for next node, in this iter generate 1 nodes, total 20 nodes, rest_count = 12
+fixed color in generate node!!!!
+random choose x=2 from [1,11]
+i = 23 for next node, in this iter generate 2 nodes, total 22 nodes, rest_count = 10
+fixed color in generate node!!!!
+random choose x=4 from [1,9]
+i = 27 for next node, in this iter generate 4 nodes, total 26 nodes, rest_count = 6
+fixed color in generate node!!!!
+i = 28 for next node, in this iter generate 1 nodes, total 27 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=2 from [1,3]
+i = 31 for next node, in this iter generate 2 nodes, total 30 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 32 for next node, in this iter generate 1 nodes, total 31 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 0
+random choose x=286 from [1,496]
+edges_upperbound: 286
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:yellow
+fixed_category:torus
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 44
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 43
+fixed color in generate node!!!!
+random choose x=3 from [1,42]
+i = 6 for next node, in this iter generate 3 nodes, total 5 nodes, rest_count = 40
+fixed color in generate node!!!!
+random choose x=1 from [1,39]
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 39
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 38
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 37
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 36
+fixed color in generate node!!!!
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 35
+fixed color in generate node!!!!
+random choose x=7 from [1,34]
+i = 16 for next node, in this iter generate 5 nodes, total 15 nodes, rest_count = 30
+fixed color in generate node!!!!
+i = 17 for next node, in this iter generate 1 nodes, total 16 nodes, rest_count = 29
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 28
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 27
+fixed color in generate node!!!!
+i = 20 for next node, in this iter generate 1 nodes, total 19 nodes, rest_count = 26
+fixed color in generate node!!!!
+random choose x=1 from [1,25]
+i = 21 for next node, in this iter generate 1 nodes, total 20 nodes, rest_count = 25
+fixed color in generate node!!!!
+random choose x=7 from [1,24]
+i = 26 for next node, in this iter generate 5 nodes, total 25 nodes, rest_count = 20
+fixed color in generate node!!!!
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 19
+fixed color in generate node!!!!
+random choose x=5 from [1,18]
+i = 32 for next node, in this iter generate 5 nodes, total 31 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 13
+fixed color in generate node!!!!
+random choose x=2 from [1,12]
+i = 35 for next node, in this iter generate 2 nodes, total 34 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=3 from [1,10]
+i = 38 for next node, in this iter generate 3 nodes, total 37 nodes, rest_count = 8
+fixed color in generate node!!!!
+random choose x=2 from [1,7]
+i = 40 for next node, in this iter generate 2 nodes, total 39 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=3 from [1,5]
+i = 43 for next node, in this iter generate 3 nodes, total 42 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 44 for next node, in this iter generate 1 nodes, total 43 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 45 for next node, in this iter generate 1 nodes, total 44 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 46 for next node, in this iter generate 1 nodes, total 45 nodes, rest_count = 0
+random choose x=153 from [1,990]
+edges_upperbound: 153
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:brown
+fixed_category:cylinder
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 31
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 30
+fixed color in generate node!!!!
+i = 4 for next node, in this iter generate 1 nodes, total 3 nodes, rest_count = 29
+fixed color in generate node!!!!
+i = 5 for next node, in this iter generate 1 nodes, total 4 nodes, rest_count = 28
+fixed color in generate node!!!!
+i = 6 for next node, in this iter generate 1 nodes, total 5 nodes, rest_count = 27
+fixed color in generate node!!!!
+random choose x=16 from [1,26]
+i = 11 for next node, in this iter generate 5 nodes, total 10 nodes, rest_count = 22
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 21
+fixed color in generate node!!!!
+random choose x=5 from [1,20]
+i = 17 for next node, in this iter generate 5 nodes, total 16 nodes, rest_count = 16
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=1 from [1,14]
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 20 for next node, in this iter generate 1 nodes, total 19 nodes, rest_count = 13
+fixed color in generate node!!!!
+i = 21 for next node, in this iter generate 1 nodes, total 20 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=6 from [1,10]
+i = 27 for next node, in this iter generate 5 nodes, total 26 nodes, rest_count = 6
+fixed color in generate node!!!!
+i = 28 for next node, in this iter generate 1 nodes, total 27 nodes, rest_count = 5
+fixed color in generate node!!!!
+random choose x=2 from [1,4]
+i = 30 for next node, in this iter generate 2 nodes, total 29 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 32 for next node, in this iter generate 1 nodes, total 31 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 0
+random choose x=207 from [1,496]
+edges_upperbound: 207
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:pink
+fixed_category:cylinder
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 55
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 54
+fixed color in generate node!!!!
+random choose x=32 from [1,53]
+i = 8 for next node, in this iter generate 5 nodes, total 7 nodes, rest_count = 49
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 48
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 47
+fixed color in generate node!!!!
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 46
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 45
+fixed color in generate node!!!!
+random choose x=1 from [1,44]
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 44
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 43
+fixed color in generate node!!!!
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 42
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 41
+fixed color in generate node!!!!
+i = 17 for next node, in this iter generate 1 nodes, total 16 nodes, rest_count = 40
+fixed color in generate node!!!!
+random choose x=19 from [1,39]
+i = 22 for next node, in this iter generate 5 nodes, total 21 nodes, rest_count = 35
+fixed color in generate node!!!!
+random choose x=3 from [1,34]
+i = 25 for next node, in this iter generate 3 nodes, total 24 nodes, rest_count = 32
+fixed color in generate node!!!!
+random choose x=24 from [1,31]
+i = 30 for next node, in this iter generate 5 nodes, total 29 nodes, rest_count = 27
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 26
+fixed color in generate node!!!!
+i = 32 for next node, in this iter generate 1 nodes, total 31 nodes, rest_count = 25
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 24
+fixed color in generate node!!!!
+i = 34 for next node, in this iter generate 1 nodes, total 33 nodes, rest_count = 23
+fixed color in generate node!!!!
+i = 35 for next node, in this iter generate 1 nodes, total 34 nodes, rest_count = 22
+fixed color in generate node!!!!
+i = 36 for next node, in this iter generate 1 nodes, total 35 nodes, rest_count = 21
+fixed color in generate node!!!!
+random choose x=7 from [1,20]
+i = 41 for next node, in this iter generate 5 nodes, total 40 nodes, rest_count = 16
+fixed color in generate node!!!!
+random choose x=4 from [1,15]
+i = 45 for next node, in this iter generate 4 nodes, total 44 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 46 for next node, in this iter generate 1 nodes, total 45 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=9 from [1,10]
+i = 51 for next node, in this iter generate 5 nodes, total 50 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=2 from [1,5]
+i = 53 for next node, in this iter generate 2 nodes, total 52 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 54 for next node, in this iter generate 1 nodes, total 53 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 55 for next node, in this iter generate 1 nodes, total 54 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 56 for next node, in this iter generate 1 nodes, total 55 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 57 for next node, in this iter generate 1 nodes, total 56 nodes, rest_count = 0
+random choose x=614 from [1,1540]
+edges_upperbound: 614
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:pink
+fixed_category:pyramid
+fixed color in generate node!!!!
+random choose x=56 from [1,79]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 75
+fixed color in generate node!!!!
+random choose x=11 from [1,74]
+i = 11 for next node, in this iter generate 5 nodes, total 10 nodes, rest_count = 70
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 69
+fixed color in generate node!!!!
+random choose x=40 from [1,68]
+i = 17 for next node, in this iter generate 5 nodes, total 16 nodes, rest_count = 64
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 63
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 62
+fixed color in generate node!!!!
+random choose x=20 from [1,61]
+i = 24 for next node, in this iter generate 5 nodes, total 23 nodes, rest_count = 57
+fixed color in generate node!!!!
+random choose x=31 from [1,56]
+i = 29 for next node, in this iter generate 5 nodes, total 28 nodes, rest_count = 52
+fixed color in generate node!!!!
+random choose x=22 from [1,51]
+i = 34 for next node, in this iter generate 5 nodes, total 33 nodes, rest_count = 47
+fixed color in generate node!!!!
+random choose x=17 from [1,46]
+i = 39 for next node, in this iter generate 5 nodes, total 38 nodes, rest_count = 42
+fixed color in generate node!!!!
+i = 40 for next node, in this iter generate 1 nodes, total 39 nodes, rest_count = 41
+fixed color in generate node!!!!
+i = 41 for next node, in this iter generate 1 nodes, total 40 nodes, rest_count = 40
+fixed color in generate node!!!!
+random choose x=4 from [1,39]
+i = 45 for next node, in this iter generate 4 nodes, total 44 nodes, rest_count = 36
+fixed color in generate node!!!!
+random choose x=11 from [1,35]
+i = 50 for next node, in this iter generate 5 nodes, total 49 nodes, rest_count = 31
+fixed color in generate node!!!!
+i = 51 for next node, in this iter generate 1 nodes, total 50 nodes, rest_count = 30
+fixed color in generate node!!!!
+random choose x=8 from [1,29]
+i = 56 for next node, in this iter generate 5 nodes, total 55 nodes, rest_count = 25
+fixed color in generate node!!!!
+i = 57 for next node, in this iter generate 1 nodes, total 56 nodes, rest_count = 24
+fixed color in generate node!!!!
+random choose x=2 from [1,23]
+i = 59 for next node, in this iter generate 2 nodes, total 58 nodes, rest_count = 22
+fixed color in generate node!!!!
+i = 60 for next node, in this iter generate 1 nodes, total 59 nodes, rest_count = 21
+fixed color in generate node!!!!
+i = 61 for next node, in this iter generate 1 nodes, total 60 nodes, rest_count = 20
+fixed color in generate node!!!!
+random choose x=4 from [1,19]
+i = 65 for next node, in this iter generate 4 nodes, total 64 nodes, rest_count = 16
+fixed color in generate node!!!!
+random choose x=8 from [1,15]
+i = 70 for next node, in this iter generate 5 nodes, total 69 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=1 from [1,10]
+i = 71 for next node, in this iter generate 1 nodes, total 70 nodes, rest_count = 10
+fixed color in generate node!!!!
+random choose x=1 from [1,9]
+i = 72 for next node, in this iter generate 1 nodes, total 71 nodes, rest_count = 9
+fixed color in generate node!!!!
+random choose x=1 from [1,8]
+i = 73 for next node, in this iter generate 1 nodes, total 72 nodes, rest_count = 8
+fixed color in generate node!!!!
+i = 74 for next node, in this iter generate 1 nodes, total 73 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=4 from [1,6]
+i = 78 for next node, in this iter generate 4 nodes, total 77 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 79 for next node, in this iter generate 1 nodes, total 78 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 80 for next node, in this iter generate 1 nodes, total 79 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 81 for next node, in this iter generate 1 nodes, total 80 nodes, rest_count = 0
+random choose x=594 from [1,3160]
+edges_upperbound: 594
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:blue
+fixed_category:pyramid
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 41
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 40
+fixed color in generate node!!!!
+random choose x=10 from [1,39]
+i = 8 for next node, in this iter generate 5 nodes, total 7 nodes, rest_count = 35
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 34
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 33
+fixed color in generate node!!!!
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 32
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 31
+fixed color in generate node!!!!
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 30
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 29
+fixed color in generate node!!!!
+random choose x=2 from [1,28]
+i = 16 for next node, in this iter generate 2 nodes, total 15 nodes, rest_count = 27
+fixed color in generate node!!!!
+random choose x=13 from [1,26]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 22
+fixed color in generate node!!!!
+random choose x=14 from [1,21]
+i = 26 for next node, in this iter generate 5 nodes, total 25 nodes, rest_count = 17
+fixed color in generate node!!!!
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 16
+fixed color in generate node!!!!
+random choose x=8 from [1,15]
+i = 32 for next node, in this iter generate 5 nodes, total 31 nodes, rest_count = 11
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 34 for next node, in this iter generate 1 nodes, total 33 nodes, rest_count = 9
+fixed color in generate node!!!!
+i = 35 for next node, in this iter generate 1 nodes, total 34 nodes, rest_count = 8
+fixed color in generate node!!!!
+random choose x=7 from [1,7]
+i = 40 for next node, in this iter generate 5 nodes, total 39 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 41 for next node, in this iter generate 1 nodes, total 40 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 42 for next node, in this iter generate 1 nodes, total 41 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 43 for next node, in this iter generate 1 nodes, total 42 nodes, rest_count = 0
+random choose x=303 from [1,861]
+edges_upperbound: 303
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:brown
+fixed_category:pyramid
+fixed color in generate node!!!!
+random choose x=63 from [1,99]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 95
+fixed color in generate node!!!!
+random choose x=9 from [1,94]
+i = 11 for next node, in this iter generate 5 nodes, total 10 nodes, rest_count = 90
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 89
+fixed color in generate node!!!!
+random choose x=62 from [1,88]
+i = 17 for next node, in this iter generate 5 nodes, total 16 nodes, rest_count = 84
+fixed color in generate node!!!!
+random choose x=62 from [1,83]
+i = 22 for next node, in this iter generate 5 nodes, total 21 nodes, rest_count = 79
+fixed color in generate node!!!!
+i = 23 for next node, in this iter generate 1 nodes, total 22 nodes, rest_count = 78
+fixed color in generate node!!!!
+random choose x=19 from [1,77]
+i = 28 for next node, in this iter generate 5 nodes, total 27 nodes, rest_count = 73
+fixed color in generate node!!!!
+random choose x=4 from [1,72]
+i = 32 for next node, in this iter generate 4 nodes, total 31 nodes, rest_count = 69
+fixed color in generate node!!!!
+random choose x=16 from [1,68]
+i = 37 for next node, in this iter generate 5 nodes, total 36 nodes, rest_count = 64
+fixed color in generate node!!!!
+random choose x=15 from [1,63]
+i = 42 for next node, in this iter generate 5 nodes, total 41 nodes, rest_count = 59
+fixed color in generate node!!!!
+i = 43 for next node, in this iter generate 1 nodes, total 42 nodes, rest_count = 58
+fixed color in generate node!!!!
+random choose x=28 from [1,57]
+i = 48 for next node, in this iter generate 5 nodes, total 47 nodes, rest_count = 53
+fixed color in generate node!!!!
+random choose x=4 from [1,52]
+i = 52 for next node, in this iter generate 4 nodes, total 51 nodes, rest_count = 49
+fixed color in generate node!!!!
+random choose x=28 from [1,48]
+i = 57 for next node, in this iter generate 5 nodes, total 56 nodes, rest_count = 44
+fixed color in generate node!!!!
+random choose x=13 from [1,43]
+i = 62 for next node, in this iter generate 5 nodes, total 61 nodes, rest_count = 39
+fixed color in generate node!!!!
+i = 63 for next node, in this iter generate 1 nodes, total 62 nodes, rest_count = 38
+fixed color in generate node!!!!
+random choose x=2 from [1,37]
+i = 65 for next node, in this iter generate 2 nodes, total 64 nodes, rest_count = 36
+fixed color in generate node!!!!
+random choose x=4 from [1,35]
+i = 69 for next node, in this iter generate 4 nodes, total 68 nodes, rest_count = 32
+fixed color in generate node!!!!
+random choose x=1 from [1,31]
+i = 70 for next node, in this iter generate 1 nodes, total 69 nodes, rest_count = 31
+fixed color in generate node!!!!
+random choose x=5 from [1,30]
+i = 75 for next node, in this iter generate 5 nodes, total 74 nodes, rest_count = 26
+fixed color in generate node!!!!
+i = 76 for next node, in this iter generate 1 nodes, total 75 nodes, rest_count = 25
+fixed color in generate node!!!!
+i = 77 for next node, in this iter generate 1 nodes, total 76 nodes, rest_count = 24
+fixed color in generate node!!!!
+random choose x=4 from [1,23]
+i = 81 for next node, in this iter generate 4 nodes, total 80 nodes, rest_count = 20
+fixed color in generate node!!!!
+random choose x=4 from [1,19]
+i = 85 for next node, in this iter generate 4 nodes, total 84 nodes, rest_count = 16
+fixed color in generate node!!!!
+i = 86 for next node, in this iter generate 1 nodes, total 85 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=5 from [1,14]
+i = 91 for next node, in this iter generate 5 nodes, total 90 nodes, rest_count = 10
+fixed color in generate node!!!!
+random choose x=2 from [1,9]
+i = 93 for next node, in this iter generate 2 nodes, total 92 nodes, rest_count = 8
+fixed color in generate node!!!!
+i = 94 for next node, in this iter generate 1 nodes, total 93 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=2 from [1,6]
+i = 96 for next node, in this iter generate 2 nodes, total 95 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 97 for next node, in this iter generate 1 nodes, total 96 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=1 from [1,3]
+i = 98 for next node, in this iter generate 1 nodes, total 97 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 99 for next node, in this iter generate 1 nodes, total 98 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 100 for next node, in this iter generate 1 nodes, total 99 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 101 for next node, in this iter generate 1 nodes, total 100 nodes, rest_count = 0
+random choose x=4834 from [1,4950]
+edges_upperbound: 4834
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:green
+fixed_category:torus
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 53
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 52
+fixed color in generate node!!!!
+random choose x=2 from [1,51]
+i = 5 for next node, in this iter generate 2 nodes, total 4 nodes, rest_count = 50
+fixed color in generate node!!!!
+random choose x=23 from [1,49]
+i = 10 for next node, in this iter generate 5 nodes, total 9 nodes, rest_count = 45
+fixed color in generate node!!!!
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 44
+fixed color in generate node!!!!
+random choose x=4 from [1,43]
+i = 15 for next node, in this iter generate 4 nodes, total 14 nodes, rest_count = 40
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 39
+fixed color in generate node!!!!
+random choose x=11 from [1,38]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 34
+fixed color in generate node!!!!
+random choose x=10 from [1,33]
+i = 26 for next node, in this iter generate 5 nodes, total 25 nodes, rest_count = 29
+fixed color in generate node!!!!
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 28
+fixed color in generate node!!!!
+random choose x=8 from [1,27]
+i = 32 for next node, in this iter generate 5 nodes, total 31 nodes, rest_count = 23
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 22
+fixed color in generate node!!!!
+random choose x=7 from [1,21]
+i = 38 for next node, in this iter generate 5 nodes, total 37 nodes, rest_count = 17
+fixed color in generate node!!!!
+random choose x=3 from [1,16]
+i = 41 for next node, in this iter generate 3 nodes, total 40 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 42 for next node, in this iter generate 1 nodes, total 41 nodes, rest_count = 13
+fixed color in generate node!!!!
+i = 43 for next node, in this iter generate 1 nodes, total 42 nodes, rest_count = 12
+fixed color in generate node!!!!
+random choose x=8 from [1,11]
+i = 48 for next node, in this iter generate 5 nodes, total 47 nodes, rest_count = 7
+fixed color in generate node!!!!
+i = 49 for next node, in this iter generate 1 nodes, total 48 nodes, rest_count = 6
+fixed color in generate node!!!!
+i = 50 for next node, in this iter generate 1 nodes, total 49 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 51 for next node, in this iter generate 1 nodes, total 50 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 52 for next node, in this iter generate 1 nodes, total 51 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=2 from [1,2]
+i = 54 for next node, in this iter generate 2 nodes, total 53 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 55 for next node, in this iter generate 1 nodes, total 54 nodes, rest_count = 0
+random choose x=108 from [1,1431]
+edges_upperbound: 108
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:blue
+fixed_category:cylinder
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 89
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 88
+fixed color in generate node!!!!
+random choose x=22 from [1,87]
+i = 8 for next node, in this iter generate 5 nodes, total 7 nodes, rest_count = 83
+fixed color in generate node!!!!
+random choose x=18 from [1,82]
+i = 13 for next node, in this iter generate 5 nodes, total 12 nodes, rest_count = 78
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 77
+fixed color in generate node!!!!
+random choose x=48 from [1,76]
+i = 19 for next node, in this iter generate 5 nodes, total 18 nodes, rest_count = 72
+fixed color in generate node!!!!
+random choose x=20 from [1,71]
+i = 24 for next node, in this iter generate 5 nodes, total 23 nodes, rest_count = 67
+fixed color in generate node!!!!
+random choose x=31 from [1,66]
+i = 29 for next node, in this iter generate 5 nodes, total 28 nodes, rest_count = 62
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 61
+fixed color in generate node!!!!
+random choose x=4 from [1,60]
+i = 34 for next node, in this iter generate 4 nodes, total 33 nodes, rest_count = 57
+fixed color in generate node!!!!
+random choose x=7 from [1,56]
+i = 39 for next node, in this iter generate 5 nodes, total 38 nodes, rest_count = 52
+fixed color in generate node!!!!
+random choose x=24 from [1,51]
+i = 44 for next node, in this iter generate 5 nodes, total 43 nodes, rest_count = 47
+fixed color in generate node!!!!
+random choose x=1 from [1,46]
+i = 45 for next node, in this iter generate 1 nodes, total 44 nodes, rest_count = 46
+fixed color in generate node!!!!
+i = 46 for next node, in this iter generate 1 nodes, total 45 nodes, rest_count = 45
+fixed color in generate node!!!!
+i = 47 for next node, in this iter generate 1 nodes, total 46 nodes, rest_count = 44
+fixed color in generate node!!!!
+random choose x=42 from [1,43]
+i = 52 for next node, in this iter generate 5 nodes, total 51 nodes, rest_count = 39
+fixed color in generate node!!!!
+i = 53 for next node, in this iter generate 1 nodes, total 52 nodes, rest_count = 38
+fixed color in generate node!!!!
+i = 54 for next node, in this iter generate 1 nodes, total 53 nodes, rest_count = 37
+fixed color in generate node!!!!
+random choose x=6 from [1,36]
+i = 59 for next node, in this iter generate 5 nodes, total 58 nodes, rest_count = 32
+fixed color in generate node!!!!
+random choose x=9 from [1,31]
+i = 64 for next node, in this iter generate 5 nodes, total 63 nodes, rest_count = 27
+fixed color in generate node!!!!
+random choose x=2 from [1,26]
+i = 66 for next node, in this iter generate 2 nodes, total 65 nodes, rest_count = 25
+fixed color in generate node!!!!
+random choose x=7 from [1,24]
+i = 71 for next node, in this iter generate 5 nodes, total 70 nodes, rest_count = 20
+fixed color in generate node!!!!
+i = 72 for next node, in this iter generate 1 nodes, total 71 nodes, rest_count = 19
+fixed color in generate node!!!!
+random choose x=12 from [1,18]
+i = 77 for next node, in this iter generate 5 nodes, total 76 nodes, rest_count = 14
+fixed color in generate node!!!!
+random choose x=7 from [1,13]
+i = 82 for next node, in this iter generate 5 nodes, total 81 nodes, rest_count = 9
+fixed color in generate node!!!!
+i = 83 for next node, in this iter generate 1 nodes, total 82 nodes, rest_count = 8
+fixed color in generate node!!!!
+i = 84 for next node, in this iter generate 1 nodes, total 83 nodes, rest_count = 7
+fixed color in generate node!!!!
+i = 85 for next node, in this iter generate 1 nodes, total 84 nodes, rest_count = 6
+fixed color in generate node!!!!
+i = 86 for next node, in this iter generate 1 nodes, total 85 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 87 for next node, in this iter generate 1 nodes, total 86 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 88 for next node, in this iter generate 1 nodes, total 87 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=2 from [1,2]
+i = 90 for next node, in this iter generate 2 nodes, total 89 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 91 for next node, in this iter generate 1 nodes, total 90 nodes, rest_count = 0
+random choose x=1178 from [1,4005]
+edges_upperbound: 1178
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:blue
+fixed_category:cone
+fixed color in generate node!!!!
+random choose x=3 from [1,48]
+i = 4 for next node, in this iter generate 3 nodes, total 3 nodes, rest_count = 46
+fixed color in generate node!!!!
+i = 5 for next node, in this iter generate 1 nodes, total 4 nodes, rest_count = 45
+fixed color in generate node!!!!
+random choose x=35 from [1,44]
+i = 10 for next node, in this iter generate 5 nodes, total 9 nodes, rest_count = 40
+fixed color in generate node!!!!
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 39
+fixed color in generate node!!!!
+random choose x=18 from [1,38]
+i = 16 for next node, in this iter generate 5 nodes, total 15 nodes, rest_count = 34
+fixed color in generate node!!!!
+random choose x=7 from [1,33]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 29
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 28
+fixed color in generate node!!!!
+random choose x=3 from [1,27]
+i = 25 for next node, in this iter generate 3 nodes, total 24 nodes, rest_count = 25
+fixed color in generate node!!!!
+i = 26 for next node, in this iter generate 1 nodes, total 25 nodes, rest_count = 24
+fixed color in generate node!!!!
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 23
+fixed color in generate node!!!!
+i = 28 for next node, in this iter generate 1 nodes, total 27 nodes, rest_count = 22
+fixed color in generate node!!!!
+random choose x=8 from [1,21]
+i = 33 for next node, in this iter generate 5 nodes, total 32 nodes, rest_count = 17
+fixed color in generate node!!!!
+i = 34 for next node, in this iter generate 1 nodes, total 33 nodes, rest_count = 16
+fixed color in generate node!!!!
+i = 35 for next node, in this iter generate 1 nodes, total 34 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=9 from [1,14]
+i = 40 for next node, in this iter generate 5 nodes, total 39 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 41 for next node, in this iter generate 1 nodes, total 40 nodes, rest_count = 9
+fixed color in generate node!!!!
+random choose x=7 from [1,8]
+i = 46 for next node, in this iter generate 5 nodes, total 45 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=3 from [1,3]
+i = 49 for next node, in this iter generate 3 nodes, total 48 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 50 for next node, in this iter generate 1 nodes, total 49 nodes, rest_count = 0
+random choose x=614 from [1,1176]
+edges_upperbound: 614
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:yellow
+fixed_category:sphere
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 31
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 30
+fixed color in generate node!!!!
+i = 4 for next node, in this iter generate 1 nodes, total 3 nodes, rest_count = 29
+fixed color in generate node!!!!
+i = 5 for next node, in this iter generate 1 nodes, total 4 nodes, rest_count = 28
+fixed color in generate node!!!!
+random choose x=3 from [1,27]
+i = 8 for next node, in this iter generate 3 nodes, total 7 nodes, rest_count = 25
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 24
+fixed color in generate node!!!!
+random choose x=10 from [1,23]
+i = 14 for next node, in this iter generate 5 nodes, total 13 nodes, rest_count = 19
+fixed color in generate node!!!!
+random choose x=1 from [1,18]
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 17
+fixed color in generate node!!!!
+i = 17 for next node, in this iter generate 1 nodes, total 16 nodes, rest_count = 16
+fixed color in generate node!!!!
+random choose x=2 from [1,15]
+i = 19 for next node, in this iter generate 2 nodes, total 18 nodes, rest_count = 14
+fixed color in generate node!!!!
+random choose x=12 from [1,13]
+i = 24 for next node, in this iter generate 5 nodes, total 23 nodes, rest_count = 9
+fixed color in generate node!!!!
+i = 25 for next node, in this iter generate 1 nodes, total 24 nodes, rest_count = 8
+fixed color in generate node!!!!
+i = 26 for next node, in this iter generate 1 nodes, total 25 nodes, rest_count = 7
+fixed color in generate node!!!!
+i = 27 for next node, in this iter generate 1 nodes, total 26 nodes, rest_count = 6
+fixed color in generate node!!!!
+i = 28 for next node, in this iter generate 1 nodes, total 27 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 32 for next node, in this iter generate 1 nodes, total 31 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 0
+random choose x=124 from [1,496]
+edges_upperbound: 124
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:yellow
+fixed_category:cone
+fixed color in generate node!!!!
+random choose x=13 from [1,39]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 35
+fixed color in generate node!!!!
+random choose x=11 from [1,34]
+i = 11 for next node, in this iter generate 5 nodes, total 10 nodes, rest_count = 30
+fixed color in generate node!!!!
+random choose x=13 from [1,29]
+i = 16 for next node, in this iter generate 5 nodes, total 15 nodes, rest_count = 25
+fixed color in generate node!!!!
+random choose x=12 from [1,24]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 20
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 19
+fixed color in generate node!!!!
+i = 23 for next node, in this iter generate 1 nodes, total 22 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 24 for next node, in this iter generate 1 nodes, total 23 nodes, rest_count = 17
+fixed color in generate node!!!!
+random choose x=1 from [1,16]
+i = 25 for next node, in this iter generate 1 nodes, total 24 nodes, rest_count = 16
+fixed color in generate node!!!!
+random choose x=7 from [1,15]
+i = 30 for next node, in this iter generate 5 nodes, total 29 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=1 from [1,10]
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 10
+fixed color in generate node!!!!
+random choose x=2 from [1,9]
+i = 33 for next node, in this iter generate 2 nodes, total 32 nodes, rest_count = 8
+fixed color in generate node!!!!
+i = 34 for next node, in this iter generate 1 nodes, total 33 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=1 from [1,6]
+i = 35 for next node, in this iter generate 1 nodes, total 34 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=5 from [1,5]
+i = 40 for next node, in this iter generate 5 nodes, total 39 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 41 for next node, in this iter generate 1 nodes, total 40 nodes, rest_count = 0
+random choose x=219 from [1,780]
+edges_upperbound: 219
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:grey
+fixed_category:cone
+fixed color in generate node!!!!
+random choose x=10 from [1,49]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 45
+fixed color in generate node!!!!
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 44
+fixed color in generate node!!!!
+random choose x=9 from [1,43]
+i = 12 for next node, in this iter generate 5 nodes, total 11 nodes, rest_count = 39
+fixed color in generate node!!!!
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 38
+fixed color in generate node!!!!
+random choose x=4 from [1,37]
+i = 17 for next node, in this iter generate 4 nodes, total 16 nodes, rest_count = 34
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 33
+fixed color in generate node!!!!
+random choose x=17 from [1,32]
+i = 23 for next node, in this iter generate 5 nodes, total 22 nodes, rest_count = 28
+fixed color in generate node!!!!
+random choose x=11 from [1,27]
+i = 28 for next node, in this iter generate 5 nodes, total 27 nodes, rest_count = 23
+fixed color in generate node!!!!
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 22
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 21
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 20
+fixed color in generate node!!!!
+random choose x=13 from [1,19]
+i = 36 for next node, in this iter generate 5 nodes, total 35 nodes, rest_count = 15
+fixed color in generate node!!!!
+random choose x=3 from [1,14]
+i = 39 for next node, in this iter generate 3 nodes, total 38 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 40 for next node, in this iter generate 1 nodes, total 39 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=1 from [1,10]
+i = 41 for next node, in this iter generate 1 nodes, total 40 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 42 for next node, in this iter generate 1 nodes, total 41 nodes, rest_count = 9
+fixed color in generate node!!!!
+i = 43 for next node, in this iter generate 1 nodes, total 42 nodes, rest_count = 8
+fixed color in generate node!!!!
+i = 44 for next node, in this iter generate 1 nodes, total 43 nodes, rest_count = 7
+fixed color in generate node!!!!
+random choose x=1 from [1,6]
+i = 45 for next node, in this iter generate 1 nodes, total 44 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=2 from [1,5]
+i = 47 for next node, in this iter generate 2 nodes, total 46 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=1 from [1,3]
+i = 48 for next node, in this iter generate 1 nodes, total 47 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 49 for next node, in this iter generate 1 nodes, total 48 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 50 for next node, in this iter generate 1 nodes, total 49 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 51 for next node, in this iter generate 1 nodes, total 50 nodes, rest_count = 0
+random choose x=194 from [1,1225]
+edges_upperbound: 194
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:grey
+fixed_category:torus
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 53
+fixed color in generate node!!!!
+random choose x=4 from [1,52]
+i = 6 for next node, in this iter generate 4 nodes, total 5 nodes, rest_count = 49
+fixed color in generate node!!!!
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 48
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 47
+fixed color in generate node!!!!
+random choose x=5 from [1,46]
+i = 13 for next node, in this iter generate 5 nodes, total 12 nodes, rest_count = 42
+fixed color in generate node!!!!
+random choose x=2 from [1,41]
+i = 15 for next node, in this iter generate 2 nodes, total 14 nodes, rest_count = 40
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 39
+fixed color in generate node!!!!
+i = 17 for next node, in this iter generate 1 nodes, total 16 nodes, rest_count = 38
+fixed color in generate node!!!!
+i = 18 for next node, in this iter generate 1 nodes, total 17 nodes, rest_count = 37
+fixed color in generate node!!!!
+random choose x=17 from [1,36]
+i = 23 for next node, in this iter generate 5 nodes, total 22 nodes, rest_count = 32
+fixed color in generate node!!!!
+random choose x=17 from [1,31]
+i = 28 for next node, in this iter generate 5 nodes, total 27 nodes, rest_count = 27
+fixed color in generate node!!!!
+random choose x=10 from [1,26]
+i = 33 for next node, in this iter generate 5 nodes, total 32 nodes, rest_count = 22
+fixed color in generate node!!!!
+random choose x=14 from [1,21]
+i = 38 for next node, in this iter generate 5 nodes, total 37 nodes, rest_count = 17
+fixed color in generate node!!!!
+i = 39 for next node, in this iter generate 1 nodes, total 38 nodes, rest_count = 16
+fixed color in generate node!!!!
+random choose x=4 from [1,15]
+i = 43 for next node, in this iter generate 4 nodes, total 42 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 44 for next node, in this iter generate 1 nodes, total 43 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=7 from [1,10]
+i = 49 for next node, in this iter generate 5 nodes, total 48 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=3 from [1,5]
+i = 52 for next node, in this iter generate 3 nodes, total 51 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 53 for next node, in this iter generate 1 nodes, total 52 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 54 for next node, in this iter generate 1 nodes, total 53 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 55 for next node, in this iter generate 1 nodes, total 54 nodes, rest_count = 0
+random choose x=407 from [1,1431]
+edges_upperbound: 407
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:black
+fixed_category:pyramid
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 29
+fixed color in generate node!!!!
+random choose x=11 from [1,28]
+i = 7 for next node, in this iter generate 5 nodes, total 6 nodes, rest_count = 24
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 23
+fixed color in generate node!!!!
+random choose x=7 from [1,22]
+i = 13 for next node, in this iter generate 5 nodes, total 12 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 17
+fixed color in generate node!!!!
+random choose x=3 from [1,16]
+i = 17 for next node, in this iter generate 3 nodes, total 16 nodes, rest_count = 14
+fixed color in generate node!!!!
+random choose x=6 from [1,13]
+i = 22 for next node, in this iter generate 5 nodes, total 21 nodes, rest_count = 9
+fixed color in generate node!!!!
+i = 23 for next node, in this iter generate 1 nodes, total 22 nodes, rest_count = 8
+fixed color in generate node!!!!
+random choose x=4 from [1,7]
+i = 27 for next node, in this iter generate 4 nodes, total 26 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 28 for next node, in this iter generate 1 nodes, total 27 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 30 for next node, in this iter generate 1 nodes, total 29 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 31 for next node, in this iter generate 1 nodes, total 30 nodes, rest_count = 0
+random choose x=37 from [1,435]
+edges_upperbound: 37
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:brown
+fixed_category:cylinder
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 69
+fixed color in generate node!!!!
+random choose x=34 from [1,68]
+i = 7 for next node, in this iter generate 5 nodes, total 6 nodes, rest_count = 64
+fixed color in generate node!!!!
+i = 8 for next node, in this iter generate 1 nodes, total 7 nodes, rest_count = 63
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 62
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 61
+fixed color in generate node!!!!
+random choose x=6 from [1,60]
+i = 15 for next node, in this iter generate 5 nodes, total 14 nodes, rest_count = 56
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 55
+fixed color in generate node!!!!
+random choose x=11 from [1,54]
+i = 21 for next node, in this iter generate 5 nodes, total 20 nodes, rest_count = 50
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 49
+fixed color in generate node!!!!
+i = 23 for next node, in this iter generate 1 nodes, total 22 nodes, rest_count = 48
+fixed color in generate node!!!!
+i = 24 for next node, in this iter generate 1 nodes, total 23 nodes, rest_count = 47
+fixed color in generate node!!!!
+random choose x=16 from [1,46]
+i = 29 for next node, in this iter generate 5 nodes, total 28 nodes, rest_count = 42
+fixed color in generate node!!!!
+random choose x=4 from [1,41]
+i = 33 for next node, in this iter generate 4 nodes, total 32 nodes, rest_count = 38
+fixed color in generate node!!!!
+i = 34 for next node, in this iter generate 1 nodes, total 33 nodes, rest_count = 37
+fixed color in generate node!!!!
+i = 35 for next node, in this iter generate 1 nodes, total 34 nodes, rest_count = 36
+fixed color in generate node!!!!
+i = 36 for next node, in this iter generate 1 nodes, total 35 nodes, rest_count = 35
+fixed color in generate node!!!!
+i = 37 for next node, in this iter generate 1 nodes, total 36 nodes, rest_count = 34
+fixed color in generate node!!!!
+random choose x=1 from [1,33]
+i = 38 for next node, in this iter generate 1 nodes, total 37 nodes, rest_count = 33
+fixed color in generate node!!!!
+random choose x=12 from [1,32]
+i = 43 for next node, in this iter generate 5 nodes, total 42 nodes, rest_count = 28
+fixed color in generate node!!!!
+random choose x=11 from [1,27]
+i = 48 for next node, in this iter generate 5 nodes, total 47 nodes, rest_count = 23
+fixed color in generate node!!!!
+random choose x=9 from [1,22]
+i = 53 for next node, in this iter generate 5 nodes, total 52 nodes, rest_count = 18
+fixed color in generate node!!!!
+random choose x=4 from [1,17]
+i = 57 for next node, in this iter generate 4 nodes, total 56 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 58 for next node, in this iter generate 1 nodes, total 57 nodes, rest_count = 13
+fixed color in generate node!!!!
+random choose x=1 from [1,12]
+i = 59 for next node, in this iter generate 1 nodes, total 58 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 60 for next node, in this iter generate 1 nodes, total 59 nodes, rest_count = 11
+fixed color in generate node!!!!
+i = 61 for next node, in this iter generate 1 nodes, total 60 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 62 for next node, in this iter generate 1 nodes, total 61 nodes, rest_count = 9
+fixed color in generate node!!!!
+random choose x=4 from [1,8]
+i = 66 for next node, in this iter generate 4 nodes, total 65 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 67 for next node, in this iter generate 1 nodes, total 66 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 68 for next node, in this iter generate 1 nodes, total 67 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=2 from [1,2]
+i = 70 for next node, in this iter generate 2 nodes, total 69 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 71 for next node, in this iter generate 1 nodes, total 70 nodes, rest_count = 0
+random choose x=448 from [1,2415]
+edges_upperbound: 448
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:brown
+fixed_category:sphere
+fixed color in generate node!!!!
+i = 2 for next node, in this iter generate 1 nodes, total 1 nodes, rest_count = 14
+fixed color in generate node!!!!
+i = 3 for next node, in this iter generate 1 nodes, total 2 nodes, rest_count = 13
+fixed color in generate node!!!!
+i = 4 for next node, in this iter generate 1 nodes, total 3 nodes, rest_count = 12
+fixed color in generate node!!!!
+random choose x=4 from [1,11]
+i = 8 for next node, in this iter generate 4 nodes, total 7 nodes, rest_count = 8
+fixed color in generate node!!!!
+i = 9 for next node, in this iter generate 1 nodes, total 8 nodes, rest_count = 7
+fixed color in generate node!!!!
+i = 10 for next node, in this iter generate 1 nodes, total 9 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=1 from [1,5]
+i = 11 for next node, in this iter generate 1 nodes, total 10 nodes, rest_count = 5
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=1 from [1,3]
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 3
+fixed color in generate node!!!!
+random choose x=1 from [1,2]
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 2
+fixed color in generate node!!!!
+rank:4
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:brown
+fixed_category:cube
+fixed color in generate node!!!!
+random choose x=6 from [1,31]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 27
+fixed color in generate node!!!!
+i = 7 for next node, in this iter generate 1 nodes, total 6 nodes, rest_count = 26
+fixed color in generate node!!!!
+random choose x=5 from [1,25]
+i = 12 for next node, in this iter generate 5 nodes, total 11 nodes, rest_count = 21
+fixed color in generate node!!!!
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 20
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 19
+fixed color in generate node!!!!
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 18
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 17
+fixed color in generate node!!!!
+i = 17 for next node, in this iter generate 1 nodes, total 16 nodes, rest_count = 16
+fixed color in generate node!!!!
+random choose x=4 from [1,15]
+i = 21 for next node, in this iter generate 4 nodes, total 20 nodes, rest_count = 12
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 11
+fixed color in generate node!!!!
+random choose x=7 from [1,10]
+i = 27 for next node, in this iter generate 5 nodes, total 26 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=1 from [1,5]
+i = 28 for next node, in this iter generate 1 nodes, total 27 nodes, rest_count = 5
+fixed color in generate node!!!!
+random choose x=1 from [1,4]
+i = 29 for next node, in this iter generate 1 nodes, total 28 nodes, rest_count = 4
+fixed color in generate node!!!!
+random choose x=3 from [1,3]
+i = 32 for next node, in this iter generate 3 nodes, total 31 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 33 for next node, in this iter generate 1 nodes, total 32 nodes, rest_count = 0
+random choose x=24 from [1,496]
+edges_upperbound: 24
+generate graph: 32 nodes, 24 edges,
+  0%|          | 0/125 [00:00<?, ?it/s]
+rank:7
+scene in generate_graph:geometric_multiply
+yes !!! is geometric_multiply, node_color fixed:green
+fixed_category:cube
+fixed color in generate node!!!!
+random choose x=5 from [1,20]
+i = 6 for next node, in this iter generate 5 nodes, total 5 nodes, rest_count = 16
+fixed color in generate node!!!!
+random choose x=6 from [1,15]
+i = 11 for next node, in this iter generate 5 nodes, total 10 nodes, rest_count = 11
+fixed color in generate node!!!!
+i = 12 for next node, in this iter generate 1 nodes, total 11 nodes, rest_count = 10
+fixed color in generate node!!!!
+i = 13 for next node, in this iter generate 1 nodes, total 12 nodes, rest_count = 9
+fixed color in generate node!!!!
+i = 14 for next node, in this iter generate 1 nodes, total 13 nodes, rest_count = 8
+fixed color in generate node!!!!
+random choose x=1 from [1,7]
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 7
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 6
+fixed color in generate node!!!!
+random choose x=2 from [1,5]
+i = 18 for next node, in this iter generate 2 nodes, total 17 nodes, rest_count = 4
+fixed color in generate node!!!!
+i = 19 for next node, in this iter generate 1 nodes, total 18 nodes, rest_count = 3
+fixed color in generate node!!!!
+i = 20 for next node, in this iter generate 1 nodes, total 19 nodes, rest_count = 2
+fixed color in generate node!!!!
+i = 21 for next node, in this iter generate 1 nodes, total 20 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 22 for next node, in this iter generate 1 nodes, total 21 nodes, rest_count = 0
+random choose x=22 from [1,210]
+edges_upperbound: 22
+generate graph: 21 nodes, 22 edges,
+  0%|          | 0/125 [00:00<?, ?it/s]
+i = 15 for next node, in this iter generate 1 nodes, total 14 nodes, rest_count = 1
+fixed color in generate node!!!!
+i = 16 for next node, in this iter generate 1 nodes, total 15 nodes, rest_count = 0
+random choose x=2 from [1,105]
+edges_upperbound: 2
+generate graph: 15 nodes, 2 edges,
+  0%|          | 0/125 [00:00<?, ?it/s]
+  0%|          | 0/60 [00:00<?, ?it/s][A
+  0%|          | 0/60 [00:00<?, ?it/s][A
+  0%|          | 0/60 [00:00<?, ?it/s][A
+  0%|          | 0/60 [00:00<?, ?it/s][A
+  0%|          | 0/60 [00:00<?, ?it/s][A
+  0%|          | 0/60 [00:00<?, ?it/s][A
+  0%|          | 0/60 [00:00<?, ?it/s][A
+  0%|          | 0/60 [00:00<?, ?it/s][A
+  2%|▏         | 1/60 [00:01<01:22,  1.41s/it][A
+  2%|▏         | 1/60 [00:01<01:23,  1.41s/it][A
+  2%|▏         | 1/60 [00:01<01:24,  1.43s/it][A
+  2%|▏         | 1/60 [00:01<01:23,  1.42s/it][A
+  2%|▏         | 1/60 [00:01<01:25,  1.45s/it][A
+  2%|▏         | 1/60 [00:01<01:24,  1.43s/it][A
+  2%|▏         | 1/60 [00:01<01:24,  1.43s/it][A
+  2%|▏         | 1/60 [00:01<01:23,  1.41s/it][A
+  3%|▎         | 2/60 [00:02<01:16,  1.32s/it][A
+  3%|▎         | 2/60 [00:02<01:17,  1.33s/it][A
+  3%|▎         | 2/60 [00:02<01:17,  1.33s/it][A
+  3%|▎         | 2/60 [00:02<01:16,  1.33s/it][A
+  3%|▎         | 2/60 [00:02<01:18,  1.35s/it][A
+  3%|▎         | 2/60 [00:02<01:17,  1.33s/it][A
+  3%|▎         | 2/60 [00:02<01:17,  1.33s/it][A
+  3%|▎         | 2/60 [00:02<01:16,  1.32s/it][A
+  5%|▌         | 3/60 [00:04<01:16,  1.35s/it][A
+  5%|▌         | 3/60 [00:04<01:16,  1.35s/it][A
+  5%|▌         | 3/60 [00:04<01:17,  1.36s/it][A
+  5%|▌         | 3/60 [00:04<01:17,  1.36s/it][A
+  5%|▌         | 3/60 [00:04<01:17,  1.37s/it][A
+  5%|▌         | 3/60 [00:04<01:16,  1.35s/it][A
+  5%|▌         | 3/60 [00:04<01:16,  1.35s/it][A
+  5%|▌         | 3/60 [00:04<01:16,  1.35s/it][A
+  7%|▋         | 4/60 [00:05<01:16,  1.36s/it][A
+  7%|▋         | 4/60 [00:05<01:16,  1.36s/it][A
+  7%|▋         | 4/60 [00:05<01:16,  1.37s/it][A
+  7%|▋         | 4/60 [00:05<01:16,  1.37s/it][A
+  7%|▋         | 4/60 [00:05<01:17,  1.38s/it][A
+  7%|▋         | 4/60 [00:05<01:15,  1.36s/it][A
+  7%|▋         | 4/60 [00:05<01:16,  1.36s/it][A
+  7%|▋         | 4/60 [00:05<01:16,  1.36s/it][A
+  8%|▊         | 5/60 [00:06<01:15,  1.36s/it][A
+  8%|▊         | 5/60 [00:06<01:14,  1.36s/it][A
+  8%|▊         | 5/60 [00:06<01:15,  1.37s/it][A
+  8%|▊         | 5/60 [00:06<01:15,  1.38s/it][A
+  8%|▊         | 5/60 [00:06<01:16,  1.38s/it][A
+  8%|▊         | 5/60 [00:06<01:14,  1.36s/it][A
+  8%|▊         | 5/60 [00:06<01:15,  1.36s/it][A
+  8%|▊         | 5/60 [00:06<01:15,  1.37s/it][A
+ 10%|█         | 6/60 [00:08<01:13,  1.37s/it][A
+ 10%|█         | 6/60 [00:08<01:13,  1.37s/it][A
+ 10%|█         | 6/60 [00:08<01:14,  1.38s/it][A
+ 10%|█         | 6/60 [00:08<01:14,  1.38s/it][A
+ 10%|█         | 6/60 [00:08<01:14,  1.39s/it][A
+ 10%|█         | 6/60 [00:08<01:13,  1.37s/it][A
+ 10%|█         | 6/60 [00:08<01:13,  1.37s/it][A
+ 10%|█         | 6/60 [00:08<01:13,  1.37s/it][A
+ 12%|█▏        | 7/60 [00:09<01:12,  1.37s/it][A
+ 12%|█▏        | 7/60 [00:09<01:12,  1.37s/it][A
+ 12%|█▏        | 7/60 [00:09<01:13,  1.38s/it][A
+ 12%|█▏        | 7/60 [00:09<01:13,  1.39s/it][A
+ 12%|█▏        | 7/60 [00:09<01:13,  1.39s/it][A
+ 12%|█▏        | 7/60 [00:09<01:12,  1.37s/it][A
+ 12%|█▏        | 7/60 [00:09<01:12,  1.37s/it][A
+ 12%|█▏        | 7/60 [00:09<01:12,  1.37s/it][A
+ 13%|█▎        | 8/60 [00:10<01:11,  1.37s/it][A
+ 13%|█▎        | 8/60 [00:10<01:11,  1.37s/it][A
+ 13%|█▎        | 8/60 [00:11<01:11,  1.38s/it][A
+ 13%|█▎        | 8/60 [00:11<01:12,  1.39s/it][A
+ 13%|█▎        | 8/60 [00:11<01:12,  1.39s/it][A
+ 13%|█▎        | 8/60 [00:10<01:11,  1.37s/it][A
+ 13%|█▎        | 8/60 [00:10<01:11,  1.38s/it][A
+ 13%|█▎        | 8/60 [00:10<01:11,  1.38s/it][A
+ 15%|█▌        | 9/60 [00:12<01:10,  1.38s/it][A
+ 15%|█▌        | 9/60 [00:12<01:10,  1.37s/it][A
+ 15%|█▌        | 9/60 [00:12<01:10,  1.38s/it][A
+ 15%|█▌        | 9/60 [00:12<01:11,  1.39s/it][A
+ 15%|█▌        | 9/60 [00:12<01:11,  1.39s/it][A
+ 15%|█▌        | 9/60 [00:12<01:10,  1.37s/it][A
+ 15%|█▌        | 9/60 [00:12<01:10,  1.38s/it][A
+ 15%|█▌        | 9/60 [00:12<01:10,  1.38s/it][A
+ 17%|█▋        | 10/60 [00:13<01:08,  1.38s/it][A
+ 17%|█▋        | 10/60 [00:13<01:08,  1.37s/it][A
+ 17%|█▋        | 10/60 [00:13<01:09,  1.39s/it][A
+ 17%|█▋        | 10/60 [00:13<01:09,  1.39s/it][A
+ 17%|█▋        | 10/60 [00:13<01:09,  1.40s/it][A
+ 17%|█▋        | 10/60 [00:13<01:08,  1.38s/it][A
+ 17%|█▋        | 10/60 [00:13<01:08,  1.38s/it][A
+ 17%|█▋        | 10/60 [00:13<01:09,  1.38s/it][A
+ 18%|█▊        | 11/60 [00:15<01:07,  1.38s/it][A
+ 18%|█▊        | 11/60 [00:15<01:07,  1.38s/it][A
+ 18%|█▊        | 11/60 [00:15<01:07,  1.39s/it][A
+ 18%|█▊        | 11/60 [00:15<01:08,  1.40s/it][A
+ 18%|█▊        | 11/60 [00:15<01:08,  1.40s/it][A
+ 18%|█▊        | 11/60 [00:15<01:07,  1.38s/it][A
+ 18%|█▊        | 11/60 [00:15<01:07,  1.38s/it][A
+ 18%|█▊        | 11/60 [00:15<01:07,  1.38s/it][A
+ 20%|██        | 12/60 [00:16<01:06,  1.38s/it][A
+ 20%|██        | 12/60 [00:16<01:06,  1.38s/it][A
+ 20%|██        | 12/60 [00:16<01:06,  1.39s/it][A
+ 20%|██        | 12/60 [00:16<01:07,  1.40s/it][A
+ 20%|██        | 12/60 [00:16<01:07,  1.40s/it][A
+ 20%|██        | 12/60 [00:16<01:06,  1.38s/it][A
+ 20%|██        | 12/60 [00:16<01:06,  1.38s/it][A
+ 20%|██        | 12/60 [00:16<01:06,  1.38s/it][A
+ 22%|██▏       | 13/60 [00:17<01:04,  1.38s/it][A
+ 22%|██▏       | 13/60 [00:17<01:04,  1.38s/it][A
+ 22%|██▏       | 13/60 [00:17<01:05,  1.39s/it][A
+ 22%|██▏       | 13/60 [00:18<01:05,  1.40s/it][A
+ 22%|██▏       | 13/60 [00:17<01:04,  1.38s/it][A
+ 22%|██▏       | 13/60 [00:18<01:05,  1.40s/it][A
+ 22%|██▏       | 13/60 [00:17<01:04,  1.38s/it][A
+ 22%|██▏       | 13/60 [00:17<01:05,  1.38s/it][A
+ 23%|██▎       | 14/60 [00:19<01:03,  1.38s/it][A
+ 23%|██▎       | 14/60 [00:19<01:03,  1.38s/it][A
+ 23%|██▎       | 14/60 [00:19<01:03,  1.39s/it][A
+ 23%|██▎       | 14/60 [00:19<01:04,  1.40s/it][A
+ 23%|██▎       | 14/60 [00:19<01:03,  1.38s/it][A
+ 23%|██▎       | 14/60 [00:19<01:04,  1.40s/it][A
+ 23%|██▎       | 14/60 [00:19<01:03,  1.38s/it][A
+ 23%|██▎       | 14/60 [00:19<01:03,  1.38s/it][A
+ 25%|██▌       | 15/60 [00:20<01:01,  1.38s/it][A
+ 25%|██▌       | 15/60 [00:20<01:02,  1.38s/it][A
+ 25%|██▌       | 15/60 [00:20<01:02,  1.39s/it][A
+ 25%|██▌       | 15/60 [00:20<01:02,  1.40s/it][A
+ 25%|██▌       | 15/60 [00:20<01:02,  1.38s/it][A
+ 25%|██▌       | 15/60 [00:20<01:02,  1.40s/it][A
+ 25%|██▌       | 15/60 [00:20<01:02,  1.38s/it][A
+ 25%|██▌       | 15/60 [00:20<01:02,  1.39s/it][A
+ 27%|██▋       | 16/60 [00:21<01:00,  1.38s/it][A
+ 27%|██▋       | 16/60 [00:21<01:00,  1.38s/it][A
+ 27%|██▋       | 16/60 [00:22<01:01,  1.39s/it][A
+ 27%|██▋       | 16/60 [00:22<01:01,  1.40s/it][A
+ 27%|██▋       | 16/60 [00:21<01:00,  1.38s/it][A
+ 27%|██▋       | 16/60 [00:22<01:01,  1.40s/it][A
+ 27%|██▋       | 16/60 [00:22<01:00,  1.38s/it][A
+ 27%|██▋       | 16/60 [00:22<01:00,  1.39s/it][A
+ 28%|██▊       | 17/60 [00:23<00:59,  1.38s/it][A
+ 28%|██▊       | 17/60 [00:23<00:59,  1.38s/it][A
+ 28%|██▊       | 17/60 [00:23<00:59,  1.39s/it][A
+ 28%|██▊       | 17/60 [00:23<00:59,  1.38s/it][A
+ 28%|██▊       | 17/60 [00:23<01:00,  1.40s/it][A
+ 28%|██▊       | 17/60 [00:23<01:00,  1.40s/it][A
+ 28%|██▊       | 17/60 [00:23<00:59,  1.38s/it][A
+ 28%|██▊       | 17/60 [00:23<00:59,  1.39s/it][A
+ 30%|███       | 18/60 [00:24<00:57,  1.38s/it][A
+ 30%|███       | 18/60 [00:24<00:58,  1.38s/it][A
+ 30%|███       | 18/60 [00:24<00:58,  1.39s/it][A
+ 30%|███       | 18/60 [00:24<00:57,  1.38s/it][A
+ 30%|███       | 18/60 [00:25<00:58,  1.40s/it][A
+ 30%|███       | 18/60 [00:25<00:58,  1.40s/it][A
+ 30%|███       | 18/60 [00:24<00:58,  1.38s/it][A
+ 30%|███       | 18/60 [00:24<00:58,  1.39s/it][A
+ 32%|███▏      | 19/60 [00:26<00:56,  1.38s/it][A
+ 32%|███▏      | 19/60 [00:26<00:56,  1.38s/it][A
+ 32%|███▏      | 19/60 [00:26<00:57,  1.39s/it][A
+ 32%|███▏      | 19/60 [00:26<00:56,  1.38s/it][A
+ 32%|███▏      | 19/60 [00:26<00:57,  1.40s/it][A
+ 32%|███▏      | 19/60 [00:26<00:57,  1.40s/it][A
+ 32%|███▏      | 19/60 [00:26<00:56,  1.38s/it][A
+ 32%|███▏      | 19/60 [00:26<00:56,  1.39s/it][A
+ 33%|███▎      | 20/60 [00:27<00:55,  1.38s/it][A
+ 33%|███▎      | 20/60 [00:27<00:55,  1.38s/it][A
+ 33%|███▎      | 20/60 [00:27<00:55,  1.39s/it][A
+ 33%|███▎      | 20/60 [00:27<00:55,  1.38s/it][A
+ 33%|███▎      | 20/60 [00:27<00:56,  1.40s/it][A
+ 33%|███▎      | 20/60 [00:27<00:56,  1.40s/it][A
+ 33%|███▎      | 20/60 [00:27<00:55,  1.38s/it][A
+ 33%|███▎      | 20/60 [00:27<00:55,  1.39s/it][A
+ 35%|███▌      | 21/60 [00:28<00:53,  1.38s/it][A
+ 35%|███▌      | 21/60 [00:28<00:53,  1.38s/it][A
+ 35%|███▌      | 21/60 [00:29<00:54,  1.39s/it][A
+ 35%|███▌      | 21/60 [00:28<00:53,  1.38s/it][A
+ 35%|███▌      | 21/60 [00:29<00:54,  1.40s/it][A
+ 35%|███▌      | 21/60 [00:29<00:54,  1.40s/it][A
+ 35%|███▌      | 21/60 [00:28<00:53,  1.38s/it][A
+ 35%|███▌      | 21/60 [00:28<00:54,  1.39s/it][A
+ 37%|███▋      | 22/60 [00:30<00:52,  1.38s/it][A
+ 37%|███▋      | 22/60 [00:30<00:52,  1.38s/it][A
+ 37%|███▋      | 22/60 [00:30<00:52,  1.39s/it][A
+ 37%|███▋      | 22/60 [00:30<00:52,  1.38s/it][A
+ 37%|███▋      | 22/60 [00:30<00:53,  1.40s/it][A
+ 37%|███▋      | 22/60 [00:30<00:53,  1.40s/it][A
+ 37%|███▋      | 22/60 [00:30<00:52,  1.38s/it][A
+ 37%|███▋      | 22/60 [00:30<00:52,  1.39s/it][A
+ 38%|███▊      | 23/60 [00:31<00:51,  1.38s/it][A
+ 38%|███▊      | 23/60 [00:31<00:51,  1.38s/it][A
+ 38%|███▊      | 23/60 [00:31<00:51,  1.39s/it][A
+ 38%|███▊      | 23/60 [00:31<00:51,  1.38s/it][A
+ 38%|███▊      | 23/60 [00:32<00:51,  1.40s/it][A
+ 38%|███▊      | 23/60 [00:32<00:51,  1.40s/it][A
+ 38%|███▊      | 23/60 [00:31<00:51,  1.38s/it][A
+ 38%|███▊      | 23/60 [00:31<00:51,  1.39s/it][A
+ 40%|████      | 24/60 [00:32<00:49,  1.38s/it][A
+ 40%|████      | 24/60 [00:33<00:49,  1.38s/it][A
+ 40%|████      | 24/60 [00:33<00:50,  1.39s/it][A
+ 40%|████      | 24/60 [00:33<00:49,  1.38s/it][A
+ 40%|████      | 24/60 [00:33<00:50,  1.41s/it][A
+ 40%|████      | 24/60 [00:33<00:50,  1.40s/it][A
+ 40%|████      | 24/60 [00:33<00:49,  1.38s/it][A
+ 40%|████      | 24/60 [00:33<00:49,  1.39s/it][A
+ 42%|████▏     | 25/60 [00:34<00:48,  1.38s/it][A
+ 42%|████▏     | 25/60 [00:34<00:48,  1.38s/it][A
+ 42%|████▏     | 25/60 [00:34<00:48,  1.39s/it][A
+ 42%|████▏     | 25/60 [00:34<00:48,  1.38s/it][A
+ 42%|████▏     | 25/60 [00:34<00:49,  1.41s/it][A
+ 42%|████▏     | 25/60 [00:34<00:49,  1.40s/it][A
+ 42%|████▏     | 25/60 [00:34<00:48,  1.38s/it][A
+ 42%|████▏     | 25/60 [00:34<00:48,  1.39s/it][A
+ 43%|████▎     | 26/60 [00:35<00:46,  1.38s/it][A
+ 43%|████▎     | 26/60 [00:35<00:47,  1.38s/it][A
+ 43%|████▎     | 26/60 [00:35<00:46,  1.38s/it][A
+ 43%|████▎     | 26/60 [00:36<00:47,  1.39s/it][A
+ 43%|████▎     | 26/60 [00:36<00:47,  1.41s/it][A
+ 43%|████▎     | 26/60 [00:36<00:47,  1.40s/it][A
+ 43%|████▎     | 26/60 [00:35<00:47,  1.38s/it][A
+ 43%|████▎     | 26/60 [00:35<00:47,  1.39s/it][A
+ 45%|████▌     | 27/60 [00:37<00:45,  1.38s/it][A
+ 45%|████▌     | 27/60 [00:37<00:45,  1.39s/it][A
+ 45%|████▌     | 27/60 [00:37<00:45,  1.38s/it][A
+ 45%|████▌     | 27/60 [00:37<00:46,  1.39s/it][A
+ 45%|████▌     | 27/60 [00:37<00:46,  1.41s/it][A
+ 45%|████▌     | 27/60 [00:37<00:46,  1.40s/it][A
+ 45%|████▌     | 27/60 [00:37<00:45,  1.38s/it][A
+ 45%|████▌     | 27/60 [00:37<00:45,  1.39s/it][A
+ 47%|████▋     | 28/60 [00:38<00:44,  1.38s/it][A
+ 47%|████▋     | 28/60 [00:38<00:44,  1.38s/it][A
+ 47%|████▋     | 28/60 [00:38<00:44,  1.38s/it][A
+ 47%|████▋     | 28/60 [00:38<00:44,  1.39s/it][A
+ 47%|████▋     | 28/60 [00:39<00:45,  1.41s/it][A
+ 47%|████▋     | 28/60 [00:39<00:44,  1.40s/it][A
+ 47%|████▋     | 28/60 [00:38<00:44,  1.38s/it][A
+ 47%|████▋     | 28/60 [00:38<00:44,  1.39s/it][A
+ 48%|████▊     | 29/60 [00:39<00:42,  1.38s/it][A
+ 48%|████▊     | 29/60 [00:39<00:42,  1.38s/it][A
+ 48%|████▊     | 29/60 [00:39<00:42,  1.38s/it][A
+ 48%|████▊     | 29/60 [00:40<00:43,  1.39s/it][A
+ 48%|████▊     | 29/60 [00:40<00:43,  1.41s/it][A
+ 48%|████▊     | 29/60 [00:40<00:43,  1.40s/it][A
+ 48%|████▊     | 29/60 [00:39<00:42,  1.38s/it][A
+ 48%|████▊     | 29/60 [00:40<00:42,  1.39s/it][A
+ 50%|█████     | 30/60 [00:41<00:41,  1.38s/it][A
+ 50%|█████     | 30/60 [00:41<00:41,  1.38s/it][A
+ 50%|█████     | 30/60 [00:41<00:41,  1.38s/it][A
+ 50%|█████     | 30/60 [00:41<00:41,  1.39s/it][A
+ 50%|█████     | 30/60 [00:41<00:42,  1.41s/it][A
+ 50%|█████     | 30/60 [00:41<00:42,  1.40s/it][A
+ 50%|█████     | 30/60 [00:41<00:41,  1.38s/it][A
+ 50%|█████     | 30/60 [00:41<00:41,  1.39s/it][A
+ 52%|█████▏    | 31/60 [00:42<00:40,  1.38s/it][A
+ 52%|█████▏    | 31/60 [00:42<00:40,  1.39s/it][A
+ 52%|█████▏    | 31/60 [00:42<00:40,  1.38s/it][A
+ 52%|█████▏    | 31/60 [00:43<00:40,  1.39s/it][A
+ 52%|█████▏    | 31/60 [00:43<00:40,  1.41s/it][A
+ 52%|█████▏    | 31/60 [00:43<00:40,  1.40s/it][A
+ 52%|█████▏    | 31/60 [00:42<00:40,  1.38s/it][A
+ 52%|█████▏    | 31/60 [00:42<00:40,  1.39s/it][A
+ 53%|█████▎    | 32/60 [00:44<00:38,  1.38s/it][A
+ 53%|█████▎    | 32/60 [00:44<00:38,  1.39s/it][A
+ 53%|█████▎    | 32/60 [00:44<00:38,  1.38s/it][A
+ 53%|█████▎    | 32/60 [00:44<00:39,  1.39s/it][A
+ 53%|█████▎    | 32/60 [00:44<00:39,  1.41s/it][A
+ 53%|█████▎    | 32/60 [00:44<00:39,  1.40s/it][A
+ 53%|█████▎    | 32/60 [00:44<00:38,  1.38s/it][A
+ 53%|█████▎    | 32/60 [00:44<00:38,  1.39s/it][A
+ 55%|█████▌    | 33/60 [00:45<00:37,  1.38s/it][A
+ 55%|█████▌    | 33/60 [00:45<00:37,  1.39s/it][A
+ 55%|█████▌    | 33/60 [00:45<00:37,  1.38s/it][A
+ 55%|█████▌    | 33/60 [00:45<00:37,  1.39s/it][A
+ 55%|█████▌    | 33/60 [00:46<00:37,  1.40s/it][A
+ 55%|█████▌    | 33/60 [00:46<00:38,  1.41s/it][A
+ 55%|█████▌    | 33/60 [00:45<00:37,  1.38s/it][A
+ 55%|█████▌    | 33/60 [00:45<00:37,  1.39s/it][A
+ 57%|█████▋    | 34/60 [00:46<00:35,  1.38s/it][A
+ 57%|█████▋    | 34/60 [00:46<00:36,  1.39s/it][A
+ 57%|█████▋    | 34/60 [00:46<00:35,  1.38s/it][A
+ 57%|█████▋    | 34/60 [00:47<00:36,  1.39s/it][A
+ 57%|█████▋    | 34/60 [00:47<00:36,  1.40s/it][A
+ 57%|█████▋    | 34/60 [00:47<00:36,  1.41s/it][A
+ 57%|█████▋    | 34/60 [00:46<00:35,  1.38s/it][A
+ 57%|█████▋    | 34/60 [00:46<00:36,  1.39s/it][A
+ 58%|█████▊    | 35/60 [00:48<00:34,  1.38s/it][A
+ 58%|█████▊    | 35/60 [00:48<00:34,  1.39s/it][A
+ 58%|█████▊    | 35/60 [00:48<00:34,  1.38s/it][A
+ 58%|█████▊    | 35/60 [00:48<00:34,  1.39s/it][A
+ 58%|█████▊    | 35/60 [00:48<00:34,  1.38s/it][A
+ 58%|█████▊    | 35/60 [00:48<00:35,  1.40s/it][A
+ 58%|█████▊    | 35/60 [00:48<00:35,  1.41s/it][A
+ 58%|█████▊    | 35/60 [00:48<00:34,  1.39s/it][A
+ 60%|██████    | 36/60 [00:49<00:33,  1.38s/it][A
+ 60%|██████    | 36/60 [00:49<00:33,  1.39s/it][A
+ 60%|██████    | 36/60 [00:49<00:33,  1.38s/it][A
+ 60%|██████    | 36/60 [00:50<00:33,  1.39s/it][A
+ 60%|██████    | 36/60 [00:49<00:33,  1.38s/it][A
+ 60%|██████    | 36/60 [00:50<00:33,  1.40s/it][A
+ 60%|██████    | 36/60 [00:50<00:33,  1.41s/it][A
+ 60%|██████    | 36/60 [00:49<00:33,  1.39s/it][A
+ 62%|██████▏   | 37/60 [00:51<00:31,  1.38s/it][A
+ 62%|██████▏   | 37/60 [00:51<00:31,  1.39s/it][A
+ 62%|██████▏   | 37/60 [00:50<00:31,  1.38s/it][A
+ 62%|██████▏   | 37/60 [00:51<00:32,  1.39s/it][A
+ 62%|██████▏   | 37/60 [00:51<00:31,  1.38s/it][A
+ 62%|██████▏   | 37/60 [00:51<00:32,  1.40s/it][A
+ 62%|██████▏   | 37/60 [00:51<00:32,  1.41s/it][A
+ 62%|██████▏   | 37/60 [00:51<00:31,  1.39s/it][A
+ 63%|██████▎   | 38/60 [00:52<00:30,  1.38s/it][A
+ 63%|██████▎   | 38/60 [00:52<00:30,  1.39s/it][A
+ 63%|██████▎   | 38/60 [00:52<00:30,  1.38s/it][A
+ 63%|██████▎   | 38/60 [00:52<00:30,  1.39s/it][A
+ 63%|██████▎   | 38/60 [00:52<00:30,  1.38s/it][A
+ 63%|██████▎   | 38/60 [00:53<00:30,  1.40s/it][A
+ 63%|██████▎   | 38/60 [00:53<00:30,  1.41s/it][A
+ 63%|██████▎   | 38/60 [00:52<00:30,  1.39s/it][A
+ 65%|██████▌   | 39/60 [00:53<00:29,  1.38s/it][A
+ 65%|██████▌   | 39/60 [00:53<00:29,  1.39s/it][A
+ 65%|██████▌   | 39/60 [00:53<00:28,  1.38s/it][A
+ 65%|██████▌   | 39/60 [00:54<00:29,  1.39s/it][A
+ 65%|██████▌   | 39/60 [00:53<00:29,  1.38s/it][A
+ 65%|██████▌   | 39/60 [00:54<00:29,  1.40s/it][A
+ 65%|██████▌   | 39/60 [00:54<00:29,  1.41s/it][A
+ 65%|██████▌   | 39/60 [00:53<00:29,  1.39s/it][A
+ 67%|██████▋   | 40/60 [00:55<00:27,  1.38s/it][A
+ 67%|██████▋   | 40/60 [00:55<00:27,  1.39s/it][A
+ 67%|██████▋   | 40/60 [00:55<00:27,  1.38s/it][A
+ 67%|██████▋   | 40/60 [00:55<00:27,  1.40s/it][A
+ 67%|██████▋   | 40/60 [00:55<00:27,  1.38s/it][A
+ 67%|██████▋   | 40/60 [00:55<00:28,  1.40s/it][A
+ 67%|██████▋   | 40/60 [00:55<00:27,  1.39s/it][A
+ 67%|██████▋   | 40/60 [00:56<00:28,  1.41s/it][A
+ 68%|██████▊   | 41/60 [00:56<00:26,  1.38s/it][A
+ 68%|██████▊   | 41/60 [00:56<00:26,  1.39s/it][A
+ 68%|██████▊   | 41/60 [00:56<00:26,  1.38s/it][A
+ 68%|██████▊   | 41/60 [00:56<00:26,  1.40s/it][A
+ 68%|██████▊   | 41/60 [00:56<00:26,  1.38s/it][A
+ 68%|██████▊   | 41/60 [00:57<00:26,  1.40s/it][A
+ 68%|██████▊   | 41/60 [00:56<00:26,  1.39s/it][A
+ 68%|██████▊   | 41/60 [00:57<00:26,  1.41s/it][A
+ 70%|███████   | 42/60 [00:57<00:24,  1.38s/it][A
+ 70%|███████   | 42/60 [00:57<00:24,  1.39s/it][A
+ 70%|███████   | 42/60 [00:57<00:24,  1.38s/it][A
+ 70%|███████   | 42/60 [00:58<00:25,  1.40s/it][A
+ 70%|███████   | 42/60 [00:57<00:24,  1.38s/it][A
+ 70%|███████   | 42/60 [00:58<00:25,  1.40s/it][A
+ 70%|███████   | 42/60 [00:58<00:24,  1.39s/it][A
+ 70%|███████   | 42/60 [00:58<00:25,  1.41s/it][A
+ 72%|███████▏  | 43/60 [00:59<00:23,  1.39s/it][A
+ 72%|███████▏  | 43/60 [00:59<00:23,  1.39s/it][A
+ 72%|███████▏  | 43/60 [00:59<00:23,  1.38s/it][A
+ 72%|███████▏  | 43/60 [00:59<00:23,  1.40s/it][A
+ 72%|███████▏  | 43/60 [00:59<00:23,  1.38s/it][A
+ 72%|███████▏  | 43/60 [00:59<00:23,  1.39s/it][A
+ 72%|███████▏  | 43/60 [01:00<00:23,  1.40s/it][A
+ 72%|███████▏  | 43/60 [01:00<00:23,  1.41s/it][A
+ 73%|███████▎  | 44/60 [01:00<00:22,  1.39s/it][A
+ 73%|███████▎  | 44/60 [01:00<00:22,  1.39s/it][A
+ 73%|███████▎  | 44/60 [01:00<00:22,  1.38s/it][A
+ 73%|███████▎  | 44/60 [01:01<00:22,  1.40s/it][A
+ 73%|███████▎  | 44/60 [01:00<00:22,  1.38s/it][A
+ 73%|███████▎  | 44/60 [01:00<00:22,  1.39s/it][A
+ 73%|███████▎  | 44/60 [01:01<00:22,  1.40s/it][A
+ 73%|███████▎  | 44/60 [01:01<00:22,  1.41s/it][A
+ 75%|███████▌  | 45/60 [01:02<00:20,  1.39s/it][A
+ 75%|███████▌  | 45/60 [01:02<00:20,  1.39s/it][A
+ 75%|███████▌  | 45/60 [01:01<00:20,  1.38s/it][A
+ 75%|███████▌  | 45/60 [01:02<00:20,  1.40s/it][A
+ 75%|███████▌  | 45/60 [01:02<00:20,  1.38s/it][A
+ 75%|███████▌  | 45/60 [01:02<00:20,  1.39s/it][A
+ 75%|███████▌  | 45/60 [01:02<00:21,  1.40s/it][A
+ 75%|███████▌  | 45/60 [01:03<00:21,  1.41s/it][A
+ 77%|███████▋  | 46/60 [01:03<00:19,  1.39s/it][A
+ 77%|███████▋  | 46/60 [01:03<00:19,  1.39s/it][A
+ 77%|███████▋  | 46/60 [01:03<00:19,  1.38s/it][A
+ 77%|███████▋  | 46/60 [01:03<00:19,  1.40s/it][A
+ 77%|███████▋  | 46/60 [01:03<00:19,  1.38s/it][A
+ 77%|███████▋  | 46/60 [01:03<00:19,  1.39s/it][A
+ 77%|███████▋  | 46/60 [01:04<00:19,  1.40s/it][A
+ 77%|███████▋  | 46/60 [01:04<00:19,  1.41s/it][A
+ 78%|███████▊  | 47/60 [01:04<00:18,  1.39s/it][A
+ 78%|███████▊  | 47/60 [01:04<00:18,  1.39s/it][A
+ 78%|███████▊  | 47/60 [01:04<00:17,  1.38s/it][A
+ 78%|███████▊  | 47/60 [01:05<00:18,  1.40s/it][A
+ 78%|███████▊  | 47/60 [01:04<00:17,  1.38s/it][A
+ 78%|███████▊  | 47/60 [01:04<00:18,  1.39s/it][A
+ 78%|███████▊  | 47/60 [01:05<00:18,  1.40s/it][A
+ 78%|███████▊  | 47/60 [01:05<00:18,  1.41s/it][A
+ 80%|████████  | 48/60 [01:06<00:16,  1.39s/it][A
+ 80%|████████  | 48/60 [01:06<00:16,  1.39s/it][A
+ 80%|████████  | 48/60 [01:06<00:16,  1.38s/it][A
+ 80%|████████  | 48/60 [01:06<00:16,  1.40s/it][A
+ 80%|████████  | 48/60 [01:06<00:16,  1.38s/it][A
+ 80%|████████  | 48/60 [01:06<00:16,  1.39s/it][A
+ 80%|████████  | 48/60 [01:07<00:16,  1.40s/it][A
+ 80%|████████  | 48/60 [01:07<00:16,  1.41s/it][A
+ 82%|████████▏ | 49/60 [01:07<00:15,  1.39s/it][A
+ 82%|████████▏ | 49/60 [01:07<00:15,  1.39s/it][A
+ 82%|████████▏ | 49/60 [01:07<00:15,  1.38s/it][A
+ 82%|████████▏ | 49/60 [01:08<00:15,  1.40s/it][A
+ 82%|████████▏ | 49/60 [01:07<00:15,  1.38s/it][A
+ 82%|████████▏ | 49/60 [01:07<00:15,  1.39s/it][A
+ 82%|████████▏ | 49/60 [01:08<00:15,  1.40s/it][A
+ 82%|████████▏ | 49/60 [01:08<00:15,  1.41s/it][A
+ 83%|████████▎ | 50/60 [01:09<00:13,  1.39s/it][A
+ 83%|████████▎ | 50/60 [01:09<00:13,  1.39s/it][A
+ 83%|████████▎ | 50/60 [01:08<00:13,  1.38s/it][A
+ 83%|████████▎ | 50/60 [01:09<00:13,  1.40s/it][A
+ 83%|████████▎ | 50/60 [01:09<00:13,  1.38s/it][A
+ 83%|████████▎ | 50/60 [01:09<00:13,  1.39s/it][A
+ 83%|████████▎ | 50/60 [01:09<00:14,  1.40s/it][A
+ 83%|████████▎ | 50/60 [01:10<00:14,  1.41s/it][A
+ 85%|████████▌ | 51/60 [01:10<00:12,  1.39s/it][A
+ 85%|████████▌ | 51/60 [01:10<00:12,  1.39s/it][A
+ 85%|████████▌ | 51/60 [01:10<00:12,  1.38s/it][A
+ 85%|████████▌ | 51/60 [01:10<00:12,  1.40s/it][A
+ 85%|████████▌ | 51/60 [01:10<00:12,  1.38s/it][A
+ 85%|████████▌ | 51/60 [01:10<00:12,  1.39s/it][A
+ 85%|████████▌ | 51/60 [01:11<00:12,  1.40s/it][A
+ 85%|████████▌ | 51/60 [01:11<00:12,  1.41s/it][A
+ 87%|████████▋ | 52/60 [01:11<00:11,  1.39s/it][A
+ 87%|████████▋ | 52/60 [01:11<00:11,  1.39s/it][A
+ 87%|████████▋ | 52/60 [01:11<00:11,  1.38s/it][A
+ 87%|████████▋ | 52/60 [01:12<00:11,  1.40s/it][A
+ 87%|████████▋ | 52/60 [01:11<00:11,  1.38s/it][A
+ 87%|████████▋ | 52/60 [01:11<00:11,  1.39s/it][A
+ 87%|████████▋ | 52/60 [01:12<00:11,  1.40s/it][A
+ 87%|████████▋ | 52/60 [01:12<00:11,  1.41s/it][A
+ 88%|████████▊ | 53/60 [01:13<00:09,  1.39s/it][A
+ 88%|████████▊ | 53/60 [01:13<00:09,  1.39s/it][A
+ 88%|████████▊ | 53/60 [01:13<00:09,  1.38s/it][A
+ 88%|████████▊ | 53/60 [01:13<00:09,  1.40s/it][A
+ 88%|████████▊ | 53/60 [01:13<00:09,  1.38s/it][A
+ 88%|████████▊ | 53/60 [01:13<00:09,  1.39s/it][A
+ 88%|████████▊ | 53/60 [01:14<00:09,  1.40s/it][A
+ 88%|████████▊ | 53/60 [01:14<00:09,  1.41s/it][A
+ 90%|█████████ | 54/60 [01:14<00:08,  1.39s/it][A
+ 90%|█████████ | 54/60 [01:14<00:08,  1.39s/it][A
+ 90%|█████████ | 54/60 [01:14<00:08,  1.38s/it][A
+ 90%|█████████ | 54/60 [01:15<00:08,  1.40s/it][A
+ 90%|█████████ | 54/60 [01:14<00:08,  1.38s/it][A
+ 90%|█████████ | 54/60 [01:14<00:08,  1.39s/it][A
+ 90%|█████████ | 54/60 [01:15<00:08,  1.40s/it][A
+ 90%|█████████ | 54/60 [01:15<00:08,  1.41s/it][A
+ 92%|█████████▏| 55/60 [01:15<00:06,  1.39s/it][A
+ 92%|█████████▏| 55/60 [01:15<00:06,  1.39s/it][A
+ 92%|█████████▏| 55/60 [01:15<00:06,  1.38s/it][A
+ 92%|█████████▏| 55/60 [01:16<00:06,  1.40s/it][A
+ 92%|█████████▏| 55/60 [01:15<00:06,  1.38s/it][A
+ 92%|█████████▏| 55/60 [01:16<00:06,  1.39s/it][A
+ 92%|█████████▏| 55/60 [01:16<00:07,  1.40s/it][A
+ 92%|█████████▏| 55/60 [01:17<00:07,  1.41s/it][A
+ 93%|█████████▎| 56/60 [01:17<00:05,  1.39s/it][A
+ 93%|█████████▎| 56/60 [01:17<00:05,  1.39s/it][A
+ 93%|█████████▎| 56/60 [01:17<00:05,  1.38s/it][A
+ 93%|█████████▎| 56/60 [01:17<00:05,  1.40s/it][A
+ 93%|█████████▎| 56/60 [01:17<00:05,  1.38s/it][A
+ 93%|█████████▎| 56/60 [01:17<00:05,  1.39s/it][A
+ 93%|█████████▎| 56/60 [01:18<00:05,  1.40s/it][A
+ 93%|█████████▎| 56/60 [01:18<00:05,  1.41s/it][A
+ 95%|█████████▌| 57/60 [01:18<00:04,  1.39s/it][A
+ 95%|█████████▌| 57/60 [01:18<00:04,  1.39s/it][A
+ 95%|█████████▌| 57/60 [01:18<00:04,  1.38s/it][A
+ 95%|█████████▌| 57/60 [01:19<00:04,  1.40s/it][A
+ 95%|█████████▌| 57/60 [01:18<00:04,  1.38s/it][A
+ 95%|█████████▌| 57/60 [01:18<00:04,  1.39s/it][A
+ 95%|█████████▌| 57/60 [01:19<00:04,  1.40s/it][A
+ 95%|█████████▌| 57/60 [01:19<00:04,  1.41s/it][A
+ 97%|█████████▋| 58/60 [01:20<00:02,  1.39s/it][A
+ 97%|█████████▋| 58/60 [01:20<00:02,  1.39s/it][A
+ 97%|█████████▋| 58/60 [01:19<00:02,  1.38s/it][A
+ 97%|█████████▋| 58/60 [01:20<00:02,  1.40s/it][A
+ 97%|█████████▋| 58/60 [01:20<00:02,  1.38s/it][A
+ 97%|█████████▋| 58/60 [01:20<00:02,  1.39s/it][A
+ 97%|█████████▋| 58/60 [01:21<00:02,  1.40s/it][A
+ 97%|█████████▋| 58/60 [01:21<00:02,  1.41s/it][A
+ 98%|█████████▊| 59/60 [01:21<00:01,  1.39s/it][A
+100%|██████████| 60/60 [01:22<00:00,  1.39s/it][A100%|██████████| 60/60 [01:22<00:00,  1.38s/it]
+ 98%|█████████▊| 59/60 [01:21<00:01,  1.39s/it][A
+100%|██████████| 60/60 [01:22<00:00,  1.39s/it][A100%|██████████| 60/60 [01:22<00:00,  1.38s/it]
+ 98%|█████████▊| 59/60 [01:21<00:01,  1.38s/it][A
+100%|██████████| 60/60 [01:22<00:00,  1.38s/it][A100%|██████████| 60/60 [01:22<00:00,  1.38s/it]
+ 98%|█████████▊| 59/60 [01:22<00:01,  1.40s/it][A
+100%|██████████| 60/60 [01:23<00:00,  1.40s/it][A100%|██████████| 60/60 [01:23<00:00,  1.39s/it]
+ 98%|█████████▊| 59/60 [01:21<00:01,  1.38s/it][A
+100%|██████████| 60/60 [01:22<00:00,  1.38s/it][A100%|██████████| 60/60 [01:22<00:00,  1.38s/it]
+
+
+
+ 98%|█████████▊| 59/60 [01:21<00:01,  1.39s/it][A
+100%|██████████| 60/60 [01:23<00:00,  1.39s/it][A100%|██████████| 60/60 [01:23<00:00,  1.38s/it]
+ 98%|█████████▊| 59/60 [01:22<00:01,  1.40s/it][A
+100%|██████████| 60/60 [01:24<00:00,  1.40s/it][A100%|██████████| 60/60 [01:24<00:00,  1.40s/it]
+
+
+ 98%|█████████▊| 59/60 [01:22<00:01,  1.41s/it][A
+100%|██████████| 60/60 [01:24<00:00,  1.41s/it][A100%|██████████| 60/60 [01:24<00:00,  1.40s/it]
+
+
+  0%|          | 0/80 [00:00<?, ?it/s][A
+  0%|          | 0/80 [00:00<?, ?it/s][A
+
+  0%|          | 0/80 [00:00<?, ?it/s][A
+  0%|          | 0/80 [00:00<?, ?it/s][A
+  0%|          | 0/80 [00:00<?, ?it/s][A
+  0%|          | 0/80 [00:00<?, ?it/s][A
+  0%|          | 0/80 [00:00<?, ?it/s][A
+  0%|          | 0/80 [00:00<?, ?it/s][A
+  1%|▏         | 1/80 [00:01<01:40,  1.27s/it][A
+  1%|▏         | 1/80 [00:01<01:40,  1.27s/it][A
+  1%|▏         | 1/80 [00:01<01:40,  1.27s/it][A
+  1%|▏         | 1/80 [00:01<01:40,  1.27s/it][A
+  1%|▏         | 1/80 [00:01<01:41,  1.28s/it][A
+  1%|▏         | 1/80 [00:01<01:40,  1.27s/it][A
+  1%|▏         | 1/80 [00:01<01:41,  1.29s/it][A
+  2%|▎         | 2/80 [00:02<01:44,  1.34s/it][A
+  1%|▏         | 1/80 [00:01<01:42,  1.30s/it][A
+  2%|▎         | 2/80 [00:02<01:44,  1.34s/it][A
+  2%|▎         | 2/80 [00:02<01:44,  1.33s/it][A
+  2%|▎         | 2/80 [00:02<01:44,  1.34s/it][A
+  2%|▎         | 2/80 [00:02<01:45,  1.35s/it][A
+  2%|▎         | 2/80 [00:02<01:44,  1.34s/it][A
+  2%|▎         | 2/80 [00:02<01:45,  1.36s/it][A
+  4%|▍         | 3/80 [00:04<01:44,  1.36s/it][A
+  2%|▎         | 2/80 [00:02<01:46,  1.36s/it][A
+  4%|▍         | 3/80 [00:04<01:44,  1.36s/it][A
+  4%|▍         | 3/80 [00:04<01:44,  1.36s/it][A
+  4%|▍         | 3/80 [00:04<01:44,  1.36s/it][A
+  4%|▍         | 3/80 [00:04<01:45,  1.37s/it][A
+  4%|▍         | 3/80 [00:04<01:44,  1.36s/it][A
+  4%|▍         | 3/80 [00:04<01:46,  1.38s/it][A
+  5%|▌         | 4/80 [00:05<01:44,  1.37s/it][A
+  4%|▍         | 3/80 [00:04<01:46,  1.39s/it][A
+  5%|▌         | 4/80 [00:05<01:44,  1.37s/it][A
+  5%|▌         | 4/80 [00:05<01:43,  1.37s/it][A
+  5%|▌         | 4/80 [00:05<01:43,  1.37s/it][A
+  5%|▌         | 4/80 [00:05<01:44,  1.38s/it][A
+  5%|▌         | 4/80 [00:05<01:44,  1.37s/it][A
+  5%|▌         | 4/80 [00:05<01:45,  1.39s/it][A
+  6%|▋         | 5/80 [00:06<01:43,  1.38s/it][A
+  6%|▋         | 5/80 [00:06<01:43,  1.38s/it][A
+  6%|▋         | 5/80 [00:06<01:42,  1.37s/it][A
+  5%|▌         | 4/80 [00:05<01:46,  1.40s/it][A
+  6%|▋         | 5/80 [00:06<01:43,  1.37s/it][A
+  6%|▋         | 5/80 [00:06<01:44,  1.39s/it][A
+  6%|▋         | 5/80 [00:06<01:43,  1.38s/it][A
+  6%|▋         | 5/80 [00:06<01:44,  1.40s/it][A
+  8%|▊         | 6/80 [00:08<01:42,  1.38s/it][A
+  8%|▊         | 6/80 [00:08<01:41,  1.38s/it][A
+  8%|▊         | 6/80 [00:08<01:42,  1.38s/it][A
+  6%|▋         | 5/80 [00:06<01:45,  1.40s/it][A
+  8%|▊         | 6/80 [00:08<01:41,  1.38s/it][A
+  8%|▊         | 6/80 [00:08<01:42,  1.39s/it][A
+  8%|▊         | 6/80 [00:08<01:42,  1.38s/it][A
+  8%|▊         | 6/80 [00:08<01:43,  1.40s/it][A
+  9%|▉         | 7/80 [00:09<01:40,  1.38s/it][A
+  9%|▉         | 7/80 [00:09<01:40,  1.38s/it][A
+  9%|▉         | 7/80 [00:09<01:41,  1.38s/it][A
+  8%|▊         | 6/80 [00:08<01:44,  1.41s/it][A
+  9%|▉         | 7/80 [00:09<01:40,  1.38s/it][A
+  9%|▉         | 7/80 [00:09<01:41,  1.39s/it][A
+  9%|▉         | 7/80 [00:09<01:40,  1.38s/it][A
+  9%|▉         | 7/80 [00:09<01:42,  1.40s/it][A
+ 10%|█         | 8/80 [00:10<01:39,  1.38s/it][A
+ 10%|█         | 8/80 [00:10<01:39,  1.38s/it][A
+ 10%|█         | 8/80 [00:10<01:39,  1.39s/it][A
+  9%|▉         | 7/80 [00:09<01:42,  1.41s/it][A
+ 10%|█         | 8/80 [00:10<01:39,  1.38s/it][A
+ 10%|█         | 8/80 [00:11<01:40,  1.39s/it][A
+ 10%|█         | 8/80 [00:10<01:39,  1.38s/it][A
+ 10%|█         | 8/80 [00:11<01:41,  1.40s/it][A
+ 11%|█▏        | 9/80 [00:12<01:38,  1.39s/it][A
+ 11%|█▏        | 9/80 [00:12<01:37,  1.38s/it][A
+ 11%|█▏        | 9/80 [00:12<01:38,  1.39s/it][A
+ 10%|█         | 8/80 [00:11<01:41,  1.41s/it][A
+ 11%|█▏        | 9/80 [00:12<01:38,  1.38s/it][A
+ 11%|█▏        | 9/80 [00:12<01:39,  1.40s/it][A
+ 11%|█▏        | 9/80 [00:12<01:38,  1.39s/it][A
+ 11%|█▏        | 9/80 [00:12<01:39,  1.40s/it][A
+ 12%|█▎        | 10/80 [00:13<01:37,  1.39s/it][A
+ 12%|█▎        | 10/80 [00:13<01:36,  1.38s/it][A
+ 12%|█▎        | 10/80 [00:13<01:37,  1.39s/it][A
+ 11%|█▏        | 9/80 [00:12<01:40,  1.41s/it][A
+ 12%|█▎        | 10/80 [00:13<01:36,  1.38s/it][A
+ 12%|█▎        | 10/80 [00:13<01:37,  1.40s/it][A
+ 12%|█▎        | 10/80 [00:13<01:37,  1.39s/it][A
+ 12%|█▎        | 10/80 [00:13<01:38,  1.41s/it][A
+ 14%|█▍        | 11/80 [00:15<01:35,  1.39s/it][A
+ 14%|█▍        | 11/80 [00:15<01:35,  1.38s/it][A
+ 14%|█▍        | 11/80 [00:15<01:35,  1.39s/it][A
+ 12%|█▎        | 10/80 [00:14<01:38,  1.41s/it][A
+ 14%|█▍        | 11/80 [00:15<01:35,  1.38s/it][A
+ 14%|█▍        | 11/80 [00:15<01:36,  1.40s/it][A
+ 14%|█▍        | 11/80 [00:15<01:35,  1.39s/it][A
+ 14%|█▍        | 11/80 [00:15<01:37,  1.41s/it][A
+ 15%|█▌        | 12/80 [00:16<01:34,  1.39s/it][A
+ 15%|█▌        | 12/80 [00:16<01:33,  1.38s/it][A
+ 15%|█▌        | 12/80 [00:16<01:34,  1.39s/it][A
+ 14%|█▍        | 11/80 [00:15<01:37,  1.41s/it][A
+ 15%|█▌        | 12/80 [00:16<01:34,  1.38s/it][A
+ 15%|█▌        | 12/80 [00:16<01:34,  1.40s/it][A
+ 15%|█▌        | 12/80 [00:16<01:34,  1.39s/it][A
+ 16%|█▋        | 13/80 [00:17<01:32,  1.39s/it][A
+ 15%|█▌        | 12/80 [00:16<01:35,  1.41s/it][A
+ 16%|█▋        | 13/80 [00:17<01:32,  1.38s/it][A
+ 16%|█▋        | 13/80 [00:17<01:33,  1.39s/it][A
+ 15%|█▌        | 12/80 [00:16<01:36,  1.41s/it][A
+ 16%|█▋        | 13/80 [00:17<01:32,  1.38s/it][A
+ 16%|█▋        | 13/80 [00:18<01:33,  1.40s/it][A
+ 16%|█▋        | 13/80 [00:17<01:32,  1.39s/it][A
+ 18%|█▊        | 14/80 [00:19<01:31,  1.39s/it][A
+ 18%|█▊        | 14/80 [00:19<01:31,  1.38s/it][A
+ 16%|█▋        | 13/80 [00:18<01:34,  1.41s/it][A
+ 18%|█▊        | 14/80 [00:19<01:31,  1.39s/it][A
+ 16%|█▋        | 13/80 [00:18<01:34,  1.41s/it][A
+ 18%|█▊        | 14/80 [00:19<01:31,  1.38s/it][A
+ 18%|█▊        | 14/80 [00:19<01:32,  1.40s/it][A
+ 18%|█▊        | 14/80 [00:19<01:31,  1.39s/it][A
+ 19%|█▉        | 15/80 [00:20<01:30,  1.39s/it][A
+ 19%|█▉        | 15/80 [00:20<01:29,  1.38s/it][A
+ 18%|█▊        | 14/80 [00:19<01:32,  1.41s/it][A
+ 19%|█▉        | 15/80 [00:20<01:30,  1.39s/it][A
+ 18%|█▊        | 14/80 [00:19<01:33,  1.41s/it][A
+ 19%|█▉        | 15/80 [00:20<01:29,  1.38s/it][A
+ 19%|█▉        | 15/80 [00:20<01:30,  1.40s/it][A
+ 19%|█▉        | 15/80 [00:20<01:30,  1.39s/it][A
+ 20%|██        | 16/80 [00:22<01:28,  1.39s/it][A
+ 20%|██        | 16/80 [00:21<01:28,  1.38s/it][A
+ 19%|█▉        | 15/80 [00:20<01:31,  1.41s/it][A
+ 20%|██        | 16/80 [00:22<01:28,  1.39s/it][A
+ 19%|█▉        | 15/80 [00:21<01:31,  1.41s/it][A
+ 20%|██        | 16/80 [00:22<01:28,  1.38s/it][A
+ 20%|██        | 16/80 [00:22<01:29,  1.40s/it][A
+ 20%|██        | 16/80 [00:22<01:28,  1.39s/it][A
+ 21%|██▏       | 17/80 [00:23<01:27,  1.39s/it][A
+ 21%|██▏       | 17/80 [00:23<01:27,  1.38s/it][A
+ 21%|██▏       | 17/80 [00:23<01:27,  1.39s/it][A
+ 20%|██        | 16/80 [00:22<01:30,  1.41s/it][A
+ 20%|██        | 16/80 [00:22<01:30,  1.41s/it][A
+ 21%|██▏       | 17/80 [00:23<01:27,  1.38s/it][A
+ 21%|██▏       | 17/80 [00:23<01:28,  1.40s/it][A
+ 21%|██▏       | 17/80 [00:23<01:27,  1.39s/it][A
+ 22%|██▎       | 18/80 [00:24<01:25,  1.38s/it][A
+ 22%|██▎       | 18/80 [00:24<01:25,  1.39s/it][A
+ 22%|██▎       | 18/80 [00:24<01:26,  1.39s/it][A
+ 21%|██▏       | 17/80 [00:23<01:28,  1.41s/it][A
+ 21%|██▏       | 17/80 [00:23<01:29,  1.41s/it][A
+ 22%|██▎       | 18/80 [00:24<01:25,  1.38s/it][A
+ 22%|██▎       | 18/80 [00:25<01:26,  1.40s/it][A
+ 22%|██▎       | 18/80 [00:24<01:25,  1.39s/it][A
+ 24%|██▍       | 19/80 [00:26<01:24,  1.38s/it][A
+ 24%|██▍       | 19/80 [00:26<01:24,  1.39s/it][A
+ 24%|██▍       | 19/80 [00:26<01:24,  1.39s/it][A
+ 22%|██▎       | 18/80 [00:25<01:27,  1.41s/it][A
+ 22%|██▎       | 18/80 [00:25<01:27,  1.41s/it][A
+ 24%|██▍       | 19/80 [00:26<01:24,  1.38s/it][A
+ 24%|██▍       | 19/80 [00:26<01:25,  1.40s/it][A
+ 24%|██▍       | 19/80 [00:26<01:24,  1.39s/it][A
+ 25%|██▌       | 20/80 [00:27<01:22,  1.38s/it][A
+ 25%|██▌       | 20/80 [00:27<01:23,  1.39s/it][A
+ 25%|██▌       | 20/80 [00:27<01:23,  1.39s/it][A
+ 24%|██▍       | 19/80 [00:26<01:25,  1.41s/it][A
+ 24%|██▍       | 19/80 [00:26<01:26,  1.41s/it][A
+ 25%|██▌       | 20/80 [00:27<01:23,  1.38s/it][A
+ 25%|██▌       | 20/80 [00:27<01:23,  1.40s/it][A
+ 25%|██▌       | 20/80 [00:27<01:23,  1.39s/it][A
+ 26%|██▋       | 21/80 [00:28<01:21,  1.38s/it][A
+ 26%|██▋       | 21/80 [00:29<01:21,  1.39s/it][A
+ 26%|██▋       | 21/80 [00:29<01:21,  1.39s/it][A
+ 25%|██▌       | 20/80 [00:28<01:24,  1.41s/it][A
+ 25%|██▌       | 20/80 [00:28<01:24,  1.41s/it][A
+ 26%|██▋       | 21/80 [00:28<01:21,  1.38s/it][A
+ 26%|██▋       | 21/80 [00:29<01:22,  1.40s/it][A
+ 26%|██▋       | 21/80 [00:29<01:21,  1.39s/it][A
+ 28%|██▊       | 22/80 [00:30<01:20,  1.38s/it][A
+ 28%|██▊       | 22/80 [00:30<01:20,  1.39s/it][A
+ 28%|██▊       | 22/80 [00:30<01:20,  1.39s/it][A
+ 26%|██▋       | 21/80 [00:29<01:23,  1.41s/it][A
+ 26%|██▋       | 21/80 [00:29<01:23,  1.41s/it][A
+ 28%|██▊       | 22/80 [00:30<01:20,  1.38s/it][A
+ 28%|██▊       | 22/80 [00:30<01:20,  1.39s/it][A
+ 28%|██▊       | 22/80 [00:30<01:21,  1.40s/it][A
+ 29%|██▉       | 23/80 [00:31<01:18,  1.38s/it][A
+ 29%|██▉       | 23/80 [00:31<01:19,  1.39s/it][A
+ 29%|██▉       | 23/80 [00:31<01:19,  1.39s/it][A
+ 28%|██▊       | 22/80 [00:30<01:21,  1.41s/it][A
+ 28%|██▊       | 22/80 [00:30<01:21,  1.41s/it][A
+ 29%|██▉       | 23/80 [00:31<01:18,  1.38s/it][A
+ 29%|██▉       | 23/80 [00:31<01:19,  1.39s/it][A
+ 29%|██▉       | 23/80 [00:32<01:19,  1.40s/it][A
+ 30%|███       | 24/80 [00:33<01:17,  1.38s/it][A
+ 30%|███       | 24/80 [00:33<01:17,  1.39s/it][A
+ 30%|███       | 24/80 [00:33<01:17,  1.39s/it][A
+ 29%|██▉       | 23/80 [00:32<01:20,  1.41s/it][A
+ 30%|███       | 24/80 [00:33<01:17,  1.38s/it][A
+ 29%|██▉       | 23/80 [00:32<01:20,  1.41s/it][A
+ 30%|███       | 24/80 [00:33<01:17,  1.39s/it][A
+ 30%|███       | 24/80 [00:33<01:18,  1.40s/it][A
+ 31%|███▏      | 25/80 [00:34<01:15,  1.38s/it][A
+ 31%|███▏      | 25/80 [00:34<01:16,  1.39s/it][A
+ 31%|███▏      | 25/80 [00:34<01:16,  1.39s/it][A
+ 30%|███       | 24/80 [00:33<01:18,  1.41s/it][A
+ 31%|███▏      | 25/80 [00:34<01:16,  1.38s/it][A
+ 30%|███       | 24/80 [00:33<01:19,  1.41s/it][A
+ 31%|███▏      | 25/80 [00:34<01:16,  1.39s/it][A
+ 31%|███▏      | 25/80 [00:34<01:16,  1.40s/it][A
+ 32%|███▎      | 26/80 [00:35<01:14,  1.38s/it][A
+ 32%|███▎      | 26/80 [00:35<01:14,  1.39s/it][A
+ 32%|███▎      | 26/80 [00:36<01:15,  1.39s/it][A
+ 31%|███▏      | 25/80 [00:35<01:17,  1.41s/it][A
+ 32%|███▎      | 26/80 [00:35<01:14,  1.38s/it][A
+ 31%|███▏      | 25/80 [00:35<01:17,  1.41s/it][A
+ 32%|███▎      | 26/80 [00:35<01:14,  1.39s/it][A
+ 32%|███▎      | 26/80 [00:36<01:15,  1.40s/it][A
+ 34%|███▍      | 27/80 [00:37<01:13,  1.38s/it][A
+ 34%|███▍      | 27/80 [00:37<01:13,  1.39s/it][A
+ 34%|███▍      | 27/80 [00:37<01:13,  1.39s/it][A
+ 32%|███▎      | 26/80 [00:36<01:16,  1.41s/it][A
+ 34%|███▍      | 27/80 [00:37<01:13,  1.38s/it][A
+ 32%|███▎      | 26/80 [00:36<01:16,  1.41s/it][A
+ 34%|███▍      | 27/80 [00:37<01:13,  1.39s/it][A
+ 34%|███▍      | 27/80 [00:37<01:14,  1.40s/it][A
+ 35%|███▌      | 28/80 [00:38<01:11,  1.38s/it][A
+ 35%|███▌      | 28/80 [00:38<01:12,  1.39s/it][A
+ 35%|███▌      | 28/80 [00:38<01:12,  1.39s/it][A
+ 34%|███▍      | 27/80 [00:37<01:14,  1.41s/it][A
+ 35%|███▌      | 28/80 [00:38<01:11,  1.38s/it][A
+ 34%|███▍      | 27/80 [00:38<01:14,  1.41s/it][A
+ 35%|███▌      | 28/80 [00:38<01:12,  1.39s/it][A
+ 35%|███▌      | 28/80 [00:39<01:12,  1.40s/it][A
+ 36%|███▋      | 29/80 [00:39<01:10,  1.38s/it][A
+ 36%|███▋      | 29/80 [00:40<01:10,  1.39s/it][A
+ 36%|███▋      | 29/80 [00:40<01:10,  1.39s/it][A
+ 35%|███▌      | 28/80 [00:39<01:13,  1.41s/it][A
+ 36%|███▋      | 29/80 [00:40<01:10,  1.38s/it][A
+ 35%|███▌      | 28/80 [00:39<01:13,  1.41s/it][A
+ 36%|███▋      | 29/80 [00:40<01:10,  1.39s/it][A
+ 36%|███▋      | 29/80 [00:40<01:11,  1.40s/it][A
+ 38%|███▊      | 30/80 [00:41<01:09,  1.38s/it][A
+ 38%|███▊      | 30/80 [00:41<01:09,  1.39s/it][A
+ 38%|███▊      | 30/80 [00:41<01:09,  1.39s/it][A
+ 36%|███▋      | 29/80 [00:40<01:11,  1.41s/it][A
+ 38%|███▊      | 30/80 [00:41<01:09,  1.38s/it][A
+ 36%|███▋      | 29/80 [00:40<01:12,  1.41s/it][A
+ 38%|███▊      | 30/80 [00:41<01:09,  1.39s/it][A
+ 38%|███▊      | 30/80 [00:41<01:09,  1.40s/it][A
+ 39%|███▉      | 31/80 [00:42<01:07,  1.38s/it][A
+ 39%|███▉      | 31/80 [00:42<01:07,  1.39s/it][A
+ 39%|███▉      | 31/80 [00:42<01:08,  1.39s/it][A
+ 38%|███▊      | 30/80 [00:42<01:10,  1.41s/it][A
+ 39%|███▉      | 31/80 [00:42<01:07,  1.38s/it][A
+ 38%|███▊      | 30/80 [00:42<01:10,  1.41s/it][A
+ 39%|███▉      | 31/80 [00:42<01:07,  1.39s/it][A
+ 39%|███▉      | 31/80 [00:43<01:08,  1.40s/it][A
+ 40%|████      | 32/80 [00:44<01:06,  1.38s/it][A
+ 40%|████      | 32/80 [00:44<01:06,  1.39s/it][A
+ 40%|████      | 32/80 [00:44<01:06,  1.39s/it][A
+ 39%|███▉      | 31/80 [00:43<01:09,  1.41s/it][A
+ 40%|████      | 32/80 [00:44<01:06,  1.38s/it][A
+ 39%|███▉      | 31/80 [00:43<01:09,  1.41s/it][A
+ 40%|████      | 32/80 [00:44<01:06,  1.39s/it][A
+ 40%|████      | 32/80 [00:44<01:07,  1.40s/it][A
+ 41%|████▏     | 33/80 [00:45<01:04,  1.38s/it][A
+ 41%|████▏     | 33/80 [00:45<01:05,  1.39s/it][A
+ 41%|████▏     | 33/80 [00:45<01:05,  1.39s/it][A
+ 40%|████      | 32/80 [00:44<01:07,  1.41s/it][A
+ 41%|████▏     | 33/80 [00:45<01:05,  1.38s/it][A
+ 40%|████      | 32/80 [00:45<01:07,  1.41s/it][A
+ 41%|████▏     | 33/80 [00:45<01:05,  1.39s/it][A
+ 41%|████▏     | 33/80 [00:45<01:05,  1.40s/it][A
+ 42%|████▎     | 34/80 [00:46<01:03,  1.38s/it][A
+ 42%|████▎     | 34/80 [00:47<01:03,  1.39s/it][A
+ 42%|████▎     | 34/80 [00:47<01:03,  1.39s/it][A
+ 41%|████▏     | 33/80 [00:46<01:06,  1.41s/it][A
+ 42%|████▎     | 34/80 [00:46<01:03,  1.38s/it][A
+ 41%|████▏     | 33/80 [00:46<01:06,  1.41s/it][A
+ 42%|████▎     | 34/80 [00:47<01:03,  1.39s/it][A
+ 42%|████▎     | 34/80 [00:47<01:04,  1.40s/it][A
+ 44%|████▍     | 35/80 [00:48<01:02,  1.38s/it][A
+ 44%|████▍     | 35/80 [00:48<01:02,  1.39s/it][A
+ 44%|████▍     | 35/80 [00:48<01:02,  1.39s/it][A
+ 42%|████▎     | 34/80 [00:47<01:04,  1.41s/it][A
+ 44%|████▍     | 35/80 [00:48<01:02,  1.38s/it][A
+ 44%|████▍     | 35/80 [00:48<01:02,  1.39s/it][A
+ 42%|████▎     | 34/80 [00:47<01:05,  1.41s/it][A
+ 44%|████▍     | 35/80 [00:48<01:02,  1.40s/it][A
+ 45%|████▌     | 36/80 [00:49<01:00,  1.38s/it][A
+ 45%|████▌     | 36/80 [00:49<01:01,  1.39s/it][A
+ 45%|████▌     | 36/80 [00:49<01:01,  1.39s/it][A
+ 44%|████▍     | 35/80 [00:49<01:03,  1.41s/it][A
+ 45%|████▌     | 36/80 [00:49<01:00,  1.38s/it][A
+ 45%|████▌     | 36/80 [00:49<01:01,  1.39s/it][A
+ 44%|████▍     | 35/80 [00:49<01:03,  1.41s/it][A
+ 45%|████▌     | 36/80 [00:50<01:01,  1.40s/it][A
+ 46%|████▋     | 37/80 [00:51<00:59,  1.38s/it][A
+ 46%|████▋     | 37/80 [00:51<00:59,  1.39s/it][A
+ 46%|████▋     | 37/80 [00:51<00:59,  1.39s/it][A
+ 46%|████▋     | 37/80 [00:51<00:59,  1.38s/it][A
+ 45%|████▌     | 36/80 [00:50<01:01,  1.41s/it][A
+ 46%|████▋     | 37/80 [00:51<00:59,  1.39s/it][A
+ 45%|████▌     | 36/80 [00:50<01:02,  1.41s/it][A
+ 46%|████▋     | 37/80 [00:51<01:00,  1.40s/it][A
+ 48%|████▊     | 38/80 [00:52<00:58,  1.38s/it][A
+ 48%|████▊     | 38/80 [00:52<00:58,  1.39s/it][A
+ 48%|████▊     | 38/80 [00:52<00:58,  1.39s/it][A
+ 48%|████▊     | 38/80 [00:52<00:58,  1.38s/it][A
+ 46%|████▋     | 37/80 [00:51<01:00,  1.41s/it][A
+ 48%|████▊     | 38/80 [00:52<00:58,  1.39s/it][A
+ 46%|████▋     | 37/80 [00:52<01:00,  1.41s/it][A
+ 48%|████▊     | 38/80 [00:52<00:58,  1.40s/it][A
+ 49%|████▉     | 39/80 [00:53<00:56,  1.38s/it][A
+ 49%|████▉     | 39/80 [00:53<00:56,  1.39s/it][A
+ 49%|████▉     | 39/80 [00:54<00:56,  1.39s/it][A
+ 49%|████▉     | 39/80 [00:53<00:56,  1.38s/it][A
+ 48%|████▊     | 38/80 [00:53<00:59,  1.41s/it][A
+ 49%|████▉     | 39/80 [00:53<00:56,  1.39s/it][A
+ 48%|████▊     | 38/80 [00:53<00:59,  1.41s/it][A
+ 49%|████▉     | 39/80 [00:54<00:57,  1.40s/it][A
+ 50%|█████     | 40/80 [00:55<00:55,  1.38s/it][A
+ 50%|█████     | 40/80 [00:55<00:55,  1.39s/it][A
+ 50%|█████     | 40/80 [00:55<00:55,  1.39s/it][A
+ 50%|█████     | 40/80 [00:55<00:55,  1.38s/it][A
+ 49%|████▉     | 39/80 [00:54<00:57,  1.41s/it][A
+ 50%|█████     | 40/80 [00:55<00:55,  1.39s/it][A
+ 49%|████▉     | 39/80 [00:54<00:57,  1.41s/it][A
+ 50%|█████     | 40/80 [00:55<00:55,  1.40s/it][A
+ 51%|█████▏    | 41/80 [00:56<00:53,  1.38s/it][A
+ 51%|█████▏    | 41/80 [00:56<00:54,  1.39s/it][A
+ 51%|█████▏    | 41/80 [00:56<00:54,  1.39s/it][A
+ 51%|█████▏    | 41/80 [00:56<00:53,  1.38s/it][A
+ 50%|█████     | 40/80 [00:56<00:56,  1.41s/it][A
+ 51%|█████▏    | 41/80 [00:56<00:54,  1.39s/it][A
+ 50%|█████     | 40/80 [00:56<00:56,  1.41s/it][A
+ 51%|█████▏    | 41/80 [00:57<00:54,  1.40s/it][A
+ 52%|█████▎    | 42/80 [00:57<00:52,  1.38s/it][A
+ 52%|█████▎    | 42/80 [00:58<00:52,  1.39s/it][A
+ 52%|█████▎    | 42/80 [00:58<00:52,  1.39s/it][A
+ 52%|█████▎    | 42/80 [00:58<00:52,  1.38s/it][A
+ 51%|█████▏    | 41/80 [00:57<00:54,  1.41s/it][A
+ 52%|█████▎    | 42/80 [00:58<00:52,  1.39s/it][A
+ 51%|█████▏    | 41/80 [00:57<00:55,  1.41s/it][A
+ 52%|█████▎    | 42/80 [00:58<00:53,  1.40s/it][A
+ 54%|█████▍    | 43/80 [00:59<00:51,  1.38s/it][A
+ 54%|█████▍    | 43/80 [00:59<00:51,  1.39s/it][A
+ 54%|█████▍    | 43/80 [00:59<00:51,  1.39s/it][A
+srun: Job step aborted: Waiting up to 2 seconds for job step to finish.
+srun: Easily find out why your job was killed by following the link below:
+	https://docs.phoenix.sensetime.com/FAQ/SlurmFAQ/Find-out-why-my-job-was-killed/
+srun: got SIGCONT
+slurmstepd: error: *** JOB 5761864 ON HOST-10-140-66-121 CANCELLED AT 2026-01-20T16:21:50 ***
+srun: forcing job termination
+ 55%|█████▌    | 44/80 [01:00<00:49,  1.39s/it][Aslurmstepd: error: *** STEP 5761864.0 ON HOST-10-140-66-121 CANCELLED AT 2026-01-20T16:21:50 ***

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/hwfile/linhan/code/ReasoningData/generation/gen_teacher_reasoning/clean_reasoning.py", line 625, in <module>
+    main()
+  File "/mnt/hwfile/linhan/code/ReasoningData/generation/gen_teacher_reasoning/clean_reasoning.py", line 596, in main
+    items = load_items(args.input)
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/hwfile/linhan/code/ReasoningData/generation/gen_teacher_reasoning/clean_reasoning.py", line 541, in load_items
+    with open(path, "r", encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/petrelfs/linhan/datasets/NativeAble_Counting/geometric_multiply_orthographic_v2/train_geometric_multiply_corcol_step_0428_teachercot_verified_result.jsonl'
+srun: error: HOST-10-140-66-94: task 0: Exited with exit code 1

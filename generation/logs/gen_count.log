@@ -1,0 +1,14 @@
+srun: Job step aborted: Waiting up to 2 seconds for job step to finish.
+slurmstepd: error: *** JOB 5549627 ON HOST-10-140-66-172 CANCELLED AT 2025-12-16T13:35:09 ***
+srun: Easily find out why your job was killed by following the link below:
+	https://docs.phoenix.sensetime.com/FAQ/SlurmFAQ/Find-out-why-my-job-was-killed/
+srun: got SIGCONT
+srun: forcing job termination
+slurmstepd: error: *** STEP 5549627.0 ON HOST-10-140-66-172 CANCELLED AT 2025-12-16T13:35:09 ***
+srun: Job step aborted: Waiting up to 2 seconds for job step to finish.
+slurmstepd: error: *** JOB 5549574 ON HOST-10-140-66-172 CANCELLED AT 2025-12-16T13:35:34 ***
+srun: Easily find out why your job was killed by following the link below:
+	https://docs.phoenix.sensetime.com/FAQ/SlurmFAQ/Find-out-why-my-job-was-killed/
+srun: got SIGCONT
+srun: forcing job termination
+Fetching 27 files:   0%|          | 0/27 [00:00<?, ?it/s]Fetching 27 files:   7%|▋         | 2/27 [00:00<00:10,  2.38it/s]Fetching 27 files:  11%|█         | 3/27 [00:01<00:09,  2.53it/s]slurmstepd: error: *** STEP 5549574.0 ON HOST-10-140-66-172 CANCELLED AT 2025-12-16T13:35:34 ***

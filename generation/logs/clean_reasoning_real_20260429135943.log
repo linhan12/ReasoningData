@@ -1,0 +1,22 @@
+2026-04-29 13:59:45,534 [INFO] Loaded 815 items
+2026-04-29 13:59:45,537 [INFO] Total: 815 | Already done: 0 | To process: 815
+  0%|          | 0/815 [00:00<?, ?it/s] 45%|████▌     | 367/815 [00:07<00:08, 51.99it/s] 76%|███████▋  | 622/815 [00:14<00:04, 42.82it/s] 99%|█████████▉| 810/815 [00:21<00:00, 35.52it/s]100%|██████████| 815/815 [00:21<00:00, 38.63it/s]
+2026-04-29 14:00:06,752 [INFO] Elapsed: 0.4 min
+
+============================================================
+Action distribution:
+  keep        784
+  clean       22
+  discard     9
+
+Cleaning attempts:
+  Success:  0
+  Failed:   22
+
+Keep validation:
+  Valid:    766
+  Invalid:  18
+
+Cleaning failure reasons:
+  api_error                       22
+  missing_answer_tail             18

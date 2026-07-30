@@ -1,0 +1,29 @@
+True
+2.6.0+cu124
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:02<00:27,  2.13s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:03<00:23,  1.93s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:05<00:20,  1.83s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:07<00:17,  1.77s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:08<00:15,  1.72s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:10<00:13,  1.69s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:12<00:11,  1.66s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:13<00:09,  1.64s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:15<00:08,  1.62s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:16<00:06,  1.61s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:18<00:05,  1.67s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:20<00:03,  1.66s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:21<00:01,  1.64s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:23<00:00,  1.50s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:23<00:00,  1.66s/it]
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 1/1000 [00:11<3:09:23, 11.37s/it]  0%|          | 2/1000 [00:43<6:27:37, 23.30s/it]  0%|          | 3/1000 [01:51<12:13:30, 44.14s/it]  0%|          | 3/1000 [02:10<12:03:54, 43.57s/it]
+=========Checking 3153_0.jpg==========
+format correct
+another_image_path:/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/3153_1.jpg
+image_path:/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/3153_0.jpg
+rename1
+=========Checking 333_1.jpg==========
+format correct
+another_image_path:/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/333_0.jpg
+image_path:/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/333_1.jpg
+rename1
+=========Checking 1929_0.jpg==========
+format correct
+another_image_path:/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/1929_1.jpg
+image_path:/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/1929_0.jpg
+rename1
+=========Checking 1758_0.jpg==========
+format correct
+another_image_path:/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/1758_1.jpg
+image_path:/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/1758_0.jpg
+Traceback (most recent call last):
+  File "/mnt/hwfile/linhan/code/ReasoningData/generation/gen_graph/check_graph_image.py", line 125, in <module>
+    print("rename1")
+    ^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/1758_1.jpg' -> '/mnt/petrelfs/linhan/datasets/SelfGen_Graph/graph_diagram/rank0/images/1758_1_amb.jpg'
+srun: error: HOST-10-140-66-172: task 0: Exited with exit code 1

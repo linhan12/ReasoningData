@@ -1,0 +1,15 @@
+0
+1
+2
+3
+4
+5
+6
+7
+l1: 547, l2: 547
+no color!!!!2_220,{'global_spec': {'scene': {'type': 'real', 'subtype': 'supermarket'}, 'view': {'distance': 'medium', 'angle': 'front'}}, 'nodes': {'obj_1': {'node_id': 'obj_1', 'category': 'orange', 'color': 'natural', 'transformation': 'null', 'occlusion': 'null', 'others': 'null'}, 'obj_2': {'node_id': 'obj_2', 'category': 'orange', 'color': 'natural', 'transformation': 'null', 'occlusion': 'null', 'others': 'null'}, 'obj_3': {'node_id': 'obj_3', 'category': 'orange', 'color': 'natural', 'transformation': 'null', 'occlusion': 'null', 'others': 'null'}, 'obj_4': {'node_id': 'obj_4', 'category': 'orange', 'color': 'natural', 'transformation': 'null', 'occlusion': 'null', 'others': 'null'}, 'obj_5': {'node_id': 'obj_5', 'category': 'orange', 'color': 'natural', 'transformation': 'null', 'occlusion': 'null', 'others': 'null'}, 'obj_6': {'node_id': 'obj_6', 'category': 'orange', 'color': 'natural', 'transformation': 'null', 'occlusion': 'null', 'others': 'null'}, 'obj_7': {'node_id': 'obj_7', 'category': 'bottle', 'color': 'None', 'transformation': 'null', 'occlusion': 'null', 'others': 'null'}, 'obj_8': {'node_id': 'obj_8', 'category': 'basket', 'color': 'None', 'transformation': 'null', 'occlusion': 'null', 'others': 'null'}}, 'count_spec': [{'target_filter': {'color': 'natural', 'category': 'orange'}, 'count': 6}, {'target_filter': {'color': 'None', 'category': 'bottle'}, 'count': 1}, {'target_filter': {'color': 'None', 'category': 'basket'}, 'count': 1}], '__version__': '1.0', '__type__': 'GraphSpec'}
+L2 is not feasible!!!!! 7_14, [{'target_filter': {'color': 'green', 'category': 'cup'}, 'count': 2}]
+L2 is not feasible!!!!! 6_85, [{'target_filter': {'color': 'brown', 'category': 'bottle'}, 'count': 4}]
+L2 is not feasible!!!!! 2_207, [{'target_filter': {'color': 'black', 'category': 'bottle'}, 'count': 1}, {'target_filter': {'color': 'None', 'category': 'bottle'}, 'count': 1}]
+L2 is not feasible!!!!! 6_21, [{'target_filter': {'color': 'grey', 'category': 'folder'}, 'count': 2}]
+End: write dataset(1094) into /mnt/petrelfs/linhan/datasets/SelfGen_Counting/real/train_real.json

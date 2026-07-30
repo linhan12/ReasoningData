@@ -1,0 +1,19 @@
+
+============================================================
+Total input samples:     815
+Samples kept:            742  (91.0%)
+Samples discarded:       73  (9.0%)
+
+Cleaning action distribution:
+  clean             22
+  discard            9
+  keep             784
+
+Discard reasons:
+  quality_below_low                   24
+  cleaning_failed                     22
+  missing_answer_tail                 18
+  discarded_by_cleaner                 9
+
+Wrote 742 samples to /mnt/petrelfs/linhan/datasets/NativeAble_Counting/geometric_multiply_orthographic_v2/train_geometric_multiply_corcol_step_0428_teachercot_verified_result_clean_final_sft.jsonl
+Format: raw

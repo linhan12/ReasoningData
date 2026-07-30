@@ -1,0 +1,12 @@
+
+============================================================
+Total:              592
+  Match:            453  (76.5%)
+  Mismatch:         139  (23.5%)
+  Errored:          0  (0.0%)
+  LLM judge used:   0
+
+Method distribution:
+  numeric_rule                       353  (59.6%)
+  categorical_rule                   199  (33.6%)
+  no_answer_found                     40  (6.8%)

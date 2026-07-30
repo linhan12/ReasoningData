@@ -1,0 +1,530 @@
+True
+2.6.0+cu124
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:02<00:29,  2.23s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:04<00:25,  2.14s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:06<00:23,  2.10s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:08<00:20,  2.01s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:10<00:17,  1.99s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:12<00:15,  1.95s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:14<00:13,  1.95s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:15<00:11,  1.90s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:17<00:09,  1.93s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:19<00:07,  1.90s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:21<00:05,  1.87s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:23<00:03,  1.85s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:25<00:01,  1.86s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:26<00:00,  1.70s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:26<00:00,  1.89s/it]
+rank:0, local_rank0, world_size:1
+rank:0, rank_image_dir:/mnt/petrelfs/linhan/datasets/SelfGen/rank0/images
+new_graph_map_path:/mnt/petrelfs/linhan/datasets/SelfGen/rank0/graph_map_checked.jsonl
+max exited:114
+====================== rank0, id0 ======================
+====================== rank0, id1 ======================
+====================== rank0, id2 ======================
+====================== rank0, id3 ======================
+====================== rank0, id4 ======================
+====================== rank0, id5 ======================
+====================== rank0, id6 ======================
+====================== rank0, id7 ======================
+====================== rank0, id8 ======================
+====================== rank0, id9 ======================
+====================== rank0, id10 ======================
+====================== rank0, id11 ======================
+====================== rank0, id12 ======================
+====================== rank0, id13 ======================
+====================== rank0, id14 ======================
+====================== rank0, id15 ======================
+====================== rank0, id16 ======================
+====================== rank0, id17 ======================
+====================== rank0, id18 ======================
+====================== rank0, id19 ======================
+====================== rank0, id20 ======================
+====================== rank0, id21 ======================
+====================== rank0, id22 ======================
+====================== rank0, id23 ======================
+====================== rank0, id24 ======================
+====================== rank0, id25 ======================
+====================== rank0, id26 ======================
+====================== rank0, id27 ======================
+====================== rank0, id28 ======================
+====================== rank0, id29 ======================
+====================== rank0, id30 ======================
+====================== rank0, id31 ======================
+====================== rank0, id32 ======================
+====================== rank0, id33 ======================
+====================== rank0, id34 ======================
+====================== rank0, id35 ======================
+====================== rank0, id36 ======================
+====================== rank0, id37 ======================
+====================== rank0, id38 ======================
+====================== rank0, id39 ======================
+====================== rank0, id40 ======================
+====================== rank0, id41 ======================
+====================== rank0, id42 ======================
+====================== rank0, id43 ======================
+====================== rank0, id44 ======================
+====================== rank0, id45 ======================
+====================== rank0, id46 ======================
+====================== rank0, id47 ======================
+====================== rank0, id48 ======================
+====================== rank0, id49 ======================
+====================== rank0, id50 ======================
+====================== rank0, id51 ======================
+====================== rank0, id52 ======================
+====================== rank0, id53 ======================
+====================== rank0, id54 ======================
+====================== rank0, id55 ======================
+====================== rank0, id56 ======================
+====================== rank0, id57 ======================
+====================== rank0, id58 ======================
+====================== rank0, id59 ======================
+====================== rank0, id60 ======================
+====================== rank0, id61 ======================
+====================== rank0, id62 ======================
+====================== rank0, id63 ======================
+====================== rank0, id64 ======================
+====================== rank0, id65 ======================
+====================== rank0, id66 ======================
+====================== rank0, id67 ======================
+====================== rank0, id68 ======================
+====================== rank0, id69 ======================
+====================== rank0, id70 ======================
+====================== rank0, id71 ======================
+====================== rank0, id72 ======================
+====================== rank0, id73 ======================
+====================== rank0, id74 ======================
+====================== rank0, id75 ======================
+====================== rank0, id76 ======================
+====================== rank0, id77 ======================
+====================== rank0, id78 ======================
+====================== rank0, id79 ======================
+====================== rank0, id80 ======================
+====================== rank0, id81 ======================
+====================== rank0, id82 ======================
+====================== rank0, id83 ======================
+====================== rank0, id84 ======================
+====================== rank0, id85 ======================
+====================== rank0, id86 ======================
+====================== rank0, id87 ======================
+====================== rank0, id88 ======================
+====================== rank0, id89 ======================
+====================== rank0, id90 ======================
+====================== rank0, id91 ======================
+====================== rank0, id92 ======================
+====================== rank0, id93 ======================
+====================== rank0, id94 ======================
+====================== rank0, id95 ======================
+====================== rank0, id96 ======================
+====================== rank0, id97 ======================
+====================== rank0, id98 ======================
+====================== rank0, id99 ======================
+====================== rank0, id100 ======================
+====================== rank0, id101 ======================
+====================== rank0, id102 ======================
+====================== rank0, id103 ======================
+====================== rank0, id104 ======================
+====================== rank0, id105 ======================
+====================== rank0, id106 ======================
+====================== rank0, id107 ======================
+====================== rank0, id108 ======================
+====================== rank0, id109 ======================
+====================== rank0, id110 ======================
+====================== rank0, id111 ======================
+====================== rank0, id112 ======================
+====================== rank0, id113 ======================
+====================== rank0, id114 ======================
+====================== rank0, id115 ======================
+neither floating, now we compare which is more matched with the prompt 
+Error in compare1: so, let's analyze the problem step by step. first, we need to check if either image1 or image2 matches the given prompt. the prompt has specific counts and types of objects, so we need to verify each constraint.
+
+first, let's list the counts from the prompt:
+
+- 7 cubes: 5 green, 1 black, 1 red (since 5+1+1=7)
+- 1 cylinder: blue
+- 7 spheres: 1 white, 1 green, 5 brown (1+1+5=7)
+- 5 cones: 3 green, 1 white, 1 blue (3+1+1=5)
+- 2 pyramids: 1 green, 1 grey
+- 6 torus: 1 white, 2 yellow, 1 black, 1 red, 1 brown (1+2+1+1+1=6)
+
+now let's check image1:
+
+count objects in image1:
+
+cubes: black (1), green (1) → total 2. but prompt says 7 cubes. so already a mismatch.
+
+cylinders: blue (1, but it's a hollow cylinder, but the prompt says 1 cylinder. wait, the prompt's cylinder is "1 cylinder" (obj_5 is blue cylinder). in image1, the blue object is a hollow cylinder (like a tube), but the prompt's cylinder is a solid one? wait, no, the prompt's obj_5 is "cylinder" (solid), but in image1, the blue is a hollow cylinder (a torus? no, a cylinder with a hole is a cylindrical tube, but the prompt's cylinder is solid. wait, in the first image, the blue object is a hollow cylinder (a cylinder with a hole through it), which is different from a solid cylinder. the second image's blue object is a solid cylinder. let's check:
+
+image1 objects:
+
+- black cube (1)
+- green cube (1)
+- blue hollow cylinder (1) → but prompt says 1 blue cylinder (solid)
+- green pyramid (1)
+- white sphere (1)
+- green sphere (1)
+- brown sphere (1)
+- black torus (1)
+- white torus (1)
+- yellow torus (1)
+- white cone (1)
+- grey cone (1) → wait, no, in image1, the grey object is a cone (the one inside the yellow torus), and the green pyramid is a pyramid (4-sided), the green cone? no, in image1, the green cone is not present. let's list all objects in image1:
+
+1. black cube
+2. green cube
+3. blue hollow cylinder (not a solid cylinder)
+4. white sphere
+5. green sphere
+6. brown sphere
+7. white torus
+8. black torus
+9. yellow torus
+10. white cone
+11. grey cone (the one in the yellow torus)
+12. green pyramid (4-sided)
+13. green sphere? wait, no, let's count again. let's list all:
+
+- cubes: 2 (black, green)
+- cylinders: 1 (blue hollow)
+- spheres: 3 (white, green, brown)
+- cones: 2 (white, grey)
+- pyramids: 1 (green)
+- torus: 3 (white, black, yellow)
+so image1 has way fewer objects than 28. so image1 is out.
+
+now image2:
+
+let's count objects in image2:
+
+first, list all visible objects:
+
+1. white torus (leftmost)
+2. green cube (top left)
+3. green cube (middle left)
+4. blue solid cylinder (top middle)
+5. green cone (top right of center)
+6. white sphere (center)
+7. green sphere (right of white sphere)
+8. black cube (right top)
+9. brown sphere (rightmost)
+10. black torus (right bottom)
+11. brown sphere (bottom right)
+12. white cone (right middle)
+13. red cube (bottom middle)
+14. grey pyramid (left middle)
+15. yellow torus (middle bottom)
+16. another brown sphere? wait, let's count carefully:
+
+let's list each object:
+
+1. white torus (1)
+2. green cube (2)
+3. green cube (3)
+4. blue cylinder (4)
+5. green cone (5)
+6. white sphere (6)
+7. green sphere (7)
+8. black cube (8)
+9. brown sphere (9)
+10. black torus (10)
+11. brown sphere (11)
+12. white cone (12)
+13. red cube (13)
+14. grey pyramid (14)
+15. yellow torus (15)
+16. another brown sphere? wait, in image2, there are two brown spheres (9 and 11) but the prompt says 5 brown spheres. let's check the prompt's spheres: 7 spheres total (1 white, 1 green, 5 brown). in image2, how many spheres?
+
+- white sphere: 1
+- green sphere: 1
+- brown spheres: 2 (one on the right, one at the bottom right) → that's 4, but prompt says 5. so not enough.
+
+cubes: in image2, green cubes (2), black cube (1), red cube (1) → total 4. prompt says 7 cubes (5 green, 1 black, 1 red). so 4 vs 7, nope.
+
+cones: green cone (1), white cone (1) → prompt says 5 cones (3 green, 1 white, 1 blue). image2 has 2 cones, but no blue cone. so no.
+
+torus: white (1), black (1), yellow (1) → 3. prompt says 6 torus (1 white, 2 yellow, 1 black, 1 red, 1 brown). image2 has 3, so no.
+
+pyramids: grey pyramid (1). prompt says 2 pyramids (1 green, 1 grey). image2 has 1 grey pyramid, but no green pyramid. so that's 1 vs 2.
+
+cylinders: 1 blue (solid), which matches the 1 blue cylinder. but other counts are way off.
+
+now, let's check the total number of objects in the prompt: 28. image1 has about 12-13 objects, image2 has around 15-16. so both are way less than 28. the prompt says "28 objects", so the images are too small. also, the counts in the prompt (7 cubes, 7 spheres, etc.) are not matching either image.
+
+let's verify the prompt's counts again:
+
+- 7 cubes: 5 green, 1 black, 1 red → 7
+- 1 cylinder
+- 7 spheres: 1 white, 1 green, 5 brown → 7
+- 5 cones: 3 green, 1 white, 1 blue → 5
+- 2 pyramids: 1 green, 1 grey → 2
+- 6 torus: 1 white, 2 yellow, 1 black, 1 red, 1 brown → 6
+
+total: 7+1+7+5+2+6=28. correct.
+
+now, check each image's object count:
+
+image1: let's count again.
+
+1. black cube
+2. green cube
+3. blue hollow cylinder
+4. green pyramid
+5. white sphere
+6. green sphere
+7. brown sphere
+8. white torus
+9. black torus
+10. yellow torus
+11. white cone
+12. grey cone (the one in yellow torus)
+13. green sphere? no, wait, the green sphere is 1, white sphere 1, brown 1. then the blue cylinder is 1. so total objects:
+
+cubes: 2 (black, green)
+cylinders: 1 (blue hollow)
+spheres: 3 (white, green, brown)
+cones: 2 (white, grey)
+pyramids: 1 (green)
+torus: 3 (white, black, yellow)
+total: 2+1+3+2+1+3=12. not 28.
+
+image2: let's count.
+
+1. white torus
+2. green cube (1)
+3. green cube (2)
+4. blue cylinder
+5. green cone
+6. white sphere
+7. green sphere
+8. black cube
+9. brown sphere (1)
+10. black torus
+11. brown sphere (2)
+12. white cone
+13. red cube
+14. grey pyramid
+15. yellow torus
+16. another brown sphere? wait, the image shows two brown spheres (9 and 11), but maybe there's a third? let's check:
+
+looking at image2:
+
+- spheres: white (1), green (1), brown (2 on the right side: one top right, one bottom right) → 4 spheres. but prompt says 7.
+- cubes: 2 green, 1 black, 1 red → 4. prompt says 7.
+- cones: 1 green, 1 white → 2. prompt says 5.
+- pyramids: 1 grey. prompt says 2
+neither floating, now we compare which is more matched with the prompt 
+image 2 is good
+try 0
+no </think>
+no <answer>
+update prompt fail
+try 1
+no </think>
+no <answer>
+update prompt fail
+try 2
+no </think>
+no <answer>
+update prompt fail
+====================== rank0, id116 ======================
+neither floating, now we compare which is more matched with the prompt 
+both are bad
+neither floating, now we compare which is more matched with the prompt 
+image 1 is good
+try 0
+no </think>
+no <answer>
+update prompt fail
+try 1
+no </think>
+no <answer>
+update prompt fail
+try 2
+no </think>
+no <answer>
+update prompt fail
+====================== rank0, id117 ======================
+neither floating, now we compare which is more matched with the prompt 
+both are bad
+neither floating, now we compare which is more matched with the prompt 
+no <answer>
+neither images are good for count, skip
+====================== rank0, id118 ======================
+neither floating, now we compare which is more matched with the prompt 
+both are bad
+neither floating, now we compare which is more matched with the prompt 
+no <answer>
+neither images are good for count, skip
+====================== rank0, id119 ======================
+neither floating, now we compare which is more matched with the prompt 
+image 2 is good
+we directly find the matched image
+keep the single unfloating one
+====================== rank0, id120 ======================
+neither floating, now we compare which is more matched with the prompt 
+both are bad
+neither floating, now we compare which is more matched with the prompt 
+image 2 is good
+try 0
+success!
+update prompt succeed
+format correct
+Category: pyramid, Color: yellow
+Category: torus, Color: brown
+Category: torus, Color: brown
+Category: torus, Color: brown
+Category: torus, Color: brown
+Category: torus, Color: brown
+Category: cone, Color: white
+Category: pyramid, Color: white
+Category: pyramid, Color: blue
+Category: pyramid, Color: blue
+Category: torus, Color: brown
+Category: cube, Color: yellow
+====================== rank0, id121 ======================
+neither floating, now we compare which is more matched with the prompt 
+both are bad
+neither floating, now we compare which is more matched with the prompt 
+image 2 is good
+try 0
+success!
+update prompt succeed
+format correct
+Category: sphere, Color: grey
+Category: sphere, Color: grey
+Category: sphere, Color: grey
+Category: sphere, Color: grey
+Category: sphere, Color: grey
+Category: sphere, Color: grey
+Category: torus, Color: blue
+Category: sphere, Color: grey
+Category: sphere, Color: grey
+Category: sphere, Color: grey
+Category: sphere, Color: grey
+Category: cylinder, Color: pink
+Category: sphere, Color: pink
+====================== rank0, id122 ======================
+neither floating, now we compare which is more matched with the prompt 
+Error in compare1: got it, let's analyze the problem step by step. first, we need to check if either image1 or image2 matches the given prompt. the prompt specifies a scene with 6 objects: 1 pink cylinder, 1 red sphere, 1 blue sphere, 1 yellow cube, 1 red cube, 1 green torus. also, the view is a distant bird's-eye view, but maybe the main thing is the arrangement and the count of objects.
+
+first, let's check the number of objects in each image. both images have 6 objects, so that's good. now, let's check the colors and categories.
+
+for image1:
+- pink cylinder: present (1)
+- red sphere: present (1)
+- blue sphere: present (1)
+- yellow cube: present (1)
+- red cube: present (1)
+- green torus: present (1)
+so all 6 objects are there with correct colors. now, the prompt says "rendered from a distant bird's-eye view." let's check the perspective. a bird's-eye view is looking down from above. let's see the shadows and the angles.
+
+in image1, the shadows are cast to the left, and the objects are arranged in a way that the view is from a slightly elevated angle but not necessarily bird's-eye. in image2, the shadows are also there, but let's check the arrangement. wait, the prompt says "distant bird's-eye view," which would make the objects appear smaller and the perspective more top-down.
+
+wait, but the main thing is whether the objects' positions and types match. let's check the arrangement of the blue sphere. in the prompt, the blue sphere is obj_3. let's see:
+
+in image1, the blue sphere is below the red sphere, between the pink cylinder and the yellow cube. in image2, the blue sphere is to the right of the red sphere, between the red sphere and the yellow cube. so the arrangement is different, but the prompt doesn't specify the arrangement, only the count and types. wait, no—the prompt's "scene descriptions" says "a geometric scene with simple geometric shapes" and "rendered from a distant bird's-eye view." but the key is whether the objects present are exactly as specified (1 of each type and color), which both images have. but maybe the bird's-eye view is the key.
+
+wait, a bird's-eye view is a top-down view. let's check the shadows. in image1, the shadows are longer and the objects are viewed from a lower angle (so the shadows are more to the side, indicating a lower camera angle). in image2, the shadows are shorter and more directly below, which might indicate a higher camera angle (closer to top-down). wait, but let's check the actual image descriptions.
+
+wait, the problem is to see which image matches the prompt. let's list the objects in each image:
+
+image1:
+- pink cylinder (1)
+- red sphere (1)
+- blue sphere (1)
+- yellow cube (1)
+- red cube (1)
+- green torus (1)
+all correct.
+
+image2:
+- pink cylinder (1)
+- red sphere (1)
+- blue sphere (1)
+- yellow cube (1)
+- red cube (1)
+- green torus (1)
+also all correct.
+
+so both have the correct objects. now, the prompt says "rendered from a distant bird's-eye view." a bird's-eye view is a view from above, looking down. so the camera is high up, so the perspective is more top-down. let's check the two images.
+
+in image1, the red sphere is to the left of the yellow cube, blue sphere is below the red sphere. in image2, the red sphere is to the left of the blue sphere, which is to the left of the red cube. the yellow cube is between the red sphere and blue sphere.
+
+wait, but the key is the "distant bird's-eye view." let's think about the perspective. a bird's-eye view would make the objects appear as if viewed from above, so the top surfaces of the objects are more visible. let's check the cubes: in a top-down view, the top face of the cube would be visible, but in a side view, the front face is visible.
+
+in image1, the yellow cube's top face is visible (since it's a cube, the top face is the one we see, which is a square). similarly, in image2, the yellow cube's top face is also visible. wait, maybe the difference is in the arrangement, but the prompt doesn't specify arrangement, only the count and types.
+
+wait, but the prompt says "after thinking, put the final answer". let's check the prompt again: "which image matches this prompt? image1, image2 or none(neither image matches the prompt)?"
+
+wait, maybe the key is that the prompt says "rendered from a distant bird's-eye view", but both images are 3d renders, and the question is whether the objects are correctly present. but since both have all 6 objects with the correct colors and types, but the arrangement might not matter. wait, but the problem is that the user says "the scene contains 6 objects: 1 cylinder, 2 spheres, 2 cubes, 1 torus." which both images have. so both have the correct count.
+
+but wait, the prompt says "a geometric scene with simple geometric shapes. rendered from a distant bird's-eye view." so the view is important. let's check the perspective. a bird's-eye view is a top-down view. let's look at the two images:
+
+image1: the objects are arranged in a way that the camera is not very high; the shadows are longer, and the objects are seen from a lower angle (so the sides are more visible, not top-down).
+
+image2: the shadows are shorter, and the objects are arranged more spread out, which might indicate a higher camera angle. wait, but how to tell? maybe the correct answer is image2, because in image1, the blue sphere is positioned between the pink cylinder and the yellow cube, while in the prompt, the objects are just listed, not arranged. but the problem is that the user's prompt is a description, and we need to see which image matches the description.
+
+wait, the key point is that the prompt says "distant bird's-eye view". let's check the two images. in a bird's-eye view, the camera is high, so the perspective is such that the ground plane is more visible, and the objects are viewed from above. let's look at the two images:
+
+in image1, the shadow of the pink cylinder is to the left and a bit behind, and the objects are arranged in a cluster. in image2, the shadow of the pink cylinder is more to the right, and the objects are more spread out. but maybe the main thing is that both images have the correct objects, but the prompt is about the view.
+
+wait, but the problem is that the user might have a specific arrangement. let's check the order of the objects in the prompt. the prompt lists the objects as 1 cylinder, 2 spheres, 2 cubes, 1 torus. the arrangement in the image might not matter, but the prompt says "rendered from a distant bird's-eye view". so we need to check which image has that view.
+
+alternatively, maybe the issue is that in image1, the red sphere is to the left of the yellow cube, while in image2, the red sphere is to the left of the blue sphere, which is to the left of the red cube. but the prompt doesn't specify the arrangement, only the count and types.
+
+wait, but the problem says "which image matches this prompt?". let's check the object positions:
+
+in image1:
+- pink cylinder: left
+- red sphere: top left
+- blue sphere: center left
+- yellow cube: center
+- red cube: right
+- green torus: bottom center
+
+in image2:
+- pink cylinder: left
+- red sphere: top left
+- blue sphere: top right
+- yellow cube: center
+- red cube: right
+- green torus: bottom center
+
+so the only difference is the position of the blue sphere. in image1, blue sphere is below red sphere and to the right of pink cylinder. in image2, blue sphere is to the right of red sphere.
+
+but the prompt doesn't specify the arrangement, only the count and types. so both images have all the correct objects. however, the prompt also says "rendered from a distant bird's-eye view". let's check the camera angle. a bird's-eye view is a top-down view, so the camera is high up. let's see the shadows: in a top-down view, shadows would be minimal or in a specific direction. in image1, the shadows are longer and more to the left, indicating a lower camera angle. in image2, the shadows are shorter and the objects are more spread out, which might be a higher camera angle (closer to top-down). but i'm not sure.
+
+wait, but the problem is that the user is asking which image matches the prompt. the prompt's main constraints are the count of objects (6, 1 each of the specified types) and the view (distant bird's-eye). since both images have the correct objects, but the view is different, we need to see which one has the bird's-eye view.
+
+  0%|          | 0/125 [00:00<?, ?it/s] 93%|█████████▎| 116/125 [22:19<01:43, 11.55s/it] 94%|█████████▎| 117/125 [42:29<03:28, 26.12s/it] 94%|█████████▍| 118/125 [47:13<03:33, 30.52s/it] 95%|█████████▌| 119/125 [50:54<03:30, 35.08s/it] 96%|█████████▌| 120/125 [52:31<03:05, 37.10s/it] 97%|█████████▋| 121/125 [1:00:32<03:48, 57.05s/it] 98%|█████████▊| 122/125 [1:05:32<03:35, 71.68s/it] 98%|█████████▊| 123/125 [1:11:30<03:08, 94.43s/it] 99%|█████████▉| 124/125 [1:21:11<02:23, 143.90s/it]100%|██████████| 125/125 [1:30:22<00:00, 195.61s/it]100%|██████████| 125/125 [1:30:22<00:00, 43.38s/it] 
+alternatively, maybe the correct answer is image2. let's think: in a bird's-eye view, the objects are arranged in a way that the top of each object is visible. for example, the cubes: in a top-down view, the top face of the cube is the main visible face. in
+neither floating, now we compare which is more matched with the prompt 
+image 1 is good
+try 0
+success!
+update prompt succeed
+format correct
+Category: cylinder, Color: pink
+Category: sphere, Color: red
+Category: sphere, Color: blue
+Category: cube, Color: yellow
+Category: cube, Color: red
+Category: torus, Color: green
+====================== rank0, id123 ======================
+neither floating, now we compare which is more matched with the prompt 
+both are bad
+neither floating, now we compare which is more matched with the prompt 
+image 2 is good
+try 0
+no <answer>
+update prompt fail
+try 1
+success!
+update prompt succeed
+format correct
+Category: cylinder, Color: white
+Category: cylinder, Color: yellow
+Category: sphere, Color: brown
+Category: sphere, Color: brown
+Category: sphere, Color: brown
+Category: sphere, Color: brown
+Category: cylinder, Color: black
+Category: sphere, Color: green
+Category: sphere, Color: white
+====================== rank0, id124 ======================
+neither floating, now we compare which is more matched with the prompt 
+both are bad
+neither floating, now we compare which is more matched with the prompt 
+image 1 is good
+try 0
+no </think>
+success!
+update prompt succeed
+format error
+end!!!!!!!

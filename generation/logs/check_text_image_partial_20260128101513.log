@@ -1,0 +1,796 @@
+True
+2.6.0+cu124
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:02<00:26,  2.00s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:03<00:22,  1.87s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:05<00:19,  1.81s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:07<00:17,  1.77s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:08<00:15,  1.74s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:10<00:13,  1.72s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:12<00:11,  1.71s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:13<00:10,  1.69s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:15<00:08,  1.68s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:17<00:06,  1.67s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:18<00:05,  1.67s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:20<00:03,  1.67s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:22<00:01,  1.67s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:23<00:00,  1.54s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:23<00:00,  1.68s/it]
+  0%|          | 0/4998 [00:00<?, ?it/s] 52%|█████▏    | 2604/4998 [00:00<00:00, 25820.86it/s] 52%|█████▏    | 2604/4998 [00:14<00:00, 25820.86it/s] 66%|██████▌   | 3285/4998 [01:00<00:41, 41.32it/s]    66%|██████▌   | 3285/4998 [01:14<00:41, 41.32it/s] 66%|██████▌   | 3286/4998 [02:08<01:48, 15.85it/s] 66%|██████▌   | 3287/4998 [04:40<05:18,  5.36it/s] 66%|██████▌   | 3288/4998 [05:11<06:20,  4.49it/s] 66%|██████▌   | 3289/4998 [05:24<06:54,  4.12it/s] 66%|██████▌   | 3290/4998 [05:45<08:21,  3.41it/s] 66%|██████▌   | 3291/4998 [06:30<12:33,  2.27it/s] 66%|██████▌   | 3292/4998 [06:50<15:17,  1.86it/s] 66%|██████▌   | 3293/4998 [08:37<35:43,  1.26s/it] 66%|██████▌   | 3294/4998 [10:08<1:00:12,  2.12s/it] 66%|██████▌   | 3295/4998 [10:40<1:11:26,  2.52s/it] 66%|██████▌   | 3296/4998 [10:59<1result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_787.jpg
+error format:So, let's check the image for truncated or cropped text. First, look at each text element:
+
+- "wray" (blue, top): seems complete.
+- "9809" (green, middle): 4 digits, complete.
+- "秋高气爽" (Chinese, middle): 4 characters, complete.
+- "filled" (blue, bottom): 6 letters, complete.
+- The small text at bottom left: "PHOTO" maybe? But it's cut off? Wait, the image shows "PHOTO" but maybe the first part is cut? Wait, no, in the image, the bottom left has "PHOTO" but maybe it's "PHOTO" as in a watermark, but is it truncated? Let me check. The text at bottom left: the visible part is "PHOTO" but maybe the original is longer? Wait, no, in the image provided, the bottom left corner has "PHOTO" but it's possible that it's part of a longer word, but let's see. Wait, the problem is to check if any text is truncated (cut off, not fully visible). Let's check each text:
+
+- "wray": all letters visible, no truncation.
+- "9809": all digits visible.
+- "秋高气爽": all characters visible.
+- "filled": all letters visible.
+- Bottom left: the text there—looks like "PHOTO" but maybe it's "PHOTO" as in the watermark, but is it cut? The image shows "PHOTO" but maybe the first part is missing? Wait, no, in the image, the bottom left has "PHOTO" but perhaps it's "PHOTO" and that's the full text. Wait, no, the user's image: let's imagine. The bottom left corner has "PHOTO" but maybe it's "PHOTO" (5 letters) and all are visible. Wait, no, maybe the text is "PHOTO" but in the image, it's cut off. Wait, the problem says "truncated or cropped text"—so if any text is not fully visible (part of the text is cut off), then YES.
+
+Wait, looking at the image description: the bottom left has "PHOTO" but maybe it's "PHOTO" as in a standard watermark, but let's check. Alternatively, maybe the text at the bottom left is "PHOTO" but the first letter is cut? No, the user's image shows "PHOTO" but let's see. Wait, the actual image: the bottom left corner has "PHOTO" but maybe it's "PHOTO" (5 letters) and all are visible. Wait, no, perhaps the text is "PHOTO" but the image is cropped such that the text is not fully visible. Wait, no, the problem is to check if any text in the image is truncated (i.e., part of the text is cut off, not fully shown).
+
+Let me think again. Let's list all text elements:
+
+1. "wray" (top center, blue) — all letters visible, no truncation.
+2. "9809" (upper right, green) — all digits visible.
+3. "秋高气爽" (middle, gray) — all 4 Chinese characters visible.
+4. "filled" (lower center, blue) — all 6 letters visible.
+5. Bottom left: "PHOTO" — but is it cut? Let's see. The image's bottom left corner: the text there is "PHOTO" but maybe the first part is missing. Wait, no, the standard watermark might be "PHOTO" as in "PHOTO" (5 letters), but in the image, it's possible that it's "PHOTO" and all letters are there. Wait, no, the user's image: the bottom left has "PHOTO" but perhaps it's "PHOTO" and that's the full text. Wait, no, maybe the text is "PHOTO" but the image is cropped, but the problem is about text in the image being truncated. Let's check the image again.
+
+Wait, the image has text elements. Let's check each:
+
+- "wray": 4 letters, all visible.
+- "9809": 4 numbers, all visible.
+- "秋高气爽": 4 characters, all visible.
+- "filled": 6 letters, all visible.
+- Bottom left: the text there—let's see, in the image, the bottom left has "PHOTO" but maybe it's "PHOTO" (5 letters) and all are visible. Wait, no, maybe the text is "PHOTO" but the first part is cut. Wait, the problem says "truncated or cropped text"—so if any text is not fully visible (i.e., part of the text is missing because the image is cropped), then YES.
+
+Wait, the bottom left corner: the text there is "PHOTO" but maybe it's "PHOTO" and the image is cropped so that the first letter is missing. No, the standard "PHOTO" watermark is 5 letters. Let's count: P-H-O-T-O. In the image, the bottom left shows "PHOTO" but perhaps it's cut off. Wait, no, the image as given: the user's image has "PHOTO" in the bottom left, but maybe the text is "PHOTO" and all letters are present. Wait, no, perhaps the text is "PHOTO" but the image is such that the text is not fully visible. Wait, the problem is to check if any text is truncated (i.e., part of the text is cut off, not fully shown in the image).
+
+Let's check each text:
+
+- "wray" — all letters visible.
+- "9809" — all digits visible.
+- "秋高气爽" — all characters visible.
+- "filled" — all letters visible.
+- Bottom left: "PHOTO" — but in the image, is it "PHOTO" or is part of it cut? Let's imagine the image. The bottom left corner has "PHOTO" but maybe the first part is missing. For example, if the original text was "PHOTOCOPY" but only "PHOTO" is visible, that's truncated. But in the image, it's likely "PHOTO" as the watermark, and all letters are visible. Wait, no, the user's image: the bottom left has "PHOTO" but maybe the text is cut. Wait, the problem is to check if any text is truncated. Let's see: the text "PHOTO" in the bottom left—does it have any part cut? If the image is cropped such that the text is not fully visible, then yes.
+
+Wait, the image provided in the problem: the bottom left corner has "PHOTO" but maybe it's "PHOTO" and all letters are visible. However, looking at the image, the text at the bottom left is "PHOTO" but perhaps the "P" is cut off. No, that's not likely. Alternatively, maybe the text "PHOTO" is fully visible. Let's check again.
+
+Wait, the question is: Check whether there is truncated or cropped text. So, if any text in the image is not fully visible (i.e., part of the text is missing because the image is cropped), then the answer is YES. If all text is fully visible, then NO.
+
+Looking at the image:
+
+- "wray" — all letters visible.
+- "9809" — all digits visible.
+- "秋高气爽" — all 4 characters visible.
+- "filled" — all 6 letters visible.
+- Bottom left: "PHOTO" — but is it cut? Let's see. The image's bottom left corner: the text there is "PHOTO" but maybe it's "PHOTO" and all letters are present. However, the problem is that the image might have text that's partially cut. For example, the bottom left text—if the image is cropped, the text might be cut. But in the given image, the text "PHOTO" is likely fully visible. Wait, no, the user's image shows "PHOTO" but maybe the first part is cut. Alternatively, maybe the text "PHOTO" is part of a longer text, but in the image, it's cut.
+
+Wait, perhaps the text at the bottom left is "PHOTO" but the image is cropped so that the text is not fully visible. For example, if the original text was "PHOTOCOPY" but only "PHOTO" is visible, that's truncated. But the problem is to check if there's any truncated text. Let's think: the image has text, and if any of the text is cut off (not all characters/letters are visible), then YES.
+
+In the image, the text "PHOTO" at the bottom left—let's count the letters. If the text is "PHOTO" (5 letters), and all 5 are visible, then no. But if part of it is missing, then yes. The problem is, in the given image, the bottom left text is "PHOTO" but maybe the "P" is cut. No, that's not possible. Alternatively, the text might be "PHOTO" and it's fully visible.
+
+Wait, another angle: the text "wray"—is it a full word? "Wray" is a name, so it's complete. "9809" is 4 digits, complete. "秋高气爽" is 4 characters, complete. "filled" is 6 letters, complete. The bottom left text: maybe it's "PHOTO" and
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_793.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_794.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_795.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_797.jpg
+error format:So, let's check the image for truncated or cropped text. First, look at each text element. The words like "colorway", "clan", "viewed" – wait, "viewed" might be cut off? Let's see. The text "viewed" – is it fully visible? Let's check each part.
+
+Looking at the image: "colorway" is there, "clan" is there, then the last one – "viewed" – but maybe the end is cut? Wait, the text "viewed" – let's see the letters. The image shows "viewed" but maybe the last letter is cut? Wait, no, let's check again. Wait, the problem is to see if any text is truncated (cut off). Let's check each text:
+
+- "土默特右旗" – seems complete.
+- "6580" – complete.
+- "吃味" – complete.
+- "指称" – complete.
+- "colorway" – let's see, is it cut? The image shows "colorway" as a whole? Wait, no, maybe "colorway" is written, but let's check the letters. The word "colorway" – c-o-l-o-r-w-a-y, that's 8 letters. In the image, does it look complete? Let's see. The text "colorway" is in the middle, seems to be fully there.
+
+Then "clan" – c-l-a-n, 4 letters, looks complete.
+
+Then "viewed" – v-i-e-w-e-d. Wait, in the image, the text at the bottom right: "viewed" – but let's check the letters. The image shows "viewed" but maybe the last part is cut? Wait, no, "viewed" is a 6-letter word. Let's see: the text in the image for that part – the letters are v-i-e-w-e-d. Wait, but maybe the "d" is cut off? Let's check. The image's lower part: the text "viewed" – the last letter might be truncated. Wait, the original word is "viewed", but in the image, does it end with "d" or is it cut? Let's see. The image shows "viewed" but maybe the "d" is not fully visible. So that's a case of truncated text.
+
+Wait, another one: "colorway" – is it "colorway" or is there more? No, "colorway" is a word. Wait, but let's check all. Are there any texts that are cut off? Let's check each:
+
+1. "土默特右旗" – Chinese characters, all visible.
+2. "6580" – numbers, visible.
+3. "吃味" – Chinese, visible.
+4. "指称" – Chinese, visible.
+5. "colorway" – seems complete (c-o-l-o-r-w-a-y).
+6. "clan" – c-l-a-n, complete.
+7. The last text: "viewed" – but in the image, the text there is "viewed" but maybe the "d" is cut? Let's check the image again. The user's image: the text at the bottom right is "viewed" but the last letter might be truncated. Wait, the image shows "viewed" but the "d" is partially cut? Let's see. If the text is "viewed" and the "d" is not fully visible, then it's truncated.
+
+Alternatively, maybe "viewed" is written as "viewea" (as in the image, maybe the letters are "v i e w e a" but that's not a word). Wait, the user's image description: "viewea" – wait, no. Let me check the original image. The user's image has text: "colorway", "clan", and then "viewed" but maybe it's "viewea" (as in the image, the text is "viewea" which is a truncation of "viewed" – but "viewed" is 6 letters, "viewea" is 6 letters but "d" is replaced by "a"? No, maybe the text is "viewed" but the "d" is cut off, so it's "viewe" (truncated). Let's check.
+
+In the image, the text at the bottom right: the letters are "v i e w e a" (as per the image, the user's description says "viewea" in the image). So "viewea" – but that's a 6-letter word, but the correct word might be "viewed", so the "d" is replaced by "a", which is a typo, but the question is about truncated (cut off), not misspelled. So if the text is cut off, like part of the letter is missing, then it's truncated.
+
+Wait, the question is: "Check whether there is truncated or cropped text." So if any text in the image has parts missing (like the end of a word is cut off), then output YES.
+
+Looking at the image:
+
+- The text "viewed" (if it's supposed to be that) – but in the image, it's "viewea" (as per the user's image description, the text there is "viewea"). Wait, the user's image shows "viewea" which is 6 letters. Let's count: v-i-e-w-e-a. So the last letter is "a", but maybe the original was "d", but that's a misspelling, not truncation. However, maybe the text is actually "viewed" but the "d" is cut off, so it's "viewe" (truncated). Let's check the image again.
+
+Alternatively, check all text elements:
+
+- "colorway" – is it fully visible? Let's see: the image has "colorway" written in blue. The word "colorway" has 8 letters. If all 8 are visible, then no. But maybe the "y" is cut off? Let's see. The image's "colorway" – the last letter "y" might be partially cut.
+
+Wait, another approach: look for text that is not fully displayed. For example, if a word is cut off at the edge of the image, that's truncated.
+
+Let's check each text:
+
+1. "土默特右旗" – top left, seems fully visible.
+2. "6580" – top middle, fully visible.
+3. "吃味" – top middle, fully visible.
+4. "指称" – top right, fully visible.
+5. "colorway" – middle, the word "colorway" – if the "y" is cut off at the edge, but in the image, it's written as "colorway" (c-o-l-o-r-w-a-y), so all letters are there.
+6. "clan" – bottom left, c-l-a-n, all visible.
+7. The bottom right text: "viewea" (as in the image, the text is "viewea"). Let's see: v-i-e-w-e-a. If the original word was "viewed", then the "d" is replaced by "a", but that's a typo. However, the question is about truncated (cut off), not misspelled. So if the text is cut off (e.g., the last letter is not visible), then it's truncated.
+
+Wait, but "viewea" – is that a complete word? No, but the problem is whether the text in the image is truncated (i.e., part of it is missing because it's cut off). So if the text in the image is "viewea" but the original was longer, but the image shows it as "viewea", which is a complete string, but maybe the actual text in the image is cut. Let's think: the image's text "viewea" – the last letter "a" is there, but maybe the word was supposed to be "viewed" and the "d" is missing, but that's a typo. However, the question is about the text in the image: is any text in the image truncated (i.e., not fully displayed)?
+
+Another example: the text "clan" – is that the full word? Yes. "colorway" – yes. Now, check if any text is cut off at the edge of the image. For example, if a word is partially outside the image, then it's truncated.
+
+Looking at the image, let's see the text "viewea" – is it cut off? The image's bottom right, the text "viewea" – the "a" is the last letter, so it's fully visible. Wait, but maybe "viewed" was the intended word, but in the image it's "viewea", which is a misspelling. But the question is about truncated (cut off), not misspelled. So if the text is cut off (e.g., "viewe" instead of "viewed"), then it's truncated.
+
+:20:23,  2.83s/it] 66%|██████▌   | 3297/4998 [11:19<1:33:16,  3.29s/it] 66%|██████▌   | 3298/4998 [13:56<4:11:41,  8.88s/it] 66%|██████▌   | 3299/4998 [14:25<4:39:17,  9.86s/it] 66%|██████▌   | 3300/4998 [16:36<8:23:44, 17.80s/it] 66%|██████▌   | 3301/4998 [16:42<7:55:55, 16.83s/it] 66%|██████▌   | 3301/4998 [16:54<7:55:55, 16.83s/it] 66%|██████▌   | 3302/4998 [17:35<9:45:42, 20.72s/it] 66%|██████▌   | 3303/4998 [17:42<8:55:52, 18.97s/it] 66%|██████▌   | 3303/4998 [17:54<8:55:52, 18.97s/it] 66%|██████▌   | 3304/4998 [17:56<8:33:14, 18.18s/it] 66%|██████▌   | 3305/4998 [18:18<8:51:00, 18.82s/it] 66%|██████▌   | 3306/4998 [20:02<17:16:08, 36.74s/it] 66%|██████▌   | 3307/4998 [20:36<17:00:55, 36.22s/it] 66%|██████▌   | 3308/4998 [21:17<17:31:37, 37.34s/it] 66%|██████▌   | 3309/4998 [21:52<17:16:58, 36.84s/it] 66%|██████▌   | 3310/4998 [22:08<14:30:55, 30.96s/it] 66%|██████▌   | 3311/4998 [22:17<11:37:46, 24.82s/it] 66%|██████▌   | 3311/4998 [22:30<11:37:46, 24.82s/it] 66%|██████▋   | 3312/4998 [22:30<10:02:51, 21.45s/it] 66%|██████▋   | 3313/4998 [22:37<8:07:19, 17.35s/it]  66%|██████▋   | 3313/4998 [22:50<8:07:19, 17.35s/it] 66%|██████▋   | 3315/4998 [23:09<7:50:56, 16.79s/it] 66%|██████▋   | 3316/4998 [25:06<19:13:45, 41.16s/it] 66%|██████▋   | 3317/4998 [25:20<15:55:17, 34.10s/it] 66%|██████▋   | 3318/4998 [25:35<13:36:15, 29.15s/it] 66%|██████▋   | 3319/4998 [26:50<19:31:26, 41.86s/it] 66%|██████▋   | 3320/4998 [28:10<24:37:17, 52.82s/it] 66%|██████▋   | 3321/4998 [28:38<21:09:49, 45.43s/it] 66%|██████▋   | 3322/4998 [28:47<16:12:26, 34.81s/it] 66%|██████▋   | 3322/4998 [29:00<16:12:26, 34.81s/it] 67%|██████▋   | 3324/4998 [29:13<11:37:20, 24.99s/it] 67%|██████▋   | 3325/4998 [29:24<9:56:05, 21.38s/it]  67%|██████▋   | 3326/4998 [30:23<14:32:59, 31.33s/it] 67%|██████▋   | 3327/4998 [30:32<11:41:59, 25.21s/it] 67%|██████▋   | 3327/4998 [30:45<11:41:59, 25.21s/it] 67%|██████▋   | 3329/4998 [31:01<9:30:45, 20.52s/it]  67%|██████▋   | 3330/4998 [31:11<8:22:37, 18.08s/it] 67%|██████▋   | 3331/4998 [31:31<8:32:43, 18.45s/it] 67%|██████▋   | 3332/4998 [31:50<8:38:26, 18.67s/it] 67%|██████▋   | 3333/4998 [32:15<9:25:10, 20.37s/it] 67%|██████▋   | 3334/4998 [32:42<10:18:04, 22.29s/it] 67%|██████▋   | 3335/4998 [33:18<12:08:43, 26.29s/it] 67%|██████▋   | 3336/4998 [33:52<13:09:50, 28.51s/it] 67%|██████▋   | 3337/4998 [34:10<11:43:04, 25.40s/it] 67%|██████▋   | 3338/4998 [34:30<10:55:15, 23.68s/it] 67%|██████▋   | 3339/4998 [34:39<8:59:25, 19.51s/it]  67%|██████▋   | 3339/4998 [34:50<8:59:25, 19.51s/it] 67%|██████▋   | 3340/4998 [36:07<18:17:16, 39.71s/it] 67%|██████▋   | 3341/4998 [36:31<16:12:45, 35.22s/it] 67%|██████▋   | 3342/4998 [37:01<15:25:37, 33.54s/it] 67%|██████▋   | 3343/4998 [38:55<26:29:04, 57.61s/it] 67%|██████▋   | 3344/4998 [39:12<20:57:37, 45.62s/it] 67%|██████▋   | 3345/4998 [39:20<15:42:52, 34.22s/it] 67%|██████▋   | 3345/4998 [39:35<15:42:52, 34.22s/it] 67%|██████▋   | 3346/4998 [39:39<13:35:24, 29.62s/it] 67%|██████▋   | 3347/4998 [39:49<10:52:43, 23.72s/it] 67%|██████▋   | 3347/4998 [40:00<10:52:43, 23.72s/it] 67%|██████▋   | 3348/4998 [41:38<22:39:04, 49.42s/it] 67%|██████▋   | 3349/4998 [42:17<21:12:03, 46.28s/it] 67%|██████�Wait, let's check the image again. The user's image: the text "viewed" – but in the image, the last part is "viewea" (as per the image, the text is written as "viewea"). So "viewea" – the "a" is there, but the correct word is "viewed", so the "d" is missing. But is that a truncation (cut off) or a typo? The question is about truncated or cropped, which means part of the text is not visible because it's cut off from the
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_800.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_801.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_802.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_803.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_804.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_807.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_808.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_809.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_810.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_811.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_812.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_814.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_815.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_816.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_817.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_818.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_820.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_824.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_825.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_827.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_829.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_831.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_832.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_833.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_834.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_835.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_838.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_839.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_843.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_844.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_847.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_849.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_852.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_853.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_854.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_855.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_858.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_861.jpg
+error format:So, let's check each text element in the image for truncation or cropping.
+
+1. "evolve" – looks complete, no truncation.
+2. "royal purple" – seems full, no cut-off.
+3. "有情" – Chinese characters, both are there, no issue.
+4. "utilized" – the first letter is "u" but wait, the text is "utilized" but the first part... Wait, the image shows "utilized" but let's check the letters. The word is "utilized" – the first letter is 'u', but in the image, is it cut? Let me look again. The text "utilized" – the 'u' is there, but wait, the first character might be missing? Wait, no. Wait, the word is "utilized" – let's count the letters. U-T-I-L-I-Z-E-D. In the image, the text is "utilized" but the first part: the 'u' is present, but is there a part missing? Wait, no, maybe the 'u' is the start, so it's complete? Wait, no, wait. Wait, the image shows "utilized" but the first letter is 'u', which is correct. Wait, no, maybe the 'u' is the start, so it's full. Wait, no, let's check other words.
+
+5. "umc" – that's three letters, looks complete.
+
+6. "silicon" – S-I-L-I-C-O-N. Let's check: the image shows "silicon" – all letters present? S-i-l-i-c-o-n. Yes, seems complete.
+
+7. "占满" – Chinese characters, both are there.
+
+Wait, but let's check "utilized" again. The word is "utilized" – in the image, the text starts with 'u' but is there a missing part? Wait, no, "utilized" is the full word. Wait, no, maybe the 'u' is the start, so it's correct. Wait, but let's check the position. Wait, the problem is to check if any text is truncated (cut off, missing part). Let's look at each word:
+
+- "evolve": e-v-o-l-v-e. All letters visible. Good.
+- "royal purple": r-o-y-a-l space p-u-r-p-l-e. All letters visible. Good.
+- "有情": two Chinese characters, both visible. Good.
+- "utilized": u-t-i-l-i-z-e-d. Let's check the image: the text "utilized" – the first letter 'u' is there, then 't', etc. Wait, but in the image, is the 'u' the start? Let's see. The word "utilized" – the first letter is 'u', so it's the full word. No truncation.
+- "umc": u-m-c. All letters visible. Good.
+- "silicon": s-i-l-i-c-o-n. All letters visible. Good.
+- "占满": two Chinese characters, both visible. Good.
+
+Wait, but wait. Let's check again. Maybe "utilized" – is there a missing part? The word "utilized" is 9 letters. Let's count the image: the text "utilized" – the letters are u, t, i, l, i, z, e, d. Wait, that's 8 letters? No, "utilized" is U-T-I-L-I-Z-E-D (8 letters). Yes, that's correct. So all letters are present.
+
+Wait, but maybe "umc" is part of a longer word? But the problem is if the text in the image is truncated, meaning the text shown is cut off. For example, if a word is "umc" but it's supposed to be "sumc" or something, but the image only shows "umc", then it's truncated. But the question is whether the text in the image is truncated (i.e., the text as presented in the image is missing part of the word). So if the image shows "umc" as the full text, but maybe it's a part of a longer word, but the problem is about the text in the image being cropped. So if the text in the image is cut off (like only part of the word is visible), then it's truncated.
+
+Let's check each text:
+
+- "evolve" – all letters visible, no cut.
+- "royal purple" – all letters visible.
+- "有情" – both characters visible.
+- "utilized" – let's check: the letters are u, t, i, l, i, z, e, d. All 8 letters visible. So no truncation.
+- "umc" – 3 letters, all visible. But is it a complete word? The question is not about if it's a valid word, but if the text in the image is truncated (i.e., the text as shown is cut off, so part of the word is missing). For example, if a word is "example" but the image shows "exampl", that's truncated. So for "umc", if it's supposed to be part of a longer word but the image cuts it off, but the problem is to check if the text in the image is truncated (i.e., the visible text is a part of a longer word that's cut off). So we need to see if any of the text elements in the image have missing parts.
+
+Looking at the image:
+
+- "evolve" is at the top, all letters visible.
+- "royal purple" is in the middle, all letters visible.
+- "有情" – two Chinese characters, both visible.
+- "utilized" – the word starts with 'u', and the rest of the letters are there. Wait, but in the image, is the 'u' the start? Let's see: the text "utilized" is written, and all letters are present. So no truncation.
+- "umc" – three letters, all visible. But maybe it's part of a longer word, but the image shows only "umc", so is that truncated? For example, if the original word was "sumc" but the image shows "umc", then it's truncated. But we don't know the original, but the problem is to check if the text in the image is truncated (i.e., the text as presented is cut off, so part of the word is missing). So if the text in the image is "umc" but it's a part of a longer word (like "sumc" or "numc"), then it's truncated. But how do we know? The problem is to check if any text in the image is truncated or cropped (i.e., the text shown is not the full word, part is missing).
+
+Wait, let's check the position of each text:
+
+- "evolve" – the 'e' at the start and 'e' at the end are visible. So full.
+- "royal purple" – all letters visible.
+- "有情" – both characters are there.
+- "utilized" – the 'u' is the first letter, and 'd' is the last. So full.
+- "umc" – the 'u' is the first, 'c' is the last. So 3 letters. But maybe the original word is longer, but the image cuts it off. For example, if the word was "sumc" but the image shows "umc", then it's truncated. But we can't know for sure, but the problem is to check if the text in the image is truncated (i.e., the text as shown is a part of a word that's cut off). So if any text in the image is missing part of the word (so the start or end is cut), then it's truncated.
+
+Looking at "umc" – is there a part missing? The image shows "umc" as the text. If the word is supposed to be longer, then yes. But how do we know? Let's check the other texts.
+
+Wait, "silicon" – the 's' is the first letter, 'n' is the last. So full.
+
+"占满" – both characters are there.
+
+Now, let's check "utilized" again. The word "utilized" is 8 letters. The image shows "utilized" – the 'u' is there, then 't', 'i', 'l', 'i', 'z', 'e', 'd'. All 8 letters. So no truncation.
+
+"umc" – 3 letters. Let's see: the 'u' is present, then 'm', then 'c'. So the text is "umc" as shown. If that's the full text, then it's not truncated. But if the original word was longer, but the image cuts it off, then it's truncated. However, the problem is about the text in the image: is the text as shown in the image truncated (i.e., part of the word is missing because of cropping). So if the text in the image is "umc" but the actual word is longer (e.g., "sumc" where 's' is cut off), then it's truncated. But how can we tell?
+
+��   | 3350/4998 [42:27<16:11:07, 35.36s/it] 67%|██████▋   | 3350/4998 [42:40<16:11:07, 35.36s/it] 67%|██████▋   | 3351/4998 [43:17<18:08:56, 39.67s/it] 67%|██████▋   | 3352/4998 [44:04<19:09:52, 41.92s/it] 67%|██████▋   | 3353/4998 [44:45<19:05:30, 41.78s/it] 67%|██████▋   | 3354/4998 [45:11<16:52:44, 36.96s/it] 67%|██████▋   | 3355/4998 [46:56<26:07:38, 57.25s/it] 67%|██████▋   | 3356/4998 [47:14<20:50:48, 45.71s/it] 67%|██████▋   | 3357/4998 [47:31<16:52:30, 37.02s/it] 67%|██████▋   | 3358/4998 [47:44<13:31:19, 29.68s/it] 67%|██████▋   | 3359/4998 [48:05<12:18:03, 27.02s/it] 67%|██████▋   | 3360/4998 [49:32<20:35:16, 45.25s/it] 67%|██████▋   | 3361/4998 [49:44<15:56:50, 35.07s/it] 67%|██████▋   | 3362/4998 [50:03<13:51:23, 30.49s/it] 67%|██████▋   | 3363/4998 [52:34<30:09:26, 66.40s/it] 67%|██████▋   | 3364/4998 [52:48<23:06:35, 50.92s/it] 67%|██████▋   | 3365/4998 [53:48<24:19:06, 53.61s/it] 67%|██████▋   | 3366/4998 [54:02<18:50:25, 41.56s/it] 67%|██████▋   | 3367/4998 [54:18<15:26:35, 34.09s/it] 67%|██████▋   | 3368/4998 [54:27<11:56:02, 26.36s/it] 67%|██████▋   | 3368/4998 [54:40<11:56:02, 26.36s/it] 67%|██████▋   | 3370/4998 [54:47<8:33:49, 18.94s/it]  67%|██████▋   | 3371/4998 [55:26<10:46:06, 23.83s/it] 67%|██████▋   | 3372/4998 [56:20<14:19:28, 31.71s/it] 67%|██████▋   | 3373/4998 [56:32<11:57:10, 26.48s/it] 68%|██████▊   | 3374/4998 [58:33<23:48:50, 52.79s/it] 68%|██████▊   | 3375/4998 [58:44<18:24:53, 40.85s/it] 68%|██████▊   | 3376/4998 [58:52<14:04:24, 31.24s/it] 68%|██████▊   | 3376/4998 [59:05<14:04:24, 31.24s/it] 68%|██████▊   | 3378/4998 [59:07<9:17:28, 20.65s/it]  68%|██████▊   | 3379/4998 [1:01:13<20:48:47, 46.28s/it] 68%|██████▊   | 3380/4998 [1:02:39<25:28:09, 56.67s/it] 68%|██████▊   | 3381/4998 [1:03:33<25:07:02, 55.92s/it] 68%|██████▊   | 3382/4998 [1:04:48<27:29:45, 61.25s/it] 68%|██████▊   | 3383/4998 [1:05:03<21:30:53, 47.96s/it] 68%|██████▊   | 3384/4998 [1:05:22<17:48:24, 39.72s/it] 68%|██████▊   | 3385/4998 [1:05:33<13:58:44, 31.20s/it] 68%|██████▊   | 3386/4998 [1:05:40<10:52:31, 24.29s/it] 68%|██████▊   | 3386/4998 [1:05:55<10:52:31, 24.29s/it] 68%|██████▊   | 3387/4998 [1:08:04<26:37:24, 59.49s/it] 68%|██████▊   | 3388/4998 [1:08:20<20:48:29, 46.53s/it] 68%|██████▊   | 3389/4998 [1:08:36<16:48:14, 37.60s/it] 68%|██████▊   | 3390/4998 [1:09:07<15:54:55, 35.63s/it] 68%|██████▊   | 3391/4998 [1:10:07<19:12:30, 43.03s/it] 68%|██████▊   | 3392/4998 [1:10:17<14:41:00, 32.91s/it] 68%|██████▊   | 3392/4998 [1:10:30<14:41:00, 32.91s/it] 68%|██████▊   | 3393/4998 [1:10:40<13:19:51, 29.90s/it] 68%|██████▊   | 3394/4998 [1:10:49<10:34:02, 23.72s/it] 68%|██████▊   | 3394/4998 [1:11:00<10:34:02, 23.72s/it] 68%|██████▊   | 3395/4998 [1:11:02<9:07:02, 20.48s/it]  68%|██████▊   | 3396/4998 [1:11:17<8:22:27, 18.82s/it] 68%|██████▊   | 3397/4998 [1:11:31<7:47:36, 17.52s/it] 68%|██████▊   | 3398/4998 [1:11:53<8:22:57, 18.86s/it] 68%|██████▊   | 3399/4998 [1:12:02<6:58:33, 15.71s/it] 68%|██████▊   | 3399/4998 [1:12:15<6:58:33, 15.71s/it] 68%|██████▊   | 3401/4998 [1:13:52<15:05:27, 34.02s/it] 68%|██████▊   | 3402/4998 [1:14:22<14:35:14, 32.90s/it] 68%|██████▊   | 3403/4998 [1:14:53<14:20:05, 32.35s/it] 68%|██████▊   | 3404/4998 [1:15:51<17:26:34, 39.39s/it] 68%|██████▊   | 3405/4998 [1:16:15<15:35:52, 35.25s/it] 68%|██████▊   | 3406/4998 [1:16:22<11:58:22, 27.07s/it] 68%|██████▊   | 3406/4998 [1:16:35<11:58:22, 27.07s/it] 68%|██████▊   | 3407/4998 [1:16:58<13:02:29, 29.51s/it] 68%|██████▊   | 3408/4998 [1:17:16<11:37:21, 26.32s/it] 68%|██████▊   | 3409/4998 [1:17:36<10:44:36, 24.34s/it] 68%|██████▊   | 3410/4998 [1:17:43<8:31:14, 19.32s/it]  68%|██████▊   | 3410/4998 [1:17:55<8:31:14, 19.32s/it] 68%|██████▊   | 3411/4998 [1:18:52<14:59:02, 33.99s/it] 68%|██████▊   | 3412/4998 [1:19:10<12:51:45, 29.20s/it] 68%|██████▊   | 3413/4998 [1:19:59<15:31:47, 35.27s/it] 68%|██████▊   | 3414/4998 [1:20:09<12:10:18, 27.66s/it] 68%|██████▊   | 3415/4998 [1:20:25<10:39:15, 24.23s/it] 68%|██████▊   | 3416/4998 [1:20:50<10:41:22, 24.33s/it] 68%|██████▊   | 3417/4998 [1:22:03<17:04:30, 38.88s/it] 68%|██████▊   | 3418/4998 [1:22:10<12:52:30, 29.34s/it] 68%|██████▊   | 3419/4998 [1:22:24<10:56:31, 24.95s/it] 68%|██████▊   | 3420/4998 [1:22:36<9:10:55, 20.95s/it]  68%|██████▊   | 3421/4998 [1:23:06<10:20:09, 23.60s/it] 68%|██████▊   | 3422/4998 [1:23:29<10:14:05, 23.38s/it] 68%|██████▊   | 3423/4998 [1:23:51<10:03:17, 22.98s/it] 69%|██████▊   | 3424/4998 [1:26:08<25:04:00, 57.33s/it] 69%|██████▊   | 3425/4998 [1:27:01<24:28:38, 56.02s/it] 69%|██████▊   | 3426/4998 [1:27:10<18:17:06, 41.87s/it] 69%|██████▊   | 3427/4998 [1:27:19<13:54:26, 31.87s/it] 69%|██████▊   | 3428/4998 [1:28:30<19:07:45, 43.86s/it] 69%|██████▊   | 3429/4998 [1:29:26<20:41:57, 47.49s/it] 69%|██████▊   | 3430/4998 [1:29:58<18:37:54, 42.78s/it] 69%|██████▊   | 3431/4998 [1:30:11<14:42:42, 33.80s/it] 69%|██████▊   | 3432/4998 [1:31:57<24:08:31, 55.50s/it] 69%|██████▊   | 3433/4998 [1:32:09<18:27:56, 42.48s/it] 69%|██████▊   | 3434/4998 [1:32:47<17:48:32, 40.99s/it] 69%|██████▊   | 3435/4998 [1:33:26<17:32:29, 40.40s/it] 69%|██████▊   | 3436/4998 [1:35:02<24:50:04, 57.24s/it] 69%|██████▉   | 3437/4998 [1:35:24<20:14:34, 46.68s/it] 69%|██████▉   | 3438/4998 [1:35:49<17:24:14, 40.16s/it] 69%|██████▉   | 3439/4998 [1:37:29<25:04:43, 57.91s/it] 69%|██████▉   | 3440/4998 [1:37:39<18:49:57, 43.52s/it] 69%|██████▉   | 3441/4998 [1:38:09<17:07:35, 39.60s/it] 69%|██████▉   | 3442/4998 [1:38:32<14:58:05, 34.63s/it] 69%|██████▉   | 3443/4998 [1:39:21<16:44:39, 38.77s/it] 69%|██████▉   | 3444/4998 [1:39:29<12:52:23, 29.82s/it] 69%|██████▉   | 3445/4998 [1:39:41<10:33:43, 24.48s/it] 69%|██████▉   | 3446/4998 [1:40:04<10:14:25, 23.75s/it] 69%|██████▉   | 3447/4998 [1:40:35<11:12:58, 26.03s/it] 69%|██████▉   | 3448/4998 [1:41:10<12:19:11, 28.61s/it] 69%|██████▉   | 3449/4998 [1:41:58<14:49:38, 34.46s/it] 69%|██████▉   | 3450/4998 [1:42:37<15:29:30, 36.03s/it] 69%|██████▉   | 3451/4998 [1:42:53<12:54:05, 30.02s/it] 69%|██████▉   | 3452/4998 [1:43:04<10:24:21, 24.23s/it] 69%|██████▉   | 3453/4998 [1:43:14<8:33:24, 19.94s/it]  69%|██████▉   | 3454/4998 [1:43:26<7:28:47, 17.44s/it] 69%|██████▉   | 3455/4998 [1:44:32<13:46:49, 32.15s/it] 69%|██████▉   | 3456/4998 [1:44:40<10:35:57, 24.75s/it] 69%|██████▉   | 3457/4998 [1:44:55<9:26:50, 22.07s/it]  69%|██████▉   | 3458/4998 [1:46:08<15:59:27, 37.38s/it] 69%|██████▉   | 3459/4998 [1:47:54<24:46:23, 57.95s/it] 69%|██████▉   | 3460/4998 [1:48:Wait, looking at the image, the text "umc" is written, and the 'u' is the first character. If there's a part before 'u' that's cut off, then it's truncated. Let's check the image: the text "umc" is placed on the right side of the image. The
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_865.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_868.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_872.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_874.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_875.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_877.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_878.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_880.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_881.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_882.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_883.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_884.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_885.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_887.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_889.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_890.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_891.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_894.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_895.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_896.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_899.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_900.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_901.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_902.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_903.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_905.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_907.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_908.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_909.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_910.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_916.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_917.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_918.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_920.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_923.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_924.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_925.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_927.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_928.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_929.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_932.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_933.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_935.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_936.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_938.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_940.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_942.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_943.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_944.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_947.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_948.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_949.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_950.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_956.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_959.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_960.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_961.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_962.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_963.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_964.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_966.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_967.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_969.jpg
+error format:So, let's look at the image. The text elements: "grammy" is there, "-ATTLEY'"—the last part might be cut off? Wait, the word "raptorina" at the bottom right, does it end with a character that's cut? Let's check each text.
+
+First, "grammy" is full. Then "-ATTLEY'"—the apostrophe is there, but maybe the word is "ATTLEY" with a quote, but is it truncated? Then "podlet" (the green text "4390" is over it, but "podlet" seems complete? Wait, no: the green number 4390 is on top, but the text "podlet"—is that a full word? Let's see. Then "rocio" is red, that's a full word. Then "raptorina"—the last part, maybe "raptorina" is cut off? Like, the word might be "raptorina" but the end is missing? Let's check the image again.
+
+Looking at the bottom right, the text "raptorina"—the last letter, maybe it's cut. The "a" at the end, but the image shows "raptorin" with an "a" but maybe the next character is missing. Wait, the text "raptorina"—is it "raptorina" or "raptorin" (truncated)? Let's see. The letters: r a p t o r i n a. In the image, the last part—does it end with "a" or is it cut? The image shows "raptorina" but maybe the "a" is part of it, but let's check if any text is truncated.
+
+Another one: "-ATTLEY'"—the apostrophe is there, but the word might be "ATTLEY" and the quote is a closing quote, but is the text truncated? Maybe the original word is longer, but the image shows "-ATTLEY'" which seems like a full part. Wait, but let's check all text.
+
+The green text: "4390" is a number, not truncated. "podlet"—is that a full word? Maybe "podlet" is the word, but is it cut? The letters p o d l e t—yes, that's 6 letters, seems complete. Then "rocio" is 5 letters, complete. "grammy" is 6 letters, complete. The "-ATTLEY'"—the word is "ATTLEY" with a dash and quote. The quote might be a closing quote, but is the text truncated? Wait, maybe the word after "ATTLEY" is cut. The text is "-ATTLEY'"—the apostrophe is there, but maybe the word is "ATTLEY's" and the 's is cut? Wait, the image shows "-ATTLEY'"—the last character is a single quote. So maybe it's "ATTLEY" with a quote, but is that truncated? Or is the text cut off?
+
+Wait, the problem is to check if there's any truncated or cropped text. Truncated means the text is cut off, so part of the word is missing. Let's check each text element:
+
+1. "grammy" — appears full, no truncation.
+2. "-ATTLEY'" — the word "ATTLEY" is there, but the quote might be a closing quote, but is the text cut? The end is a single quote, so maybe the word is "ATTLEY's" but the 's is missing? Wait, in the image, the text is "-ATTLEY'" — the last character is a single quote, so maybe it's "ATTLEY" with a quote, but that's not truncated. Or maybe the text is cut off before the quote? No, the quote is there.
+3. "podlet" — seems full.
+4. "4390" — full number.
+5. "rocio" — full.
+6. "raptorina" — let's see. The text at the bottom right: "raptorina"—is the last letter missing? Let's count: r a p t o r i n a. The image shows "raptorina" but maybe the "a" is the end, but is it cut? Wait, looking at the image, the word "raptorina" — the last part, the "a" is there, but maybe the text is cut off. Wait, no, "raptorina" is a word (maybe a name), but is it truncated? Let's check the image again.
+
+Wait, the text "raptorina" — in the image, the letters are r a p t o r i n a. But maybe the next character is cut. Wait, no, the image shows the word as "raptorina" but let's check the end. The image's text: the "a" is present, but maybe the word is longer. For example, "raptorina" could be "raptorina" but if the image cuts off, but in the image, it's shown as "raptorina" (the last letter is a). Wait, no, maybe the text is "raptorina" but the "a" is cut. Wait, no, let's look at the image.
+
+Wait, another angle: the text "-ATTLEY'" — the quote is a single quote, but maybe it's supposed to be "ATTLEY's" and the 's is missing, so the text is truncated. Because if it's "ATTLEY's", then the 's is cut off, so the text is "-ATTLEY'" which is missing the 's. So that would be truncated.
+
+Also, "raptorina" — maybe the word is "raptorin" (with the 'a' cut off), but no, the image shows "raptorina" (the 'a' is there). Wait, let's check the image again.
+
+Wait, the image: the text in the bottom right is "raptorina" — but let's see the letters. The first part: r a p t o r i n a. The image shows "raptorina" but maybe the last character is cut. Wait, no, the image shows the 'a' at the end. Hmm.
+
+Wait, let's check the text "-ATTLEY'": the single quote is there, but in English, it's common to have "ATTLEY's" where the 's is after the quote. So if the text is "-ATTLEY'", it's missing the 's, so that's a truncation. Because the correct form would be "ATTLEY's", so the 's is cut off, hence the text is truncated.
+
+Also, "raptorina" — maybe the word is "raptorina" but the image shows only part of it. Wait, no. Let's check all text elements.
+
+Another one: "podlet" — is that a full word? Maybe "podlet" is the word, but maybe it's "podlet" and it's complete. The green number 4390 is over it, but the text "podlet" is there.
+
+Wait, the key is: is any text cut off, meaning part of the word is missing. Let's check each:
+
+- "grammy" — all letters visible, no truncation.
+- "-ATTLEY'" — the word is "ATTLEY" but the quote is a single quote. If the original was "ATTLEY's", then the 's is missing, so it's truncated. So this text is truncated.
+- "podlet" — all letters visible (p o d l e t), so no truncation.
+- "4390" — all digits visible, no truncation.
+- "rocio" — all letters visible, no truncation.
+- "raptorina" — let's check. The text at the bottom right: "raptorina". The letters r a p t o r i n a. Is the 'a' visible? Yes. But maybe the word is longer, but in the image, it's cut off. Wait, no. Let's see: the text "raptorina" — the image shows the 'a' at the end, but maybe the text is "raptorin" and the 'a' is cut. No, the image shows "raptorina" (the 'a' is there). Wait, no, in the image, the text "raptorina" — the last part is "a" but maybe it's cut. Let's look again.
+
+Wait, the image: the text "raptorina" — the 'a' is there, but the next character (if any) is not shown. But the question is whether the text is truncated, i.e., part of the word is missing. So if a word is cut off, that's truncated.
+
+Another example: "raptorina" — if the word is supposed to be "raptorina" but the image shows "raptorin" (with the 'a' cut), then it's truncated. But in the image, the 'a' is visible. Let's check the image again.
+
+Wait, the image: the text "raptorina" is written in a light color, and the last part is "a" — but is it complete? Let's count the letters. The word "raptorina" has 9 letters. Let's see:
+
+r a p t o r i n a → 9 letters.
+
+In the image, do we see all 9? Let's check. The text "raptorina" — the 'a' is the 9th letter, and it's visible. So maybe not truncated.
+
+35<22:28:17, 52.60s/it] 69%|██████▉   | 3461/4998 [1:48:45<17:05:44, 40.04s/it] 69%|██████▉   | 3462/4998 [1:49:45<19:34:24, 45.88s/it] 69%|██████▉   | 3463/4998 [1:51:27<26:48:49, 62.89s/it] 69%|██████▉   | 3464/4998 [1:53:00<30:38:49, 71.92s/it] 69%|██████▉   | 3465/4998 [1:54:23<31:57:45, 75.06s/it] 69%|██████▉   | 3466/4998 [1:55:21<29:51:16, 70.15s/it] 69%|██████▉   | 3467/4998 [1:55:32<22:10:40, 52.15s/it] 69%|██████▉   | 3468/4998 [1:55:46<17:22:53, 40.90s/it] 69%|██████▉   | 3469/4998 [1:58:19<31:37:59, 74.48s/it] 69%|██████▉   | 3470/4998 [1:58:59<27:16:00, 64.24s/it] 69%|██████▉   | 3471/4998 [2:00:06<27:36:14, 65.08s/it] 69%|██████▉   | 3472/4998 [2:00:20<21:04:15, 49.71s/it] 69%|██████▉   | 3473/4998 [2:00:27<15:35:01, 36.79s/it] 70%|██████▉   | 3474/4998 [2:00:53<14:14:42, 33.65s/it] 70%|██████▉   | 3475/4998 [2:01:08<11:47:26, 27.87s/it] 70%|██████▉   | 3476/4998 [2:01:15<9:11:19, 21.73s/it]  70%|██████▉   | 3477/4998 [2:02:14<13:55:19, 32.95s/it] 70%|██████▉   | 3478/4998 [2:02:27<11:21:57, 26.92s/it] 70%|██████▉   | 3479/4998 [2:02:40<9:35:21, 22.73s/it]  70%|██████▉   | 3480/4998 [2:03:28<12:45:42, 30.27s/it] 70%|██████▉   | 3481/4998 [2:04:37<17:43:05, 42.05s/it] 70%|██████▉   | 3482/4998 [2:05:20<17:44:17, 42.12s/it] 70%|██████▉   | 3483/4998 [2:05:33<14:05:59, 33.50s/it] 70%|██████▉   | 3484/4998 [2:05:43<11:08:05, 26.48s/it] 70%|██████▉   | 3485/4998 [2:05:55<9:19:53, 22.20s/it]  70%|██████▉   | 3486/4998 [2:06:28<10:38:15, 25.33s/it] 70%|██████▉   | 3487/4998 [2:07:12<13:03:01, 31.09s/it] 70%|██████▉   | 3488/4998 [2:07:25<10:43:33, 25.57s/it] 70%|██████▉   | 3489/But the "-ATTLEY'"
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_971.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_972.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_974.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_975.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_976.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_977.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_978.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_980.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_981.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_983.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_984.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_989.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_990.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_991.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_992.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_993.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_994.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_995.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_998.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1000.jpg
+error format:So, let's check each text element in the image. First, "r.anges" – the first part is "r." but maybe it's supposed to be "ranges" but the "r" is at the start, so "r.anges" looks like it's cut off? Wait, no, maybe the "r" is part of a word. Wait, "r.anges" – if it's "ranges", then the first letter "r" is there, but the dot? Maybe it's a typo, but the question is about truncated or cropped. Let's check each text:
+
+1. "r.anges" – the first character is "r" followed by a dot, then "anges". If the original word was "ranges", then the "r" is there, but the dot is extra. But maybe it's cropped? Wait, no, the "r" is the first letter, so maybe it's "ranges" but the "r" is part of the word. Wait, no, the word "ranges" starts with R, so "r.anges" – the dot might be a mistake, but the text is "r.anges", which is not a standard word. But is it truncated? Let's see the other texts.
+
+2. "mathur" – that's a full word, no truncation.
+
+3. "carpathians" – the image shows "carpathians" but the last part: "carpathians" – let's count. The text in the image is "carpathians" but the last letter? Wait, the image has "carpathians" but maybe the last part is cut? Let's check. The text "carpathians" – the standard spelling is "Carpathians" (a plural noun for the mountain range). The image shows "carpathians" but the last part: looking at the image, the text "carpathians" – the last letter is "s", but is it complete? Let's see: "carpathians" – yes, that's the full word? Wait, no, the Carpathians are the mountains, so the word is "Carpathians". The image shows "carpathians" – but in the image, the text is "carpathians" (lowercase), but is it truncated? Let's check the letters. The image's "carpathians" – let's see the letters: c a r p a t h i a n s. Yes, that's 12 letters. So "carpathians" is complete.
+
+4. "PEDIcLE" – the image shows "PEDIcLE" – the "c" is lowercase, but the word is "pedicle". So "PEDIcLE" – is that truncated? Let's see: "pedicle" is 7 letters. The image shows P E D I c L E – that's 7 letters. So "PEDIcLE" is the full word, just with a capitalization mix. So not truncated.
+
+5. "90GB" – that's complete, 4 characters.
+
+6. "人心涣散" – Chinese characters, 4 characters, which is the full phrase. So no truncation.
+
+Wait, let's go back to "r.anges". The text is "r.anges". If the intended word was "ranges", then "r.anges" would be "r" + "." + "anges", which is not "ranges". But maybe it's a typo. But the question is whether the text is truncated or cropped. Truncated means part of the text is missing. So "r.anges" – the first part: if the original was "ranges", then the "r" is there, but the dot is extra. But maybe the "r" is supposed to be part of a longer word, like "stranges" but cut off? Wait, "r.anges" – the "r" is at the start, so maybe it's "r.anges" as in "r" followed by a dot, then "anges". But that's not a standard word. However, in terms of cropping: if the text was cut off, like the first part is missing. Let's check the position. The text "r.anges" is written in blue, slanted. The "r" is at the left, so maybe the "r" is the start, but is there a part before it? If the original word was "ranges", then "r.anges" would have a dot instead of the "a", which is a mistake, but not a crop. Wait, no. Let's think: if the text was "ranges" but the "a" is replaced by a dot, that's a typo, not a crop. But maybe the text is "r.anges" because the first part (like "a") is missing? No, "ranges" starts with R, then A. So "r.anges" would be R, dot, A, N, G, E, S. So the "a" is there after the dot? Wait, no: "r.anges" is r . a n g e s. So the "a" is after the dot. So the word is "r.anges", which is not a standard word, but is it truncated? Let's see: if the original text was "ranges", then the correct spelling is R-A-N-G-E-S. The image shows R . A-N-G-E-S. So the "A" is present, but there's a dot before it. So that's a typo, not a truncation. But maybe the text was "r" (from a longer word) and then "anges" – like "stranges" but the "s" and "t" are cut off? Wait, "stranges" would be S-T-R-A-N-G-E-S. So if the image shows "r.anges", then the "s" and "t" are missing, so the text is truncated. Let's check the image: the "r.anges" is written, so the first part (before "r") is missing. So the "r" is the start of the text, but the actual text is cut off before "r", so "r.anges" is a truncated version of a longer word. For example, if the original was "stranges", then the "st" is missing, so it's truncated.
+
+Another one: "carpathians" – let's check the spelling. The Carpathian Mountains are "Carpathians", so the word is "Carpathians". The image shows "carpathians" (lowercase), but the last part: is it "carpathians" or "carpathian"? Wait, "carpathians" ends with "s", which is correct (the plural). So that's complete.
+
+"r.anges" – the "r" is the first letter, but maybe it's part of a word like "ranges" but the "a" is missing? No, "r.anges" has "a" after the dot. Wait, maybe it's "r.anges" as in "r" (from a previous word) but the rest is "anges", so the text is "r.anges" where the "r" is the end of a previous word, and "anges" is the start of the next, but the dot is a separator. But in terms of truncation: if the text is cut off, then part of the word is missing. Let's look at the image again. The text "r.anges" – the "r" is at the left, and the rest is "anges". If the full word was "ranges", then the "r" is the first letter, so "r.anges" would be "r" + "." + "anges", which is not "ranges" (which is "r" + "a" + "n" + "g" + "e" + "s"). So the "a" is replaced by a dot. That's a typo, not a crop. But maybe the image has the text "r.anges" because the "a" is missing (truncated), so the "r" is followed by a dot instead of "a". So the "a" is missing, which is a truncation.
+
+Wait, the question is: check whether there is truncated or cropped text. So any text that is cut off (part of the word is missing) counts as YES.
+
+Let's check each text:
+
+- "r.anges": the correct spelling for a word like "ranges" would have "a" after "r", but here it's a dot. So maybe the "a" is missing (truncated), so the text is "r.anges" instead of "ranges". So the "a" is missing, which is a truncation.
+
+- "mathur": full, no issue.
+
+- "carpathians": full, as "Carpathians" is the plural, so "carpathians" is complete.
+
+- "PEDIcLE": "pedicle" is 7 letters, the image shows P E D I c L E (7 letters), so complete.
+
+- "90GB": complete.
+
+- "人心涣散": 4 Chinese characters, which is the full phrase (the phrase is "人心涣散", 4 characters, correct).
+
+4998 [2:07:53<10:58:59, 26.20s/it] 70%|██████▉   | 3490/4998 [2:08:53<15:16:40, 36.47s/it] 70%|██████▉   | 3491/4998 [2:09:37<16:10:12, 38.63s/it] 70%|██████▉   | 3492/4998 [2:09:49<12:48:31, 30.62s/it] 70%|██████▉   | 3493/4998 [2:10:11<11:44:05, 28.07s/it] 70%|██████▉   | 3494/4998 [2:10:21<9:28:36, 22.68s/it]  70%|██████▉   | 3495/4998 [2:10:36<8:28:45, 20.31s/it] 70%|██████▉   | 3496/4998 [2:10:55<8:17:11, 19.86s/it] 70%|██████▉   | 3497/4998 [2:11:26<9:43:17, 23.32s/it] 70%|██████▉   | 3498/4998 [2:11:36<7:59:22, 19.17s/it] 70%|███████   | 3499/4998 [2:11:58<8:20:40, 20.04s/it] 70%|███████   | 3500/4998 [2:14:30<24:52:22, 59.77s/it] 70%|███████   | 3501/4998 [2:16:14<30:19:09, 72.91s/it] 70%|███████   | 3502/4998 [2:16:22<22:17:58, 53.66s/it] 70%|███████   | 3503/4998 [2:16:33<16:58:03, 40.86s/it] 70%|███████   | 3504/4998 [2:16:42<12:58:43, 31.27s/it] 70%|███████   | 3505/4998 [2:17:45<16:55:04, 40.79s/it] 70%|███████   | 3506/4998 [2:18:03<14:01:06, 33.82s/it] 70%|███████   | 3507/4998 [2:18:30<13:11:59, 31.87s/it] 70%|███████   | 3508/4998 [2:18:46<11:14:36, 27.17s/it] 70%|███████   | 3509/4998 [2:19:23<12:24:35, 30.00s/it] 70%|███████   | 3510/4998 [2:19:32<9:45:02, 23.59s/it]  70%|███████   | 3511/4998 [2:19:45<8:25:35, 20.40s/it] 70%|███████   | 3512/4998 [2:20:08<8:44:04, 21.16s/it] 70%|███████   | 3513/4998 [2:20:17<7:19:41, 17.77s/it] 70%|███████   | 3514/4998 [2:20:26<6:13:23, 15.10s/it] 70%|███████   | 3515/4998 [2:20:38<5:51:28, 14.22s/it] 70%|███████   | 3516/4998 [2:22:35<18:31:40, 45.01s/it] 70%|███████   | 3517/4998 [2:23:06<16:42:46, 40.63s/it] 70%|███████   | 3518/4998 [2:23:15<12:47:41, 31.12s/it] 70%|███████   | 3519/4998 [2:23:38<11:50:04, 28.81s/it] 70%|███████   | 3520/4998 [2:24:52<17:23:57, 42.38s/it] 70%|███████   | 3521/4998 [2:25:56<20:03:35, 48.89s/it] 70%|███████   | 3522/4998 [2:26:04<15:02:01, 36.67s/it] 70%|███████   | 3523/4998 [2:26:35<14:14:26, 34.76s/it] 71%|███████   | 3524/4998 [2:26:57<12:40:53, 30.97s/it] 71%|███████   | 3525/4998 [2:28:01<16:46:45, 41.01s/it] 71%|███████   | 3526/4998 [2:28:40<16:29:43, 40.34s/it] 71%|███████   | 3527/4998 [2:30:07<22:10:37, 54.27s/it] 71%|███████   | 3528/4998 [2:30:31<18:30:58, 45.35s/it] 71%|███████   | 3529/4998 [2:31:02<16:45:46, 41.08s/it] 71%|███████   | 3530/4998 [2:31:41<16:30:25, 40.48s/it] 71%|███████   | 3531/4998 [2:31:56<13:20:32, 32.74s/it] 71%|███████   | 3532/4998 [2:33:20<19:33:59, 48.05s/it] 71%|███████   | 3533/4998 [2:34:08<19:33:45, 48.07s/it] 71%|███████   | 3534/4998 [2:34:18<14:51:38, 36.54s/it] 71%|███████   | 3535/4998 [2:34:24<11:07:04, 27.36s/it] 71%|███████   | 3536/4998 [2:34:54<11:32:16, 28.41s/it] 71%|███████   | 3537/4998 [2:36:13<17:37:50, 43.44s/it] 71%|███████   | 3538/4998 [2:36:22<13:23:16, 33.01s/it] 71%|███████   | 3539/4998 [2:36:41<11:43:56, 28.95s/it] 71%|███████   | 3540/4998 [2:37:01<10:34:09, 26.10s/it] 71%|███████   | 3541/4998 [2:37:09<8:26:52, 20.87s/it]  71%|███████   | 3542/4998 [2:37:21<7:20:49, 18.17s/it] 71%|███████   | 3543/4998 [2:37:29<6:02:04, 14.93s/it] 71%|███████   | 3544/4998 [2:37:48<6:36:10, 16.35s/it] 71%|███████   | 3545/4998 [2:38:31<9:50:58, 24.40s/it] 71%|███████   | 3546/4998 [2:38:44<8:25:56, 20.91s/it] 71%|███████   So the main candidate is "r.anges". Is "r.anges" truncated? Let's think: if the original text was "ranges", then the image shows "r.anges" which has a dot instead of the "a", so the "a" is missing (replaced by a dot, but the dot is a mistake). But the key is: is part of the text
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1002.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1005.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1008.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1010.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1012.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1016.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1018.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1019.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1021.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1022.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1023.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1024.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1025.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1026.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1027.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1028.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1030.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1032.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1036.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1037.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1038.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1039.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1043.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1046.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1048.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1049.jpg
+error format:So, let's look at the image. We need to check if any text is truncated or cropped. Let's go through each text element:
+
+- "journals": The letters are all visible, no truncation.
+- "2GB": The "2" and "GB" are there, but wait, the "2" might be part of a number. Wait, no, the text is "2GB"—is it cut off? Let's see. The image shows "2GB" but maybe the number is incomplete? Wait, no, "2GB" is a common term. But wait, the first part: the top right has "2GB"—is that the full text? Let's check. The "2" is there, but maybe the number before 2 is cut off? Wait, the image shows "2GB" as the text. Wait, no, the text "2GB" is present. But wait, another one: "95GB"—is that "95" or "95" with a number before? No, "95GB" is visible. Wait, the key is whether any text is cut off, meaning part of the word is missing.
+
+Wait, let's check each text:
+
+- "journals": The word is fully visible. The letters j-o-u-r-n-a-l-s. The "s" is there, no cut.
+- "2GB": The "2" is there, but is there a number before it? Like "12GB"? But the image shows "2GB"—so maybe the "2" is the start, but if the original was "12GB", then the "1" is cut off. Wait, the image: in the top right, the text is "2GB"—the "2" is visible, but is the "1" before it missing? Let's look. The top part, the text is "2GB"—the "2" is the first character, so maybe the number is "2", so it's not truncated. Wait, but maybe the "2" is part of a larger number. Wait, the image's top right: the text is "2GB"—if the actual text was "12GB", then the "1" is cut off. But how can we tell? The problem is to check if any text is truncated (i.e., part of the text is missing because it's cropped).
+
+Looking at the image:
+
+- "journals": the word is written, but the "j" is at the left edge. Is the "j" cut off? Let's see: the "j" is a single letter, and it's on the left side. The image's left edge—does the "j" have its tail cut off? The "j" in the image: the tail is visible. So "journals" is fully visible.
+
+- "2GB": the "2" is there, but is there a number before it? The text as shown is "2GB"—so maybe it's "2GB" as the full text, so no truncation. Wait, but maybe the "2" is part of a longer number. For example, if the text was "12GB", then the "1" is missing. But how do we know? The image shows "2GB" as the text. Let's check the position. The top right, the text is "2GB"—the "2" is the first character. If the image is cropped, the number before 2 might be cut off. But since we can't see it, but the problem is whether the text in the image is truncated. So if the text in the image is "2GB", but the actual intended text was longer (like "12GB"), then the "1" is truncated. But we need to check if in the image, the text is cut off.
+
+Another text: "95GB"—the "95" is visible, but is there a number before 95? Like "195GB"? But the image shows "95GB", so the "1" would be cut off. Wait, but how do we know? Let's look at the image. The text "95GB" is in the lower part, overlapping with "homicide". The "95GB" is written, but the "9" is the first character. If the number was "195GB", then the "1" is missing. But we can't be sure. However, the key is: does any text in the image have a part missing (i.e., the text is cut off at the edge of the image)?
+
+Let's check each text:
+
+- "journals": The first letter "j" is on the left edge. The "j" is fully visible (the tail is there), so no truncation.
+- "2GB": The "2" is on the top right, but the text "2GB" is visible. The "2" is the first character, but if there's a digit before it, it's cut off. But we can't see it. However, the problem is whether the text in the image is truncated. So if the text as presented in the image is missing part of the characters (i.e., the image cuts off the text), then it's truncated.
+
+Wait, another one: "homicide"—the word is "homicide", but in the image, is the "h" cut off? Let's see. The "h" is at the left side, but the "h" is visible. The word "homicide" is written, and the letters seem complete.
+
+Wait, "price"—the "p" is at the bottom right, and the word is "price", which is fully visible.
+
+"clang"—the word is "clang", fully visible.
+
+"swan"—fully visible.
+
+"4%"—the "4%" is visible, no truncation.
+
+"不光"—the Chinese characters are fully visible.
+
+Now, the "2GB" and "95GB"—let's check the numbers. For "2GB", if the number is "2", then it's not truncated. But if the number was "12", then the "1" is missing. How can we tell? Let's look at the image. The "2GB" is in the top right. The "2" is the first character. The image's top right corner: is there a part of the number that's cut off? The image shows "2GB"—so the "2" is the first character, but maybe the actual number was "12", so the "1" is cut off. Similarly, "95GB"—is there a "1" before 95? Like "195GB"? The "9" is the first character of the number, so if the number is 95, then no, but if it's 195, then the "1" is missing.
+
+But how do we determine if it's truncated? The problem is to check if any text is truncated (i.e., part of the text is missing because the image is cropped).
+
+Looking at "2GB": the "2" is the first character, but the image's top left corner (where the "2" is) is part of the image. Wait, no—"2GB" is in the top right. The "2" is the first character, but is the number before it cut off? For example, if the text was "12GB", then the "1" is not visible, so the text is truncated. Similarly, "95GB"—if the text was "195GB", then the "1" is missing.
+
+But do we have any indication that the numbers are cut off? Let's look at the image. The "2GB" is written as "2GB"—the "2" is the only digit visible. So it's possible that the number is "2", but maybe the actual number was longer. However, in the context of the problem, we need to check if the text in the image is truncated (i.e., the image's cropping causes part of the text to be missing).
+
+Another way: check if any text has a character that's cut off (i.e., the edge of the text is at the edge of the image, and part of the character is missing). For example, the "j" in "journals"—the "j" is at the left edge. The "j" has a tail that goes down, but in the image, is the tail cut off? Let's see: the "j" is written, and the tail is visible. So no.
+
+The "2" in "2GB"—is the "2" cut off? The "2" is a single digit, and it's fully visible.
+
+Wait, the "95GB"—the "9" is the first character. The "9" is fully visible. The "5" is next, then "GB". So no truncation there.
+
+Wait, maybe the "homicide" text: is the "h" cut off? The "h" is at the left, but the "h" is fully visible.
+
+Wait, let's check all text elements again:
+
+1. journals: The word is written, the "j" is at the left edge, but the letter is fully visible (the tail of the "j" is there).
+2. 2GB: The "2" is at the top, but the "2" is fully visible.
+3. swan: Fully visible.
+4. 4%: Fully visible.
+5. clang: Fully visible.
+6. homicide: Fully visible.
+| 3547/4998 [2:38:51<6:40:24, 16.56s/it] 71%|███████   | 3548/4998 [2:38:59<5:38:52, 14.02s/it] 71%|███████   | 3549/4998 [2:41:31<22:24:19, 55.67s/it] 71%|███████   | 3550/4998 [2:41:44<17:10:54, 42.72s/it] 71%|███████   | 3551/4998 [2:42:58<20:58:26, 52.18s/it] 71%|███████   | 3552/4998 [2:43:36<19:10:52, 47.75s/it] 71%|███████   | 3553/4998 [2:44:05<16:58:25, 42.29s/it] 71%|███████   | 3554/4998 [2:44:23<14:03:58, 35.07s/it] 71%|███████   | 3555/4998 [2:46:04<21:52:46, 54.59s/it] 71%|███████   | 3556/4998 [2:47:23<24:49:15, 61.97s/it] 71%|███████   | 3557/4998 [2:47:39<19:18:08, 48.22s/it] 71%|███████   | 3558/4998 [2:47:53<15:14:05, 38.09s/it] 71%|███████   | 3559/4998 [2:48:05<12:04:00, 30.19s/it] 71%|███████   | 3560/4998 [2:49:36<19:18:50, 48.35s/it] 71%|███████   | 3561/4998 [2:51:49<29:26:39, 73.76s/it] 71%|███████▏  | 3562/4998 [2:53:31<32:48:12, 82.24s/it] 71%|███████▏  | 3563/4998 [2:54:13<27:56:04, 70.08s/it] 71%|███████▏  | 3564/4998 [2:54:55<24:37:34, 61.82s/it] 71%|███████▏  | 3565/4998 [2:55:03<18:08:26, 45.57s/it] 71%|███████▏  | 3566/4998 [2:55:20<14:42:06, 36.96s/it] 71%|███████▏  | 3567/4998 [2:56:16<16:59:58, 42.77s/it] 71%|███████▏  | 3568/4998 [2:56:45<15:19:17, 38.57s/it] 71%|███████▏  | 3569/4998 [2:56:56<12:00:43, 30.26s/it] 71%|███████▏  | 3570/4998 [2:57:05<9:34:23, 24.13s/it]  71%|███████▏  | 3571/4998 [2:57:13<7:33:10, 19.05s/it] 71%|███████▏  | 3572/4998 [2:57:47<9:22:29, 23.67s/it] 71%|███████▏  | 3573/4998 [2:58:26<11:11:42, 28.28s/it] 72%|███████▏  | 3574/4998 [2:59:12<13:13:18, 33.43s/it] 72%|███████▏  | 3575/4998 [2:59:34<11:55:05, 30.15s/it] 72%|███████▏  | 3576/4998 [2:59:50<10:14:54, 25.95s/it] 72%|███████▏  | 3577/4998 [3:00:30<11:52:17, 30.08s/it] 72%|███████▏  | 3578/4998 [3:01:15<13:34:55, 34.43s/it] 72%|███████▏  | 3579/4998 [3:01:37<12:06:37, 30.72s/it] 72%|███████▏  | 3580/4998 [3:02:14<12:55:20, 32.81s/it] 72%|███████▏  | 3581/4998 [3:03:00<14:24:50, 36.62s/it] 72%|███████▏  | 3582/4998 [3:03:12<11:29:55, 29.23s/it] 72%|███████▏  | 3583/4998 [3:03:27<9:51:33, 25.08s/it]  72%|███████▏  | 3584/4998 [3:03:51<9:41:42, 24.68s/it] 72%|███████▏  | 3585/4998 [3:04:06<8:31:15, 21.71s/it] 72%|███████▏  | 3586/4998 [3:04:17<7:18:34, 18.64s/it] 72%|███████▏  | 3587/4998 [3:04:33<7:00:54, 17.90s/it] 72%|███████▏  | 3588/4998 [3:05:08<9:01:36, 23.05s/it] 72%|███████▏  | 3589/4998 [3:05:19<7:33:25, 19.31s/it] 72%|███████▏  | 3590/4998 [3:05:28<6:23:20, 16.34s/it] 72%|███████▏  | 3591/4998 [3:06:14<9:51:35, 25.23s/it] 72%|███████▏  | 3592/4998 [3:06:57<11:56:34, 30.58s/it] 72%|███████▏  | 3593/4998 [3:08:02<15:57:40, 40.90s/it] 72%|███████▏  | 3594/4998 [3:08:21<13:20:49, 34.22s/it] 72%|███████▏  | 3595/4998 [3:09:14<15:33:46, 39.93s/it] 72%|███████▏  | 3596/4998 [3:09:31<12:47:40, 32.85s/it] 72%|███████▏  | 3597/4998 [3:11:09<20:25:14, 52.47s/it] 72%|███████▏  | 3598/4998 [3:11:27<16:26:35, 42.28s/it] 72%|███████▏  | 3599/4998 [3:11:46<13:43:19, 35.31s/it] 72%|███████▏  | 3600/4998 [3:11:57<10:50:42, 27.93s/it] 72%|███████▏  | 3601/4998 [3:12:55<14:16:13, 36.77s/it] 72%|███████▏  | 3602/4998 [3:13:31<14:15:06, 36.75s/it] 72%|███████▏  | 3603/4998 [3:14:26<16:17:14, 42.03s/it] 72%|███████▏  | 3604/4998 [3:15:21<17:46:43, 45.91s/it] 72%|███████▏  | 3605/4998 [3:15:35<14:03:52, 36.35s/it] 72%|███████▏  | 3606/4998 [3:18:04<27:06:31, 70.11s/it] 72%|███████▏  | 3607/4998 [3:18:12<19:56:46, 51.62s/it] 72%|███████▏  | 3608/4998 [3:19:28<22:42:51, 58.83s/it] 72%|███████▏  | 3609/4998 [3:19:53<18:52:52, 48.94s/it] 72%|███████▏  | 3610/4998 [3:20:16<15:47:03, 40.94s/it] 72%|███████▏  | 3611/4998 [3:21:43<21:06:31, 54.79s/it] 72%|███████▏  | 3612/4998 [3:23:11<24:59:01, 64.89s/it] 72%|███████▏  | 3613/4998 [3:23:22<18:42:14, 48.62s/it] 72%|███████▏  | 3614/4998 [3:24:35<21:28:23, 55.86s/it] 72%|███████▏  | 3615/4998 [3:24:43<15:59:13, 41.62s/it] 72%|███████▏  | 3616/4998 [3:25:37<17:26:05, 45.42s/it] 72%|███████▏  | 3617/4998 [3:26:05<15:19:14, 39.94s/it] 72%|█7. 95GB: The "9" is visible, so "95GB
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1054.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1058.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1059.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1060.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1062.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1063.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1065.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1066.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1067.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1068.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1069.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1071.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1072.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1074.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1075.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1077.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1078.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1079.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1080.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1085.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1090.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1092.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1095.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1096.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1099.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1100.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1102.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1103.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1105.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1106.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1108.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1109.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1110.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1111.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1113.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1114.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1115.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1116.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1117.jpg
+error format:So, let's look at the image. There are several text elements. Let's check each one for truncation. 
+
+First, the red Chinese text: "攀龙附凤" – that's a complete phrase, no truncation. Then the red English: "perfamily Tine" – wait, maybe "perfamily" is cut off? Wait, "perfamily" might be part of a longer word. Also "Tine" – maybe "Tine" is part of "Tinest" or something. Then "pushful" – that's a word, but maybe it's cut? Wait, "pushful" – is that a real word? Maybe it's part of a longer word. Then "fragmentise" – that's a word, but maybe truncated? Let's check each text.
+
+Looking at the text:
+
+- "perfamily Tine" – the "perfamily" part: maybe it's "perfamily" but the start is cut? Wait, the first part of "perfamily" – the 'p' is there, but maybe the original was longer. Wait, the text in the image: the red text is "perfamily Tine" – the "per" part: is the 'p' the start, so maybe the word is "perfamily" but the beginning is cut? Wait, no, the 'p' is visible. Wait, let's check each text string.
+
+Another one: "mental" – that's a full word? Wait, no, "mental" is part of a longer word. Wait, the text "mental" – is it cut? Let's see. The word "mental" – if it's "mental" as is, but maybe the original was "mental" but in the image, is it truncated? Wait, no, "mental" is a complete word, but maybe the context is that it's part of a longer phrase. Wait, the key is: is the text in the image cut off (truncated) so that part of the word is missing.
+
+Let's check each text:
+
+1. "攀龙附凤" – Chinese, 4 characters, all visible. No truncation.
+
+2. "perfamily Tine" – the "perfamily" part: let's count letters. p-e-r-f-a-m-i-l-y. So "perfamily" is 10 letters. The image shows "perfamily" – is it all there? The 'p' is there, then 'e', 'r', 'f', etc. Wait, the first part: "perfamily" – maybe the 'p' is the start, but is there a letter before? No, so "perfamily" is as shown, but maybe the original word was longer. Wait, no, the text in the image is what's there. Wait, the question is: is the text in the image truncated (i.e., cut off, so part of the word is missing). So for example, if a word is "example" but in the image it's "exampl", that's truncated.
+
+Looking at "perfamily Tine" – the "Tine" part: "Tine" is 4 letters. Is it "Tine" or "Tinest" (truncated)? The image shows "Tine" but maybe the next letter is cut. Let's check the image: the red text is "perfamily Tine" – the "Tine" ends with 'e', but maybe there's a letter after. So "Tine" is truncated (e.g., "Tinest" cut to "Tine").
+
+Also, "pushful" – is that a word? Maybe it's "pushful" but the original is "pushful" as is, but maybe it's part of a longer word. Wait, no, "pushful" is a possible word (like "pushful" as in full of pushing), but maybe it's truncated. Wait, but the key is: in the image, do any text strings have missing letters (i.e., the text is cut off at the edge of the image or the text box).
+
+Let's check all text elements:
+
+- "攀龙附凤" – no, all characters visible.
+
+- "perfamily Tine" – the "Tine" part: the 'e' is the last letter, but maybe the word was longer (e.g., "Tinest" → "Tine" is truncated).
+
+- "pushful" – the 'l' is the last letter, but maybe the word is "pushful" as is, but let's see: "pushful" – if the image cuts it, but in the image, does it end with 'l'? Yes, so maybe not truncated.
+
+- "fragmentise" – the word "fragmentise" is a valid word (like fragmentize), but is it truncated? The image shows "fragmentise" – all letters visible.
+
+- "mental" – the word "mental" – but maybe it's part of "mentally" or "mental" as is. Wait, the image shows "mental" – but is it cut? Let's see: "mental" is the text, so if the original word was longer, but in the image, it's "mental", so no. Wait, no, the question is if the text in the image is truncated (i.e., the text that's in the image is cut off, so the actual text is longer than what's shown).
+
+Wait, for example, if a word is "hello" but in the image it's "hell", then it's truncated. So we need to check each text string in the image to see if any of them have missing letters (i.e., the text is cut off at the edge of the image, so the full word is not shown).
+
+Looking at the image:
+
+- The red Chinese text: "攀龙附凤" – all 4 characters are visible. No truncation.
+
+- The red English text: "perfamily Tine" – let's see the "Tine" part. The 'e' is the last letter, but is there a letter after? The image shows "Tine" but maybe the next letter is cut off. So "Tine" is a truncation of a longer word (e.g., "Tinest" → "Tine" is missing the 's').
+
+- "pushful" – the text is "pushful" – does it end with 'l'? Yes, so maybe it's the full word. But "pushful" is not a common word, but even if it is, is it truncated? The image shows "pushful" – if the original was "pushful" as is, then no. But maybe the image cuts it. Let's check the position: the "pushful" text is on the top right, the 'l' is the last letter, so it's not cut off.
+
+- "fragmentise" – the text is "fragmentise" – the 'e' is the last letter. Is it truncated? The word "fragmentise" is a valid word (e.g., British English for fragmentize), so maybe it's the full word.
+
+- "mental" – the text is "mental" – but wait, the text is "mental" but maybe it's part of "mentally" or "mental" as is. Wait, no, the image shows "mental" – is there a letter after? Let's check: the "mental" text is in blue, and the next part is "NATURE". So "mental" is a separate word. But is "mental" truncated? The word "mental" is 6 letters, all visible. So no.
+
+- "NATURE" – all letters visible, no truncation.
+
+- "grubstake" – the text is "grubstake" – the 'e' is the last letter. Let's check: is it "grubstake" as is? Yes, so no truncation.
+
+- "安中豪杰" – Chinese, 4 characters, all visible. No truncation.
+
+Wait, but let's check "perfamily Tine" again. The "perfamily" part: "perfamily" – the 'p' is the first letter. Is there a letter before 'p'? The image shows "perfamily" starting with 'p', so no. But "Tine" – the 'e' is the last letter, so maybe the word was "Tinest" and the 's' is cut off. So "Tine" is a truncation of "Tinest".
+
+Also, "perfamily" – is that a valid word? Maybe it's "per family" but written as "perfamily". But regardless, the key is if the text in the image is cut off (i.e., the actual text is longer than what's shown). So for "Tine", if the original word was "Tinest" (6 letters) and the image shows "Tine" (4 letters), then it's truncated. Similarly, "perfamily" – is it part of a longer word? Let's see: "perfamily" – maybe it's "per family" but the space is missing, but that's not truncation. Truncation is when letters are cut off.
+
+Another one: "pushful" – maybe it's "pushful" but the image shows "pushful" as is, so no. But let's check the image again. The "pushful" text is at the top right. The 'l' is the last letter, and it's visible. So no truncation there.
+
+██████▏  | 3618/4998 [3:27:10<18:11:53, 47.47s/it] 72%|███████▏  | 3619/4998 [3:28:37<22:47:09, 59.48s/it] 72%|███████▏  | 3620/4998 [3:31:08<33:16:55, 86.95s/it] 72%|███████▏  | 3621/4998 [3:31:24<25:05:28, 65.60s/it] 72%|███████▏  | 3622/4998 [3:31:34<18:45:43, 49.09s/it] 72%|███████▏  | 3623/4998 [3:32:52<21:58:38, 57.54s/it] 73%|███████▎  | 3624/4998 [3:33:06<17:02:03, 44.63s/it] 73%|███████▎  | 3625/4998 [3:33:16<13:03:51, 34.25s/it] 73%|███████▎  | 3626/4998 [3:34:15<15:48:33, 41.48s/it] 73%|███████▎  | 3627/4998 [3:35:24<19:01:30, 49.96s/it] 73%|███████▎  | 3628/4998 [3:35:37<14:44:35, 38.74s/it] 73%|███████▎  | 3629/4998 [3:36:32<16:37:38, 43.72s/it] 73%|███████▎  | 3630/4998 [3:37:24<17:31:44, 46.13s/it] 73%|███████▎  | 3631/4998 [3:37:34<13:23:17, 35.26s/it] 73%|█�Wait, what about "perfamily Tine" – the "Tine" part: in the image, the 'e' is the last letter, but the
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1122.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1124.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1125.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1126.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1127.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1129.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1130.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1131.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1134.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1135.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1136.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1137.jpg
+error format:So, let's check each text in the image. First, "nanotech" – does it look like it's cut off? The letters are there, maybe "nanotech" is a word, but let's see. Then "appeal" – that's a full word. "mckay" – full. "RADIO" – full. "film festival" – "film" is full, "festival" – let's check the spelling. Wait, "festival" is correct, but maybe "film festival" is written as is. Then "adjusted" – but wait, the word is "adjusted"? Wait, no, the image shows "adjusted" but let's check the letters. Wait, the word "adjusted" – is it cut off? Let's look at the bottom right. The text "adjusted" – the 'd' at the end, does it get cut? Let's see. Also, check other words. Let's check each:
+
+- nanotech: the text is "nanotech" – does it have a prefix or suffix missing? The image shows "nanotech" but maybe it's part of a longer word? Wait, the first part: the text "nanotech" – the first letter 'n' is there, but is there a letter before? The image's top part, the text "nanotech" – maybe it's "nanotech" as is, but let's check if any letters are cut. The 'n' at the start, but the image might have the word starting with 'n', but is it truncated? Let's see.
+
+- appeal: the word "appeal" is in blue, looks complete.
+
+- mckay: red, complete.
+
+- RADIO: gray, complete.
+
+- film festival: "film" is there, "festival" – let's check the spelling. "festival" is correct, but maybe the word is "film festival" as a phrase, but is it cut? The letters look complete.
+
+- adjusted: the word "adjusted" – but in the image, does it end with 'd'? Let's see. The text at the bottom right: "adjusted" – but the last letter 'd' might be cut? Wait, no. Wait, let's look again. The word "adjusted" – the 'd' is there, but maybe the image is cropped such that some letters are missing. Wait, another angle: check if any word is cut off. For example, "nanotech" – the first letter 'n' is there, but maybe the word is "nanotech" and it's not cut. Wait, but let's check each word's edges.
+
+Wait, "RADIO" – the letters R, A, D, I, O. All there. "film festival" – "film" is f-i-l-m, then "festival" f-e-s-t-i-v-a-l. The "f" of festival is there, then the rest. "adjusted" – a-d-j-u-s-t-e-d. The 'd' at the end – is it cut? Let's see. The image's bottom right, the word "adjusted" – the last 'd' might be cut off? Or maybe the word is "adjusted" but the 'd' is there. Wait, maybe "ad" is part of a longer word? No, the word is "adjusted".
+
+Wait, another check: "nanotech" – the text starts with "nanotech" but the first 'n' might be cut? Let's see the top left. The text "nanotech" – the first letter is 'n', but is there a letter before? The image shows the 'n' as the start, so maybe it's "nanotech" as a full word, but perhaps the word is "nanotech" and it's not truncated.
+
+Wait, but let's check the word "appeal" – it's in blue, the 'l' at the end is there. "mckay" – 'y' at the end. "RADIO" – 'O' at the end. "film festival" – "festival" ends with 'l'? Wait, "festival" is spelled f-e-s-t-i-v-a-l, so the last letter is 'l'. Is the 'l' visible? Let's see. The text "film festival" – the 'l' of "festival" – is it cut? Maybe.
+
+Wait, the key is to see if any text is truncated (cut off in the middle of a word). Let's check each word:
+
+- "nanotech": The letters n, a, n, o, t, e, c, h. Are all letters present? Let's count: n a n o t e c h – 8 letters. The image shows "nanotech" – yes, all letters are there? Wait, the 'n' at the start, then a, n, o, t, e, c, h. So 8 letters, all visible? Maybe.
+
+- "appeal": a p p e a l – 6 letters, all visible.
+
+- "mckay": m c k a y – 5 letters, all visible.
+
+- "RADIO": R A D I O – 5 letters, all visible.
+
+- "film festival": "film" (4 letters) + "festival" (8 letters). Let's check "festival": f e s t i v a l. The 'l' at the end – is it cut? The image shows "film festival" – the 'l' of "festival" might be cut off? Let's see. The word "festival" ends with 'l', so if the 'l' is not fully visible, then it's truncated.
+
+- "adjusted": a d j u s t e d – 9 letters. The 'd' at the end – is it cut? The image shows "adjusted" at the bottom right. The 'd' might be cut off, or maybe not.
+
+Wait, but the problem is to check if there is any truncated or cropped text. So if at least one text is truncated, output YES.
+
+Let's look at "adjusted" – the word in the image: the last letter 'd' – is it cut? The image's bottom right, the text "adjusted" – the 'd' might be partially cut, but maybe not. Alternatively, "nanotech" – the first part: the 'n' is there, but maybe the word is "nanotech" and it's not cut. Wait, another angle: the word "appeal" – is the 'a' at the start cut? No, it's visible.
+
+Wait, maybe "RADIO" – the 'R' is at the left edge, but the 'R' is fully visible. The 'O' is at the right edge? Let's check. The "RADIO" text is on the left side, the 'R' is the first letter, and it's fully there.
+
+Wait, perhaps the word "adjusted" is misspelled as "adjusted" (which is a common misspelling of "adjusted"), but the question is about truncation, not spelling. So if the word is cut off in the middle of a letter, that's truncation.
+
+Let me check each word again:
+
+- nanotech: The text is "nanotech" – all letters visible.
+
+- appeal: all letters visible.
+
+- mckay: all letters visible.
+
+- RADIO: all letters visible.
+
+- film festival: "film" is visible, "festival" – the 'l' at the end: is it cut? Let's see the image. The "festival" part: the 'l' is the last letter. In the image, does the 'l' get cut off? The tree is in the background, but the text "film festival" – the 'l' of "festival" might be partially obscured, but is it truncated (i.e., the text is cut off, not just obscured by the background)?
+
+- adjusted: the word "adjusted" – the 'd' at the end: is it cut? The image shows the text "adjusted" at the bottom right. The 'd' might be cut off, so the word is truncated.
+
+Wait, another way: look for text that's cut off at the edge of the image. For example, if a word starts or ends with a letter that's cut off by the image border.
+
+Check "RADIO": the 'R' is on the left side, but the image's left edge – is the 'R' fully visible? Yes, it's a gray 'R' at the left, and it's fully there.
+
+"nanotech": the 'n' is at the top, but the image's top edge – is the 'n' cut? No, the 'n' is there.
+
+"appeal": the 'a' is at the top, but the 'a' is visible.
+
+"mckay": the 'y' is at the right, but the 'y' is visible.
+
+"film festival": the 'l' of "festival" – is it cut? The image's right edge – the text "festival" might have the 'l' cut.
+
+"adjusted": the 'd' at the end – the image's bottom edge – the 'd' might be cut.
+
+Wait, the problem is to check if any text is truncated (i.e., part of the word is missing because of cropping). So if any word has a letter that's cut off by the image boundary, then YES.
+
+�█████▎  | 3632/4998 [3:37:44<10:29:12, 27.64s/it] 73%|███████▎  | 3633/4998 [3:38:12<10:31:04, 27.74s/it] 73%|███████▎  | 3634/4998 [3:38:24<8:43:57, 23.05s/it]  73%|███████▎  | 3635/4998 [3:38:35<7:24:59, 19.59s/it] 73%|███████▎  | 3636/4998 [3:38:56<7:33:43, 19.99s/it] 73%|███████▎  | 3637/4998 [3:39:07<6:33:04, 17.33s/it] 73%|███████▎  | 3638/4998 [3:41:38<21:39:20, 57.32s/it] 73%|███████▎  | 3639/4998 [3:41:48<16:16:36, 43.12s/it] 73%|███████▎  | 3640/4998 [3:43:03<19:49:47, 52.57s/it] 73%|███████▎  | 3641/4998 [3:43:25<16:26:13, 43.61s/it] 73%|███████▎  | 3642/4998 [3:44:34<19:15:12, 51.12s/it] 73%|███████▎  | 3643/4998 [3:45:32<20:03:41, 53.30s/it] 73%|███████▎  | 3644/4998 [3:45:50<16:01:05, 42.59s/it] 73%|███████▎  | 3645/4998 [3:46:56<18:39:24, 49.64s/it] 73%|███████▎  | 3646/4998 [3:47:15<15:13:46, 40.55s/it] 73%|███████▎  | 3647/4998 [3:47:31<12:24:13, 33.05s/it] 73%|███████▎  | 3648/4998 [3:48:24<14:39:02, 39.07s/it] 73%|███████▎  | 3649/4998 [3:49:08<15:13:28, 40.63s/it] 73%|███████▎  | 3650/4998 [3:49:20<11:54:21, 31.80s/it] 73%|███████▎  | 3651/4998 [3:50:39<17:13:03, 46.02s/it] 73%|███████▎  | 3652/4998 [3:51:23<17:01:45, 45.55s/it] 73%|███████▎  | 3653/4998 [3:51:34<13:04:39, 35.00s/it] 73%|███████▎  | 3654/4998 [3:52:50<17:42:17, 47.42s/it] 73%|███████▎  | 3655/4998 [3:53:31<16:58:51, 45.52s/it] 73%|███████▎  | 3656/4998 [3:53:48<13:47:43, 37.01s/it] 73%|███████▎  | 3657/4998 [3:53:54<10:19:35, 27.72s/it] 73%|███████▎  | 3658/4998 [3:54:10<8:55:18, 23.97s/it]  73%|███████▎  | 3659/4998 [3:54:26<8:04:59, 21.73s/it] 73%|███████▎  | 3660/4998 [3:56:21<18:28:15, 49.70s/it] 73%|███████▎  | 3661/4998 [3:56:34<14:23:25, 38.75s/it] 73%|███████▎  | 3662/4998 [3:56:50<11:47:15, 31.76s/it] 73%|███████▎  | 3663/4998 [3:57:49<14:51:47, 40.08s/it] 73%|███████▎  | 3664/4998 [3:58:57<17:53:26, 48.28s/it] 73%|███████▎  | 3665/4998 [3:59:14<14:24:21, 38.91s/it] 73%|███████▎  | 3666/4998 [3:59:38<12:46:34, 34.53s/it] 73%|███████▎  | 3667/4998 [3:59:50<10:14:33, 27.70s/it] 73%|███████▎  | 3668/4998 [4:00:42<12:55:57, 35.01s/it] 73%|███████▎  | 3669/4998 [4:00:51<10:04:47, 27.30s/it] 73%|███████▎  | 3670/4998 [4:01:08<8:57:12, 24.27s/it]  73%|███████▎  | 3671/4998 [4:02:11<13:09:19, 35.69s/it] 73%|███████▎  | 3672/4998 [4:02:23<10:34:01, 28.69s/it] 73%|███████▎  | 3673/4998 [4:02:50<10:21:59, 28.17s/it] 74%|███████▎  | 3674/4998 [4:02:56<7:54:29, 21.50s/it]  74%|███████▎  | 3675/4998 [4:03:22<8:27:31, 23.02s/it] 74%|███████▎  | 3676/4998 [4:04:32<13:37:09, 37.09s/it] 74%|███████▎  | 3677/4998 [4:06:08<20:01:44, 54.58s/it] 74%|███████▎  | 3678/4998 [4:06:16<14:52:22, 40.56s/it] 74%|███████▎  | 3679/4998 [4:06:24<11:21:49, 31.02s/it] 74%|███████▎  | 3680/4998 [4:08:51<24:06:46, 65.86s/it] 74%|███████▎  | 3681/4998 [4:09:00<17:45:06, 48.52s/it] 74%|███████▎  | 3682/4998 [4:10:01<19:10:59, 52.48s/it] 74%|███████▎  | 3683/4998 [4:11:25<22:38:36, 61.99s/it] 74%|███████▎  | 3684/4998 [4:11:35<16:52:16, 46.22s/it] 74%|███████▎  | 3685/4998 [4:11:43<12:40:25, 34.75s/it] 74%|███████▎  | 3686/4998 [4:11:56<10:16:28, 28.19s/it] 74%|███████▍  | 3687/4998 [4:12:20<9:49:51, 27.00s/it]  74%|███████▍  | 3688/4998 [4:12:57<10:54:36, 29.98s/it] 74%|███████▍  | 3689/4998 [4:13:12<9:18:50, 25.62s/it]  74%|███████▍  | 3690/4998 [4:13:22<7:35:52, 20.91s/it] 74%|███████▍  | 3691/4998 [4:14:07<10:10:36, 28.03s/it] 74%|███████▍  | 3692/4998 [4:15:03<13:11:20, 36.36s/it] 74%|███████▍  | 3693/4998 [4:15:16<10:38:40, 29.36s/it] 74%|███████▍  | 3694/4998 [4:15:23<8:16:44, 22.86s/it]  74%|███████▍  | 3695/4998 [4:16:21<12:00:15, 33.17s/it] 74%|███████▍  | 3696/4998 [4:17:29<15:46:31, 43.62s/it] 74%|███████▍  | 3697/4998 [4:18:00<14:28:31, 40.06s/it] 74%|███████▍  | 3698/4998 [4:18:26<12:57:21, 35.88s/it] 74%|███████▍  | 3699/4998 [4:18:52<11:49:00, 32.75s/it] 74%|███████▍  | 3700/4998 [4:19:57<15:16:06, 42.35s/it] 74%|███████▍  | 3701/4998 [4:20:08<11:51:05, 32.90s/it] 74%|███████Let's check "adjusted": the word is at the bottom right. The 'd' at the end – is the 'd' cut off? The image's bottom edge –
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1140.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1141.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1143.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1145.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1146.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1147.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1149.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1150.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1151.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1152.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1153.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1156.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1158.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1159.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1160.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1161.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1163.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1164.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1165.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1166.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1167.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1168.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1169.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1171.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1172.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1174.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1175.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1176.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1178.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1179.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1181.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1182.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1183.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1184.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1185.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1186.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1187.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1189.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1190.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1192.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1193.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1194.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1195.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1196.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1199.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1200.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1203.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1204.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1207.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1208.jpg
+error format:So, let's check each text element in the image. First, "reason" – that's full, no truncation. "热带风暴" – Chinese characters, looks complete. "oALDNEee" – let's see, maybe it's a partial string, but does it get cut off? The image shows it as is, but maybe the original was longer. Wait, "oALDNEee" – the 'e' at the end, is it cut? Let's check. The text "oALDNEee" – if it's supposed to be a longer word, but in the image, it's written as that. Then "167GB" – complete. "4798" – complete. "意气用事" – Chinese, complete. Now, the key is if any text is truncated (cut off). Let's look at "oALDNEee" – maybe the first part is missing? Like, maybe it's "xALDNEee" but the 'x' is cut? Wait, the image shows "oALDNEee" – the first character is 'o', but is that a full character? Let's check the image. The text "oALDNEee" – the 'o' is there, but maybe the original was longer. Wait, in the image, the text "oALDNEee" – let's see the letters: o, A, L, D, N, E, e, e. So that's 8 characters. Is that a complete string? Or is part of it cut? For example, maybe it's "SALDNEee" but the 'S' is cut, but in the image it's 'o'. Wait, no, the image shows "oALDNEee" as written. Now, check if any text is cropped. Let's see each text:
+
+- "reason" – no, it's full.
+- "热带风暴" – full.
+- "oALDNEee" – let's check the letters. The first character is 'o', then A, L, D, N, E, e, e. Is that the full text? Maybe it's a partial text. For example, maybe it's supposed to be "SALDNEee" but the 'S' is cut, but in the image it's 'o'. Wait, the image shows "oALDNEee" – so the first character is 'o', but maybe the actual text was longer. Wait, the problem is to check if there's truncated or cropped text. Truncated means part of the text is missing because it's cut off in the image.
+
+Looking at "oALDNEee" – the letters are all visible, but maybe the start is cut. Wait, no, in the image, the text is written as "oALDNEee". Let's check the other texts. "4798" is full, "167GB" is full, "意气用事" is full. The only one that might be truncated is "oALDNEee" – is there a part missing? Let's see. For example, maybe it's "xALDNEee" where 'x' is cut, but in the image it's 'o'. Wait, the image shows "oALDNEee" – so the first character is 'o', but maybe the original was "SALDNEee" and the 'S' is cut, but the image shows 'o' instead. Wait, no, the image is as given. Let's look at the text "oALDNEee" – the 'o' is there, but maybe the text is supposed to be longer, but in the image, it's cut. Wait, no, the text "oALDNEee" – let's count the characters. It's 8 characters. Is there any part of the text that's cut off? For example, if a text starts with a letter that's only half visible, that's truncated. Let's check each text:
+
+- "reason" – all letters visible, no truncation.
+- "热带风暴" – all 4 Chinese characters visible, no truncation.
+- "oALDNEee" – let's see: the first character is 'o', which is fully visible? Or is the left part cut? The image shows "oALDNEee" – the 'o' is on the left, but maybe the text is cut on the left. For example, maybe it's "SALDNEee" but the 'S' is cut, so the 'A' is the first visible character, but in the image it's 'o'. Wait, no, the image shows "oALDNEee" as is. So the 'o' is there. But maybe the text is supposed to be longer, but in the image, it's not cut. Wait, the question is if there's any truncated or cropped text. Let's check all text elements.
+
+Another way: look for text that is not fully visible. For example, if a word is cut off at the edge of the image. Let's see:
+
+- "reason" – is it cut? The image shows "reason", which is 6 letters, all visible.
+- "热带风暴" – 4 characters, all visible.
+- "oALDNEee" – 8 characters, all visible? Let's check the image. The text "oALDNEee" – the 'o' is on the left, and the rest follows. Is there any part missing? Maybe not. Wait, but let's check "167GB" – 5 characters, all visible. "4798" – 4 digits, all visible. "意气用事" – 4 characters, all visible.
+
+Wait, but maybe "oALDNEee" is a partial text. For example, maybe the original was "SALDNEee" but the 'S' is cut, so the 'A' is the first character, but in the image it's 'o'. No, the image shows 'o' as the first character. So maybe "oALDNEee" is a complete string. But let's think again. The problem says "truncated or cropped text" – meaning part of the text is missing because the image cuts it off.
+
+Looking at the image, are there any text elements where the text is cut off? Let's check each one:
+
+- "reason" – no, it's fully in the image.
+- "热带风暴" – no, fully in.
+- "oALDNEee" – let's see the position. The text is slanted, but all characters are visible.
+- "167GB" – fully visible.
+- "4798" – fully visible.
+- "意气用事" – fully visible.
+
+Wait, but maybe "oALDNEee" is a typo or partial. Wait, no, the question is about whether the text in the image is truncated (i.e., the image cuts off part of the text). So if a text is cut off at the edge of the image, that's truncated. Let's check the edges.
+
+For example, "oALDNEee" – the 'o' is on the left side of the image. Is the left part of the text cut off? Let's see the image. The background is the lighthouse and the ground. The text "oALDNEee" – the first character 'o' is visible, but maybe there's a part before it that's cut. But in the image, the text starts with 'o', so if there's no part before it, then it's not truncated. Wait, but how do we know? The problem is to check if there's any text that's truncated or cropped.
+
+Another approach: look for text that has a part missing. Let's check "oALDNEee" – the letters are o, A, L, D, N, E, e, e. All letters are present, no missing parts. So that's not truncated.
+
+Wait, but maybe "4798" is part of a longer number, but in the image, it's shown as 4798, so it's complete.
+
+Wait, the only possible candidate is "oALDNEee" – but is it truncated? Let's check the image again. The text "oALDNEee" – the 'o' is the first character, and it's fully visible. So no truncation.
+
+Wait, but maybe the answer is NO? But let's check again.
+
+Wait, no. Let's look at "oALDNEee" – the 'o' is there, but maybe the original text was longer, like "xALDNEee" where 'x' is cut, but in the image, the 'o' is the first character. But the image shows the 'o' as part of the text, so the text is as it is. So the text is not truncated.
+
+Wait, but maybe "167GB" – is that the full text? Yes, 167GB is a complete string.
+
+Hmm. Maybe all text is fully visible. So the answer is NO?
+
+Wait, but let's check again. The problem says "truncated or cropped text" – meaning text that is cut off. If all text in the image is fully visible, then the answer is NO.
+
+But let's check each text:
+
+- "reason": 6 letters, all visible.
+- "热带风暴": 4 Chinese characters, all visible.
+▍  | 3702/4998 [4:20:16<9:10:02, 25.46s/it]  74%|███████▍  | 3703/4998 [4:20:29<7:49:22, 21.75s/it] 74%|███████▍  | 3704/4998 [4:20:44<7:04:11, 19.67s/it] 74%|███████▍  | 3705/4998 [4:20:56<6:16:03, 17.45s/it] 74%|███████▍  | 3706/4998 [4:21:16<6:34:49, 18.34s/it] 74%|███████▍  | 3707/4998 [4:21:24<5:26:00, 15.15s/it] 74%|███████▍  | 3708/4998 [4:23:57<20:17:14, 56.62s/it] 74%|███████▍  | 3709/4998 [4:24:37<18:27:30, 51.55s/it] 74%|███████▍  | 3710/4998 [4:24:56<14:59:05, 41.88s/it] 74%|███████▍  | 3711/4998 [4:25:11<12:05:00, 33.80s/it] 74%|███████▍  | 3712/4998 [4:25:21<9:27:38, 26.48s/it]  74%|███████▍  | 3713/4998 [4:26:14<12:17:47, 34.45s/it] 74%|███████▍  | 3714/4998 [4:26:36<10:55:52, 30.65s/it] 74%|███████▍  | 3715/4998 [4:26:51<9:20:18, 26.20s/it]  74%|███████▍  | 3716/4998 [4:27:05<7:59:48, 22.46s/it] 74%|███████▍  | 3717/4998 [4:27:38<9:05:24, 25.55s/it] 74%|███████▍  | 3718/4998 [4:29:27<17:57:58, 50.53s/it] 74%|███████▍  | 3719/4998 [4:29:38<13:48:50, 38.88s/it] 74%|███████▍  | 3720/4998 [4:29:51<11:03:04, 31.13s/it] 74%|███████▍  | 3721/4998 [4:30:49<13:53:47, 39.18s/it] 74%|███████▍  | 3722/4998 [4:30:59<10:44:35, 30.31s/it] 74%|███████▍  | 3723/4998 [4:31:13<9:02:47, 25.54s/it]  75%|███████▍  | 3724/4998 [4:32:25<13:57:36, 39.45s/it] 75%|███████▍  | 3725/4998 [4:32:34<10:41:59, 30.26s/it] 75%|███████▍  | 3726/4998 [4:32:52<9:20:18, 26.43s/it]  75%|███████▍  | 3727/4998 [4:33:27<10:15:53, 29.07s/it] 75%|███████▍  | 3728/4998 [4:34:33<14:10:44, 40.19s/it] 75%|███████▍  | 3729/4998 [4:35:17<14:31:38, 41.21s/it] 75%|███████▍  | 3730/4998 [4:35:29<11:28:41, 32.59s/it] 75%|███████▍  | 3731/4998 [4:35:38<8:57:11, 25.44s/it]  75%|███████▍  | 3732/4998 [4:36:19<10:35:27, 30.12s/it] 75%|███████▍  | 3733/4998 [4:37:32<15:05:39, 42.96s/it] 75%|███████▍  | 3734/4998 [4:37:41<11:29:23, 32.72s/it] 75%|███████▍  | 3735/4998 [4:37:50<9:01:16, 25.71s/it]  75%|███████▍  | 3736/4998 [4:39:23<16:06:32, 45.95s/it] 75%|███████▍  | 3737/4998 [4:39:33<12:19:12, 35.17s/it] 75%|███████▍  | 3738/4998 [4:39:44<9:44:34, 27.84s/it]  75%|███████▍  | 3739/4998 [4:39:53<7:43:35, 22.09s/it] 75%|███████▍  | 3740/4998 [4:40:21<8:23:05, 23.99s/it] 75%|███████▍  | 3741/4998 [4:41:15<11:29:12, 32.90s/it] 75%|███████▍  | 3742/4998 [4:41:51<11:49:57, 33.92s/it] 75%|███████▍  | 3743/4998 [4:42:03<9:34:16, 27.46s/it]  75%|███████▍  | 3744/4998 [4:42:15<7:56:54, 22.82s/it] 75%|███████▍  | 3745/4998 [4:42:22<6:17:38, 18.08s/it] 75%|███████▍  | 3746/4998 [4:42:30<5:13:41, 15.03s/it] 75%|███████▍  | 3747/4998 [4:42:49<5:37:28, 16.19s/it] 75%|███████▍  | 3748/4998 [4:43:47<9:54:35, 28.54s/it]100%|██████████| 4998/4998 [4:43:47<00:00,  3.41s/it]  
+- "oALDNEee": 8 characters, all visible (o, A, L, D, N, E
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1210.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1211.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1213.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1215.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1216.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1218.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1219.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1221.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1222.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1223.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1228.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1230.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1232.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1233.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1234.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1235.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1239.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1240.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1241.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1242.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1243.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1244.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1246.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1247.jpg
+result=True, error_path:/mnt/petrelfs/linhan/datasets/SelfGen_TextRec/text_plus_bg/images/l3_1248.jpg

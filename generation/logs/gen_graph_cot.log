@@ -1,0 +1,36 @@
+Loading graph map...
+  4000 graphs loaded
+Loading dataset...
+  3094 samples loaded
+
+============================================================
+STATISTICS
+============================================================
+  ✓ cot_are_neighbors                    ok=  81  mismatch=  0  error=  0
+  ✓ cot_cycles_include_node              ok= 144  mismatch=  0  error=  0
+  ✓ cot_directed_edge                    ok=  49  mismatch=  0  error=  0
+  ✓ cot_edges_connected                  ok=  92  mismatch=  0  error=  0
+  ✓ cot_highest_degree                   ok= 115  mismatch=  0  error=  0
+  ✓ cot_highest_degree_nodes             ok= 100  mismatch=  0  error=  0
+  ✓ cot_in_degree                        ok=  41  mismatch=  0  error=  0
+  ✓ cot_incoming_edge                    ok=  53  mismatch=  0  error=  0
+  ✓ cot_is_cycle                         ok= 128  mismatch=  0  error=  0
+  ✓ cot_is_edge                          ok= 130  mismatch=  0  error=  0
+  ✓ cot_is_path                          ok= 131  mismatch=  0  error=  0
+  ✓ cot_list_neighbors                   ok= 205  mismatch=  0  error=  0
+  ✓ cot_node_degree                      ok= 102  mismatch=  0  error=  0
+  ✓ cot_num_edges                        ok= 100  mismatch=  0  error=  0
+  ✓ cot_num_nodes                        ok= 109  mismatch=  0  error=  0
+  ✓ cot_out_degree                       ok=  31  mismatch=  0  error=  0
+  ✓ cot_points_to                        ok=  50  mismatch=  0  error=  0
+  ✓ cot_remove_edge_reach                ok= 329  mismatch=  0  error=  0
+  ✓ cot_remove_node_cc                   ok= 446  mismatch=  0  error=  0
+  ✓ cot_same_component                   ok= 206  mismatch=  0  error=  0
+  ✓ cot_shortest_path                    ok= 134  mismatch=  0  error=  0
+  ✓ cot_shortest_path_length             ok= 111  mismatch=  0  error=  0
+  ✓ cot_smallest_cycle                   ok= 123  mismatch=  0  error=  0
+  ✓ cot_total_degree                     ok=  84  mismatch=  0  error=  0
+
+  TOTAL: ok=3094, mismatch=0, error=0
+
+Written: /mnt/petrelfs/linhan/datasets/NativeAble_Graph/graph_diagram/rank0/train_graph_0422_cot_v3.json
